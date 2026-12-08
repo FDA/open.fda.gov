@@ -1,3 +1,4 @@
+import {string} from "prop-types";
 
 export type DownloadProps = {
   allPartitions?: Array<Object>;
@@ -10,6 +11,22 @@ export type DownloadProps = {
   updated?: string;
   meta?: any
 };
+
+export type ResearchDownloadsProps = {
+  datasetTitle: string;
+  datasetLink: string;
+  dataFile: string;
+  description?: string;
+  articleInfo?: Array<article>;
+}
+
+export interface article {
+  pubArticle: string;
+  pubLink: string;
+  publisher?: string;
+  pubDate?: string;
+  inSitu?: boolean;
+}
 
 export interface DownloadsMenuProps {
   bottomPos: number;
