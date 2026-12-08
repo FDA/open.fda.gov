@@ -33,8 +33,8 @@ export default () => (
           <section className='marg-b-3 clearfix'>
             <ResearchDatasetDownloads
               datasetTitle='Optically Accessible Dry Powder Inhaler Devices Database'
-              datasetLink='https://download.test.open.fda.gov/scientific/hsi_raw_data.zip'
-              dataFile='hsi_raw_data.zip'
+              datasetLink='https://download.open.fda.gov/scientific/oadpidd_raw_data.zip'
+              dataFile='oadpidd_raw_data.zip'
               description='This database contains data obtained from next generation impaction (NGI) and high-performance liquid chromatography (HPLC) of particles after they exit dry powder inhaler (DPI) devices and pass through a United States Pharmacopeia (USP) induction port. This database also contains high-speed imaging (HSI) and optical coherence tomography (OCT) data of particles inside optically accessible dry powder inhaler (DPI) devices.'
               articleInfo={[
                 {
