@@ -6,6 +6,7 @@ export type sidebarProps = {
     bp: Object;
     className: string;
     downloads: Array<Array<string> | Object>;
+    researchDatasets: Array<string>;
     fixed: boolean;
     menu: tMenu;
     reference: Array<Array<string> | Object>;

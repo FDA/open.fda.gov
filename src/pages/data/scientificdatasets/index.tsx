@@ -14,10 +14,11 @@ export default () => (
   <section className='relative row content-wrapper'>
 
     <ComposedSidebar
-      researchDatasets={['mSphere']}
+      researchDatasets={['mSphere', 'Optically Accessible Dry Powder Inhaler Devices Database']}
     />
 
     <div className='float-r ref-content' style={{ paddingTop: '30px', maxWidth: '100%' }}>
+      <h2 style={{paddingBottom: '20px'}}>Downloadable Datasets</h2>
       <ul id='scientific-dataset-downloads'>
         <li id='mSphere'>
           <section className='marg-b-3 clearfix'>
@@ -25,11 +26,32 @@ export default () => (
               datasetTitle='mSphere'
               datasetLink='https://download.open.fda.gov/scientific/mSphere_raw_data.zip'
               dataFile='mSphere_raw_data.zip'
-              description='insert description here'
-              publisher='insert publisher name here'
-              pubArticle='insert article name here'
-              pubDate='September 30th, 2026'
-              pubLink='insert link here'/>
+            />
+          </section>
+        </li>
+        <li id='high-speed-imaging'>
+          <section className='marg-b-3 clearfix'>
+            <ResearchDatasetDownloads
+              datasetTitle='Optically Accessible Dry Powder Inhaler Devices Database'
+              datasetLink='https://download.test.open.fda.gov/scientific/hsi_raw_data.zip'
+              dataFile='hsi_raw_data.zip'
+              description='This database contains data obtained from next generation impaction (NGI) and high-performance liquid chromatography (HPLC) of particles after they exit dry powder inhaler (DPI) devices and pass through a United States Pharmacopeia (USP) induction port. This database also contains high-speed imaging (HSI) and optical coherence tomography (OCT) data of particles inside optically accessible dry powder inhaler (DPI) devices.'
+              articleInfo={[
+                {
+                  pubArticle: 'Relating in-device particle behaviour to aerosol metrics using high-speed imaging and NGI measurements',
+                  publisher: 'International Journal of Pharmaceutics',
+                  pubDate: '2026 Oct 29',
+                  pubLink: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13714750/'
+                },
+                {
+                  pubArticle: 'Characterization of Aerosol Deposition in Dry Powder Inhalers using Optical Coherence Tomography',
+                  publisher: 'International Journal of Pharmaceutics',
+                  pubDate: '2026 Aug 27',
+                  pubLink: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13510191/',
+                  inSitu: true
+                },
+              ]}
+            />
           </section>
         </li>
       </ul>

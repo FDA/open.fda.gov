@@ -15,6 +15,7 @@ type tPROPS = {
   bp: Object;
   className: string;
   downloads: Array<Array<string>|Object>;
+  researchDatasets: Array<Array<string>|Object>;
   fixed: boolean;
   menu: tMenu;
   reference: Array<Array<string>|Object>;

@@ -2,21 +2,13 @@
 
 import React from 'react'
 import '../css/components/KeyFacts.scss'
+import type { ResearchDownloadsProps } from '../types/download.types'
 
-interface DownloadsProps {
-  datasetTitle: string,
-  datasetLink: string,
-  dataFile: string,
-  description: string,
-  publisher: string,
-  pubArticle: string,
-  pubDate: string,
-  pubLink: string
-}
 
-class ResearchDatasetDownloads extends React.Component<DownloadsProps> {
-  constructor (props: DownloadsProps) {
+class ResearchDatasetDownloads extends React.Component<ResearchDownloadsProps> {
+  constructor (props: ResearchDownloadsProps) {
     super(props)
+    console.log(this.props.articleInfo)
   }
 
   render () {
@@ -24,26 +16,34 @@ class ResearchDatasetDownloads extends React.Component<DownloadsProps> {
       <section className='key-facts'>
         <h3>{this.props.datasetTitle}</h3>
         <ul>
-          {/*<li>*/}
-          {/*  <i className='fa fa-sticky-note-o'/>*/}
-          {/*  <div className='label'>Research Article:</div>*/}
-          {/*  <div className='value'><a href={this.props.pubLink}>{this.props.pubArticle}</a></div>*/}
-          {/*</li>*/}
-          {/*<li>*/}
-          {/*  <i className='fa fa-newspaper-o'/>*/}
-          {/*  <div className='label'>Publisher:</div>*/}
-          {/*  <div className='value'>{this.props.publisher}</div>*/}
-          {/*</li>*/}
-          {/*<li>*/}
-          {/*  <i className='fa fa-calendar'/>*/}
-          {/*  <div className='label'>Date of publication:</div>*/}
-          {/*  <div className='value'>{this.props.pubDate}</div>*/}
-          {/*</li>*/}
-          {/*<li>*/}
-          {/*  <i className='fa fa-pencil'/>*/}
-          {/*  <div className='label'>Description:</div>*/}
-          {/*  <div className='value'>{this.props.description}</div>*/}
-          {/*</li>*/}
+          {
+            this.props.articleInfo &&
+              <li>
+                <i className='fa fa-sticky-note-o'/>
+                <div className='label'>{this.props.articleInfo.length > 1 ? "Research Articles:": "Research Article:"}</div>
+                <div className='value'>
+                  <ul>
+                    {
+                      this.props.articleInfo.map(article => (
+                        <li style={{borderTop: "hidden", display: 'block', padding: '5px 0'}} key={article.pubArticle}>
+                          <a href={article.pubLink}>{article.inSitu && <span className='italic'>In situ </span>}{article.pubArticle}</a>
+                          <div className='small italic'>{article.publisher}</div>
+                          <div className='smallest'>{article.pubDate}</div>
+                        </li>
+                      ))
+                    }
+                  </ul>
+                </div>
+              </li>
+          }
+          {
+            this.props.description &&
+              <li>
+                <i className='fa fa-pencil'/>
+                <div className='label'>Description:</div>
+                <div className='value'>{this.props.description}</div>
+              </li>
+          }
           <li>
             <i className='fa fa-database'/>
             <div className='label'>Dataset Download:</div>

@@ -24,7 +24,7 @@ const _scrollIntoView = (e: React.MouseEvent<HTMLButtonElement>) => {
   })
 }
 
-const DownloadsMenu = (props: DownloadsMenuProps) => {
+const ResearchDatasetsMenu = (props: DownloadsMenuProps) => {
   const {
     bottomPos,
     content,
@@ -74,5 +74,5 @@ const DownloadsMenu = (props: DownloadsMenuProps) => {
   )
 }
 
-DownloadsMenu.displayName = 'components/SideBar/DownloadsMenu'
-export default DownloadsMenu
+ResearchDatasetsMenu.displayName = 'components/SideBar/ResearchDatasetsMenu'
+export default ResearchDatasetsMenu
