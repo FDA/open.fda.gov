@@ -7,8 +7,8 @@ import { API_LINK, API_NAME } from '../constants/api'
 import {default as $} from 'jquery'
 import '../css/components/APIUsage.scss'
 
-// Update total usage numbers with: https://api.fda.gov/usage.json?start_at=2026-11-03 - last 2026-11-03
-// Current total: 2,306 million
+// Update total usage numbers with: https://api.fda.gov/usage.json?start_at=2026-12-09 - last 2026-12-09
+// Current total: 2,531 million
 
 const nounMap = {
   drug: "Drug",
