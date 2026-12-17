@@ -19,7 +19,7 @@
 - title: "Ratio of Antibody Agree"
   short: "Antibody agree"
   description:
-    - "The antibody_truth field reflects agreement between all antibody results and antibody_truth."
+    - "The antibody_agree field reflects agreement between all antibody results and antibody_truth."
   countParam: "antibody_agree"
   filters:
     - title: "All results"

@@ -63,7 +63,7 @@ animalandveterinary:
             possible_values:
             type: string
           gender:
-            description: "Described whether the affected animal(s) is male or female."
+            description: "Describes whether the affected animal(s) is male or female."
             format:
             is_exact: false
             possible_values:
@@ -107,7 +107,7 @@ animalandveterinary:
                   type: one_of
                   value:
                     Measured: "The animal was weighed."
-                    Estimated: "The animal was not weighed but an estimation of the age can be made."
+                    Estimated: "The animal was not weighed but an estimation of the weight can be made."
                     Unknown: "The animal's weight is not known."
                 type: string
               unit:
@@ -161,7 +161,7 @@ animalandveterinary:
                 Unknown: "Information is not available."
                 Not Applicable: "The veterinary medicinal product was neither stopped nor re-introduced."
           atc_vet_code:
-            description: "The Anatomic Therapeutic Chemical system for the classification of substance intended for therapeutic use, which can serve as a tool for the classification of Veterinary Medicinal Products."
+            description: "The Anatomical Therapeutic Chemical system for the classification of substances intended for therapeutic use, which can serve as a tool for the classification of Veterinary Medicinal Products."
             format:
             is_exact: false
             possible_values:
@@ -304,7 +304,7 @@ animalandveterinary:
               type: one_of
               value:
                 Yes: "The veterinary medicinal product was used according to its labeled recommendations/directions of use."
-                No: "The veterinary medicinal product was used in an off-label use manner."
+                No: "The veterinary medicinal product was used in an off-label manner."
                 Unknown: "Information is not available."
       duration:
         description: "The actual or approximate time the adverse event lasted."
@@ -436,7 +436,7 @@ animalandveterinary:
             possible_values:
             type: string
           veddra_version:
-            description: "The version of VeDDRA from which the veddra codes and terms have been supplied for use in this adverse event report."
+            description: "The version of VeDDRA from which the VeDDRA codes and terms have been supplied for use in this adverse event report."
             format:
             is_exact: false
             possible_values:
@@ -664,7 +664,7 @@ cosmetic:
               "OTHER SERIOUS OR IMPORTANT MEDICAL EVENTS": "The outcome included non-specified serious medical events"
               "DEATH": "The adverse event was the death of the consumer"
               "HOSPITALIZATION": "The consumer was hospitalized"
-              "DISABILITY": "The adverse event caused the permanent disability"
+              "DISABILITY": "The adverse event caused a permanent disability"
               "REQUIRED INTERVENTION": "The adverse event caused an illness or injury serious enough to require intervention to prevent permanent impairment or disability"
               "LIFE THREATENING": "The adverse event was life threatening"
               "CONGENITAL ANOMALY": "The adverse event caused a birth defect in a baby"
@@ -683,7 +683,7 @@ device:
         possible_values:
         type: string
       device_class:
-        description: "A risk based classification system for all medical devices ((Federal Food, Drug, and Cosmetic Act, section 513)."
+        description: "A risk based classification system for all medical devices (Federal Food, Drug, and Cosmetic Act, section 513)."
         format:
         is_exact: false
         possible_values:
@@ -703,7 +703,7 @@ device:
         possible_values:
         type: string
       gmp_exempt_flag:
-        description: "An indication the device is exempt from Good Manufacturing Processes CFR 820. U.S. zip code of the Applicant. See [here](http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/315.cfm) for more detail."
+        description: "An indication that the device is exempt from Good Manufacturing Practice requirements (21 CFR Part 820). See [here](http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/315.cfm) for more detail."
         format:
         is_exact: false
         possible_values:
@@ -761,7 +761,7 @@ device:
             'TX': "Clinical Toxicology"
         type: string
       medical_specialty_description:
-        description: "Same as above but with the codes replaced with a human readable description. Note that & and and have been removed from the descriptions as they conflicted with the API syntax)."
+        description: "Same as above but with the codes replaced with a human readable description. Note that & and and have been removed from the descriptions as they conflicted with the API syntax."
         format:
         is_exact: true
         possible_values:
@@ -778,7 +778,7 @@ device:
             type: array
           k_number:
             items:
-              description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicates 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicates De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification. `Source`: 510(k)"
+              description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicate 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicate De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification. `Source`: 510(k)"
               format:
               is_exact: false
               possible_values:
@@ -793,7 +793,7 @@ device:
               type: string
             type: array
           pma_number:
-            description: "FDA-assigned premarket application number, including leading letters. Leading letter “D” indicates Product Development Protocol type of Premarket Approval. Leading letters “BP” indicates Premarket Approval by Center for Biologics Evaluation and Research. Leading letter “H” indicates Humanitarian Device Exemption approval. Leading letter “N” indicates New Drug Application. Early PMAs were approved as NDAs. Leading letter “P” indicates Premarket Approval."
+            description: "FDA-assigned premarket application number, including leading letters. Leading letter “D” indicates Product Development Protocol type of Premarket Approval. Leading letters “BP” indicate Premarket Approval by Center for Biologics Evaluation and Research. Leading letter “H” indicates Humanitarian Device Exemption approval. Leading letter “N” indicates New Drug Application. Early PMAs were approved as NDAs. Leading letter “P” indicates Premarket Approval."
             format:
             is_exact: false
             possible_values:
@@ -806,7 +806,7 @@ device:
         possible_values:
         type: string
       regulation_number:
-        description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
+        description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal Regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
         format:
         is_exact: true
         possible_values:
@@ -951,13 +951,13 @@ device:
             'dual': 'Dual'
         type: string
       contact:
-        description: "Per 21 CFR 807.3(e), this is the official correspondent designated by the owner or operator of an establishment as responsible for the following: (1) The annual registration of the establishment and (2) Contact with the Food and Drug Administration for device listing; and (3) Maintenance and submission of a current list of officers and directors to the Food and Drug Administration upon the request of the Commissioner; and (4) The receipt of pertinent correspondence from the Food and Drug Administration directed to and involving the owner or operator and/or any of the firm’s : establishments; and (5) The annual certification of medical device reports required by 804.30 of this chapter or forwarding the certification form to the person designated by the firm as responsible for the certification. For 510ks received before Aug 14, 2014, this could be either the contact from the manufacturer who submitted the 510k, the third party OR the consultant; after Aug 14, 2014, it is always the Applicant (manufacturer)"
+        description: "Per 21 CFR 807.3(e), this is the official correspondent designated by the owner or operator of an establishment as responsible for the following: (1) The annual registration of the establishment and (2) Contact with the Food and Drug Administration for device listing; and (3) Maintenance and submission of a current list of officers and directors to the Food and Drug Administration upon the request of the Commissioner; and (4) The receipt of pertinent correspondence from the Food and Drug Administration directed to and involving the owner or operator and/or any of the firm’s establishments; and (5) The annual certification of medical device reports required by 804.30 of this chapter or forwarding the certification form to the person designated by the firm as responsible for the certification. For 510ks received before Aug 14, 2014, this could be either the contact from the manufacturer who submitted the 510k, the third party OR the consultant; after Aug 14, 2014, it is always the Applicant (manufacturer)"
         format:
         is_exact: true
         possible_values:
         type: string
       country_code:
-        description: "The numeric 2 character code (ISO 3166-1 alpha-2) that designates the country of a postal delivery location (also known as country code)."
+        description: "The two-letter code (ISO 3166-1 alpha-2) that designates the country of a postal delivery location (also known as country code)."
         format:
         is_exact: true
         possible_values:
@@ -1002,13 +1002,13 @@ device:
         possible_values:
         type: string
       expedited_review_flag:
-        description: "Qualifying products are eligible for ‘priority review’ by CDRH in one of four possible review tracks if it is intended to treat or diagnose a life-threatening or irreversibly debilitating disease or condition and is: (1) A breakthrough technology or; (2) there is no alternative means of treatment or diagnosis; or (3) The device offers significant, clinically meaningful advantages over existing approved alternatives; or (4) the availability of the device is in the best interest of patients."
+        description: "A product is eligible for ‘priority review’ by CDRH in one of four possible review tracks if it is intended to treat or diagnose a life-threatening or irreversibly debilitating disease or condition and: (1) it is a breakthrough technology; or (2) there is no alternative means of treatment or diagnosis; or (3) the device offers significant, clinically meaningful advantages over existing approved alternatives; or (4) the availability of the device is in the best interest of patients."
         format:
         is_exact: true
         possible_values:
         type: string
       k_number:
-        description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicates 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicates De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification."
+        description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicate 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicate De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification."
         format:
         is_exact: true
         possible_values:
@@ -1016,7 +1016,7 @@ device:
       openfda:
         properties:
           device_class:
-            description: "A risk based classification system for all medical devices ((Federal Food, Drug, and Cosmetic Act, section 513)"
+            description: "A risk based classification system for all medical devices (Federal Food, Drug, and Cosmetic Act, section 513)"
             format:
             is_exact: false
             possible_values:
@@ -1057,7 +1057,7 @@ device:
             type: string
           regulation_number:
             items:
-              description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
+              description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal Regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
               format:
               is_exact: true
               possible_values:
@@ -1093,7 +1093,7 @@ device:
         possible_values:
         type: string
       statement_or_summary:
-        description: "A statement or summary can be provided per 21 CFR 807.3(n) and (o). A 510(k) summary, submitted under section 513(i) of the act, of the safety and effectiveness information contained in a premarket notification submission upon which a determination of substantial equivalence can be based. Safety and effectiveness information refers to safety and effectiveness data and information supporting a finding of substantial equivalence, including all adverse safety and effectiveness. The 510(k) Statement is a statement, made under section 513(i) of the act, asserting that all information in a premarket notification submission regarding safety and effectiveness will be made available within 30 days of request by any person if the device described in the premarket notification submission is determined to be substantially equivalent. The information to be made available will be a duplicate of the premarket notification submission, including any adverse safety and effectiveness information, but excluding all patient identifiers, and trade secret or confidential commercial information, as defined in 21 CFR 20.61."
+        description: "A statement or summary can be provided per 21 CFR 807.3(n) and (o). A 510(k) summary, submitted under section 513(i) of the act, of the safety and effectiveness information contained in a premarket notification submission upon which a determination of substantial equivalence can be based. Safety and effectiveness information refers to safety and effectiveness data and information supporting a finding of substantial equivalence, including all adverse safety and effectiveness information. The 510(k) Statement is a statement, made under section 513(i) of the act, asserting that all information in a premarket notification submission regarding safety and effectiveness will be made available within 30 days of request by any person if the device described in the premarket notification submission is determined to be substantially equivalent. The information to be made available will be a duplicate of the premarket notification submission, including any adverse safety and effectiveness information, but excluding all patient identifiers, and trade secret or confidential commercial information, as defined in 21 CFR 20.61."
         format:
         is_exact: true
         possible_values:
@@ -1126,7 +1126,7 @@ device:
             is_exact: false
             type: string
             pattern:
-            description: "Important details notes about openFDA data and limitations of the dataset."
+            description: "Important details and notes about openFDA data and limitations of the dataset."
             possible_values:
           license:
             format:
@@ -1764,7 +1764,7 @@ device:
             is_exact: false
             type: string
             pattern:
-            description: "Important details notes about openFDA data and limitations of the dataset."
+            description: "Important details and notes about openFDA data and limitations of the dataset."
             possible_values:
           license:
             format:
@@ -1875,7 +1875,7 @@ device:
               possible_values:
               type: string
             date_received:
-              description: "Documentation forthcoming. TK"
+              description: "Documentation forthcoming."
               format: date
               is_exact: false
               possible_values:
@@ -1903,7 +1903,7 @@ device:
               possible_values:
               type: string
             device_age_text:
-              description: "Age of the device or a best estimate, often including the unit of time used. Contents vary widely, but common patterns include: ## Mo or ## Yr (meaning number of months or years, respectively."
+              description: "Age of the device or a best estimate, often including the unit of time used. Contents vary widely, but common patterns include: ## Mo or ## Yr (meaning number of months or years, respectively)."
               format:
               is_exact: true
               possible_values:
@@ -2001,13 +2001,13 @@ device:
                   link: "http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm"
               type: string
             device_sequence_number:
-              description: "Number identifying this particular device. For example, the first device object will have the value 1. This is an enumeration corresponding to the number of patients involved in an adverse event."
+              description: "Number identifying this particular device. For example, the first device object will have the value 1. This is an enumeration corresponding to the number of devices involved in an adverse event."
               format:
               is_exact: true
               possible_values:
               type: string
             expiration_date_of_device:
-              description: "If available; this date is often be found on the device itself or printed on the accompanying packaging."
+              description: "If available; this date can often be found on the device itself or printed on the accompanying packaging."
               format: date
               is_exact: false
               possible_values:
@@ -2093,7 +2093,7 @@ device:
             openfda:
               properties:
                 device_class:
-                  description: "A risk based classification system for all medical devices ((Federal Food, Drug, and Cosmetic Act, section 513)"
+                  description: "A risk based classification system for all medical devices (Federal Food, Drug, and Cosmetic Act, section 513)"
                   format:
                   is_exact: false
                   possible_values:
@@ -2135,7 +2135,7 @@ device:
                     type: string
                   type: array
                 regulation_number:
-                  description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
+                  description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal Regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
                   format:
                   is_exact: true
                   possible_values:
@@ -2184,7 +2184,7 @@ device:
         possible_values:
         type: string
       distributor_state:
-        description: "User facility or importer (distributor) two-digit state code."
+        description: "User facility or importer (distributor) two-letter state code."
         format:
         is_exact: true
         possible_values:
@@ -2230,7 +2230,7 @@ device:
             'Maternity ward - nursery': "Maternity ward - nursery"
             'Operating room': "Operating room"
             'Outpatient clinic/surgery': "Outpatient clinic/surgery"
-            'Patients room or ward': "Patients room or ward"
+            'Patients room or ward': "Patient's room or ward"
             'Radiology department': "Radiology department"
             'Ambulatory health care facility': "Ambulatory health care facility"
             'Ambulatory surgical center': "Ambulatory surgical center"
@@ -2245,7 +2245,7 @@ device:
             'Imaging center - stationary': "Imaging center - stationary"
             'Laboratory': "Laboratory"
             'Mobile health unit': "Mobile health unit"
-            'Mri centers': "Mri centers"
+            'Mri centers': "MRI centers"
             'Psychiatric center - walk in, other': "Psychiatric center - walk in, other"
             'Tuberculosis clinic': "Tuberculosis clinic"
             'Urgent care center': "Urgent care center"
@@ -2254,7 +2254,7 @@ device:
             'Psychiatric facility': "Psychiatric facility"
             'Rehabilitation center': "Rehabilitation center"
             'Retirement home': "Retirement home"
-            'Patients home': "Patients home"
+            'Patients home': "Patient's home"
             'In transit to user/medical facility': "In transit to user/medical facility"
             'Public venue': "Public venue"
             'Outdoors': "Outdoors"
@@ -2284,7 +2284,7 @@ device:
             'No answer provided': "No information was provided."
         type: string
       expiration_date_of_device:
-        description: "If available; this date is often be found on the device itself or printed on the accompanying packaging."
+        description: "If available; this date can often be found on the device itself or printed on the accompanying packaging."
         format: date
         is_exact: false
         possible_values:
@@ -2890,7 +2890,7 @@ device:
   pma:
     properties:
       advisory_committee:
-        description: "This equates to the review division within CDRH in which the PMA would be reviewed, if it were reviewed today; this is derived from the procode and is always same as the “Review Panel” field in the Device Classification database (e.g. GU)."
+        description: "This equates to the review division within CDRH in which the PMA would be reviewed, if it were reviewed today; this is derived from the procode and is always the same as the “Review Panel” field in the Device Classification database (e.g. GU)."
         format:
         is_exact: false
         possible_values:
@@ -2976,7 +2976,7 @@ device:
         possible_values:
         type: string
       expedited_review_flag:
-        description: "Flag indicating that the approval review process was expidited."
+        description: "Flag indicating that the approval review process was expedited."
         format:
         is_exact: false
         possible_values:
@@ -3000,7 +3000,7 @@ device:
       openfda:
         properties:
           device_class:
-            description: "A risk based classification system for all medical devices ((Federal Food, Drug, and Cosmetic Act, section 513)"
+            description: "A risk based classification system for all medical devices (Federal Food, Drug, and Cosmetic Act, section 513)"
             format:
             is_exact: false
             possible_values:
@@ -3043,7 +3043,7 @@ device:
             type: array
           regulation_number:
             items:
-              description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
+              description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal Regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
               format:
               is_exact: true
               possible_values:
@@ -3055,7 +3055,7 @@ device:
             type: array
         type: object
       pma_number:
-        description: "FDA-assigned premarket application number, including leading letters. Leading letter “D” indicates Product Development Protocol type of Premarket Approval. Leading letters “BP” indicates Premarket Approval by Center for Biologics Evaluation and Research. Leading letter “H” indicates Humanitarian Device Exemption approval. Leading letter “N” indicates New Drug Application. Early PMAs were approved as NDAs. Leading letter “P” indicates Premarket Approval."
+        description: "FDA-assigned premarket application number, including leading letters. Leading letter “D” indicates Product Development Protocol type of Premarket Approval. Leading letters “BP” indicate Premarket Approval by Center for Biologics Evaluation and Research. Leading letter “H” indicates Humanitarian Device Exemption approval. Leading letter “N” indicates New Drug Application. Early PMAs were approved as NDAs. Leading letter “P” indicates Premarket Approval."
         format:
         is_exact: false
         possible_values:
@@ -3106,7 +3106,7 @@ device:
             'Subpart B': "“Premarket Approval Application” of the PMA regulation in Part 814 describes PMA amendments and supplements."
             'Subpart E': "“Post Approval Requirements” describes requirements for continuing evaluation (post-approval studies), periodic reporting, and other requirements related to the continued reasonable assurance of safety and effectiveness of an approved PMA device. The Act defines different types of PMA supplements that are used to request approval of a change to a device that has an approved PMA (see section 737(4) of the Act (21 U.S.C. 379i(4)) for definitions of 180-day supplements, real-time supplements, panel-track supplements)."
             'PMA supplement (180 days)': "Per section 737(4)(C) of the Act (21 U.S.C. 379i(4)(C)), this is a supplement to an approved premarket application or premarket report under section 515 that is not a panel-track supplement and requests a significant change in components, materials, design, specification, software, color additives, or labeling."
-            'Special PMA Supplement': "Changes Being Effected Sections 21 CFR 814.39(d)(1) and (d)(2)provide that certain labeling and manufacturing changes that enhance the safety of the device or the safety in the use of the device may be submitted as a supplement marked “Special PMA Supplement – Changes Being Effected.” The Special PMA Supplement is a narrow exception to the general rule that prior FDA approval of changes to a PMA, including the labeling for a device, is a condition of lawful distribution and, therefore, may only be utilized when (1) the applicant has newly acquired safety-related information; (2) the information in question was not previously submitted to the FDA; and (3) the information involves labeling changes that add or strengthen a contraindication, warning, precaution, or information about an adverse reaction for which there is reasonable evidence of a causal association."
+            'Special PMA Supplement': "Changes Being Effected Sections 21 CFR 814.39(d)(1) and (d)(2) provide that certain labeling and manufacturing changes that enhance the safety of the device or the safety in the use of the device may be submitted as a supplement marked “Special PMA Supplement – Changes Being Effected.” The Special PMA Supplement is a narrow exception to the general rule that prior FDA approval of changes to a PMA, including the labeling for a device, is a condition of lawful distribution and, therefore, may only be utilized when (1) the applicant has newly acquired safety-related information; (2) the information in question was not previously submitted to the FDA; and (3) the information involves labeling changes that add or strengthen a contraindication, warning, precaution, or information about an adverse reaction for which there is reasonable evidence of a causal association."
             '30-day Notice and 135 PMA Supplement': "Section 515(d) of the Act (21 U.S.C. 360e), as amended by the Food and Drug Administration Modernization Act of 1997 (FDAMA)(Pub. L. 105-115), permits a PMA applicant to submit written notification to the agency of a modification to the manufacturing procedure or method of manufacture affecting the safety and effectiveness of the device rather than submitting such change as a PMA supplement. The applicant may distribute the device 30 days after the date on which FDA receives the notice, unless FDA finds such information in the 30-day notice is not adequate, notifies the applicant that the submission has been converted to a 135-day supplement (21 CFR 814.39(f)), and describes further information or action that is required for acceptance of the modification."
             'PMA Manufacturing Site Change Supplement': "After approval of a PMA, an applicant shall submit a PMA supplement for review and approval by FDA before making a change that affects the safety or effectiveness of the device, including a change that uses a different facility or establishment to manufacture, process, or package the device. Such a PMA supplement for a move to a different facility or establishment is called a “manufacturing site change supplement.”"
             'Annual (periodic) Report or 30-day Supplements': "In accordance with 21 CFR 814.82(a)(7), FDA may require as a condition of approval submission to FDA at intervals specified in the approval order of periodic reports containing the information required by 21 CFR 814.84(b). In most cases, after the PMA is approved, the PMA applicant is required to submit reports to FDA annually unless a different time frame is specified in the approval order."
@@ -3231,7 +3231,7 @@ device:
         type: string
       k_numbers:
         items:
-          description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicates 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicates De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification. `Source`: 510(k)"
+          description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicate 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicate De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification. `Source`: 510(k)"
           format:
           is_exact: false
           possible_values:
@@ -3240,7 +3240,7 @@ device:
       openfda:
         properties:
           device_class:
-            description: "A risk based classification system for all medical devices ((Federal Food, Drug, and Cosmetic Act, section 513)"
+            description: "A risk based classification system for all medical devices (Federal Food, Drug, and Cosmetic Act, section 513)"
             format:
             is_exact: false
             possible_values:
@@ -3269,7 +3269,7 @@ device:
             type: array
           k_number:
             items:
-              description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicates 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicates De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification. `Source`: 510(k)"
+              description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicate 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicate De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification. `Source`: 510(k)"
               format:
               is_exact: false
               possible_values:
@@ -3291,7 +3291,7 @@ device:
             type: array
           regulation_number:
             items:
-              description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
+              description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal Regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
               format:
               is_exact: true
               possible_values:
@@ -3311,7 +3311,7 @@ device:
       pma_numbers:
         type: array
         items:
-          description: "FDA-assigned premarket application number, including leading letters. Leading letter “D” indicates Product Development Protocol type of Premarket Approval. Leading letters “BP” indicates Premarket Approval by Center for Biologics Evaluation and Research. Leading letter “H” indicates Humanitarian Device Exemption approval. Leading letter “N” indicates New Drug Application. Early PMAs were approved as NDAs. Leading letter “P” indicates Premarket Approval."
+          description: "FDA-assigned premarket application number, including leading letters. Leading letter “D” indicates Product Development Protocol type of Premarket Approval. Leading letters “BP” indicate Premarket Approval by Center for Biologics Evaluation and Research. Leading letter “H” indicates Humanitarian Device Exemption approval. Leading letter “N” indicates New Drug Application. Early PMAs were approved as NDAs. Leading letter “P” indicates Premarket Approval."
           format:
           is_exact: true
           possible_values:
@@ -3382,7 +3382,7 @@ device:
             is_exact: false
             type: string
             pattern:
-            description: "Important details notes about openFDA data and limitations of the dataset."
+            description: "Important details and notes about openFDA data and limitations of the dataset."
             possible_values:
           license:
             format:
@@ -3447,13 +3447,13 @@ device:
           type: string
         type: array
       k_number:
-        description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicates 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicates De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification."
+        description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicate 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicate De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification."
         format:
         is_exact: false
         possible_values:
         type: string
       pma_number:
-        description: "FDA-assigned premarket application number, including leading letters. Leading letter “D” indicates Product Development Protocol type of Premarket Approval. Leading letters “BP” indicates Premarket Approval by Center for Biologics Evaluation and Research. Leading letter “H” indicates Humanitarian Device Exemption approval. Leading letter “N” indicates New Drug Application. Early PMAs were approved as NDAs. Leading letter “P” indicates Premarket Approval."
+        description: "FDA-assigned premarket application number, including leading letters. Leading letter “D” indicates Product Development Protocol type of Premarket Approval. Leading letters “BP” indicate Premarket Approval by Center for Biologics Evaluation and Research. Leading letter “H” indicates Humanitarian Device Exemption approval. Leading letter “N” indicates New Drug Application. Early PMAs were approved as NDAs. Leading letter “P” indicates Premarket Approval."
         format:
         is_exact: false
         possible_values:
@@ -3506,7 +3506,7 @@ device:
                   possible_values:
                   type: string
                 regulation_number:
-                  description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
+                  description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal Regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
                   format:
                   is_exact: true
                   possible_values:
@@ -3817,7 +3817,7 @@ device:
   udi:
     properties:
       brand_name:
-        description: "The Proprietary/Trade/Brand name of the medical device as used in device labeling or in the catalog. This information may 1) be on a label attached to a durable device, 2) be on a package of a disposable device, or 3) appear in labeling materials of an implantable device. The brand name is the name that is typically registered with USPTO and have the ® and/or TM symbol."
+        description: "The Proprietary/Trade/Brand name of the medical device as used in device labeling or in the catalog. This information may 1) be on a label attached to a durable device, 2) be on a package of a disposable device, or 3) appear in labeling materials of an implantable device. The brand name is the name that is typically registered with USPTO and has the ® and/or TM symbol."
         format:
         is_exact: true
         possible_values:
@@ -4015,7 +4015,7 @@ device:
           type: object
         type: array
       has_donation_id_number:
-        description: "The Donation Identification Number is applicable to devices that are also regulated as HCT/Ps and is a number that is assigned to each donation.This number/code is required to be part of the UDI when included on the label in order to provide the means to track the device back to its manufacturing source or otherwise allow the history of the device manufacturing, packaging, labeling, distribution and use to be determined."
+        description: "The Donation Identification Number is applicable to devices that are also regulated as HCT/Ps and is a number that is assigned to each donation. This number/code is required to be part of the UDI when included on the label in order to provide the means to track the device back to its manufacturing source or otherwise allow the history of the device manufacturing, packaging, labeling, distribution and use to be determined."
         format:
         is_exact: false
         possible_values:
@@ -4045,7 +4045,7 @@ device:
             'false': 'false'
         type: boolean
       has_manufacturing_date:
-        description: "The date on which a device is manufactured.This date is required to be part of the UDI when included on the label in order to provide the means to track the device back to its manufacturing source or otherwise allow the history of the device manufacturing, packaging, labeling, distribution and use to be determined."
+        description: "The date on which a device is manufactured. This date is required to be part of the UDI when included on the label in order to provide the means to track the device back to its manufacturing source or otherwise allow the history of the device manufacturing, packaging, labeling, distribution and use to be determined."
         format:
         is_exact: false
         possible_values:
@@ -4302,7 +4302,7 @@ device:
               type: object
               properties:
                 device_class:
-                  description: "A risk based classification system for all medical devices ((Federal Food, Drug, and Cosmetic Act, section 513)."
+                  description: "A risk based classification system for all medical devices (Federal Food, Drug, and Cosmetic Act, section 513)."
                   format:
                   is_exact: false
                   possible_values:
@@ -4328,7 +4328,7 @@ device:
                   possible_values:
                   type: string
                 regulation_number:
-                  description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
+                  description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal Regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
                   format:
                   is_exact: true
                   possible_values:
@@ -4639,7 +4639,7 @@ drug:
               is_exact: true
               type: string
               pattern: ^[0-9]{5,4}-[0-9]{4,3}-[0-9]{1,2}$
-              description: "This ndc identifies the original packager."
+              description: "This NDC identifies the original packager."
               possible_values:
           package_ndc:
             type: array
@@ -4657,7 +4657,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]."
+              description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]`)."
               possible_values:
           pharm_class_epc:
             type: array
@@ -4666,7 +4666,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`."
+              description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`)."
               possible_values:
           pharm_class_pe:
             type: array
@@ -4675,7 +4675,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`."
+              description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`)."
               possible_values:
           pharm_class_moa:
             type: array
@@ -4684,7 +4684,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`."
+              description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`)."
               possible_values:
           product_ndc:
             type: array
@@ -4715,7 +4715,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "The route of administation of the drug product."
+              description: "The route of administration of the drug product."
               possible_values:
                 type: reference
                 value:
@@ -4886,7 +4886,7 @@ drug:
             is_exact: false
             type: string
             pattern:
-            description: "Important details notes about openFDA data and limitations of the dataset."
+            description: "Important details and notes about openFDA data and limitations of the dataset."
             possible_values:
           license:
             format:
@@ -5164,7 +5164,7 @@ drug:
                   is_exact: false
                   type: string
                   pattern:
-                  description: "Encoding format of the field `drugenddateformat`. Always set to `102` (YYYYMMDD)."
+                  description: "Encoding format of the field `drugenddate`. Always set to `102` (YYYYMMDD)."
                   possible_values:
                 drugindication:
                   format:
@@ -5178,7 +5178,7 @@ drug:
                   is_exact: false
                   type: string
                   pattern:
-                  description: "The unit for the interval in the field `drugintervaldosageunitnumb.`"
+                  description: "The unit for the interval in the field `drugintervaldosageunitnumb`."
                   possible_values:
                     type: one_of
                     value:
@@ -5205,7 +5205,7 @@ drug:
                   is_exact: false
                   type: string
                   pattern:
-                  description: "Whether the reaction occured after readministration of the drug."
+                  description: "Whether the reaction occurred after readministration of the drug."
                   possible_values:
                     type: one_of
                     value:
@@ -5296,7 +5296,7 @@ drug:
                   type: string
                   pattern:
                   is_exact: true
-                  description: "Drug name. This may be the valid trade name of the product (such as `ADVIL` or `ALEVE`) or the generic name (such as `IBUPROFEN`). This field is not systematically normalized. It may contain misspellings or idiosyncratic descriptions of drugs, such as combination products such as those used for birth control."
+                  description: "Drug name. This may be the valid trade name of the product (such as `ADVIL` or `ALEVE`) or the generic name (such as `IBUPROFEN`). This field is not systematically normalized. It may contain misspellings or idiosyncratic descriptions of drugs, including combination products such as those used for birth control."
                   possible_values:
                 openfda:
                   type: object
@@ -5366,7 +5366,7 @@ drug:
                         is_exact: true
                         type: string
                         pattern:
-                        description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]."
+                        description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]`)."
                         possible_values:
                     pharm_class_epc:
                       type: array
@@ -5375,7 +5375,7 @@ drug:
                         is_exact: true
                         type: string
                         pattern:
-                        description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`."
+                        description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`)."
                         possible_values:
                     pharm_class_pe:
                       type: array
@@ -5384,7 +5384,7 @@ drug:
                         is_exact: true
                         type: string
                         pattern:
-                        description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`."
+                        description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`)."
                         possible_values:
                     pharm_class_moa:
                       type: array
@@ -5393,7 +5393,7 @@ drug:
                         is_exact: true
                         type: string
                         pattern:
-                        description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`."
+                        description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`)."
                         possible_values:
                     product_ndc:
                       type: array
@@ -5424,7 +5424,7 @@ drug:
                         is_exact: true
                         type: string
                         pattern:
-                        description: "The route of administation of the drug product."
+                        description: "The route of administration of the drug product."
                         possible_values:
                           type: reference
                           value:
@@ -5520,14 +5520,14 @@ drug:
             is_exact: false
             type: string
             pattern:
-            description: "Age of the patient when the event first occured."
+            description: "Age of the patient when the event first occurred."
             possible_values:
           patientonsetageunit:
             format:
             is_exact: false
             type: string
             pattern:
-            description: "The unit for the interval in the field `patientonsetage.`"
+            description: "The unit for the interval in the field `patientonsetage`."
             possible_values:
               type: one_of
               value:
@@ -5566,7 +5566,7 @@ drug:
                   is_exact: true
                   type: string
                   pattern:
-                  description: "Patient reaction, as a MedDRA term. Note that these terms are encoded in British English. For instance, diarrhea is spelled `diarrohea`. MedDRA is a standardized medical terminology."
+                  description: "Patient reaction, as a MedDRA term. Note that these terms are encoded in British English. For instance, diarrhea is spelled `diarrhoea`. MedDRA is a standardized medical terminology."
                   possible_values:
                     type: reference
                     value:
@@ -5690,14 +5690,14 @@ drug:
             is_exact: false
             type: string
             pattern:
-            description: "The type of organization receiving the report. The value,`6`, is only specified if it is `other`, otherwise it is left blank."
+            description: "The type of organization receiving the report. The value, `6`, is only specified if it is `other`; otherwise, it is left blank."
             possible_values:
               type: one_of
               value:
                 '6': "Other"
       reportduplicate:
         type: object
-        description: "If a report is a duplicate or more recent version than a previously submitted report, this field will provide additional details on source provider."
+        description: "If a report is a duplicate or a more recent version of a previously submitted report, this field will provide additional details on the source provider."
         properties:
           duplicatenumb:
             format:
@@ -5738,7 +5738,7 @@ drug:
         is_exact: false
         type: string
         pattern:
-        description: "The version number of the `safetyreportid`. Multiple versions of the same report may exist, it is generally best to only count the latest report and disregard others. openFDA will only return the latest version of a report."
+        description: "The version number of the `safetyreportid`. Multiple versions of the same report may exist; it is generally best to only count the latest report and disregard others. openFDA will only return the latest version of a report."
         possible_values:
       sender:
         type: object
@@ -5748,14 +5748,14 @@ drug:
             is_exact: true
             type: string
             pattern:
-            description: "Name of the organization sending the report. Because FDA is providing these reports to you, the value is always `FDA-Public Use.`"
+            description: "Name of the organization sending the report. Because FDA is providing these reports to you, the value is always `FDA-Public Use`."
             possible_values:
           sendertype:
             format: int32
             is_exact: false
             type: string
             pattern:
-            description: "The name of the organization sending the report. Because FDA is providing these reports to you, the value is always `2`."
+            description: "The type of organization sending the report. Because FDA is providing these reports to you, the value is always `2`."
             possible_values:
               type: one_of
               value:
@@ -5885,7 +5885,7 @@ drug:
       ask_doctor:
         area: "few prescription / many OTC"
         items:
-          description: "Information about when a doctor should be consulted about existing conditions or sumptoms before using the drug product, including all warnings for persons with certain preexisting conditions (excluding pregnancy) and all warnings for persons experiencing certain symptoms. The warnings under this heading are those intended only for situations in which consumers should not use the product until a doctor is consulted."
+          description: "Information about when a doctor should be consulted about existing conditions or symptoms before using the drug product, including all warnings for persons with certain preexisting conditions (excluding pregnancy) and all warnings for persons experiencing certain symptoms. The warnings under this heading are those intended only for situations in which consumers should not use the product until a doctor is consulted."
           format:
           is_exact: false
           possible_values:
@@ -5997,7 +5997,7 @@ drug:
       dependence:
         area: "prescription"
         items:
-          description: "Information about characteristic effects resulting from both psychological and physical dependence that occur with the drug, the quantity of drug over a period of time that may lead to tolerance or dependence, details of adverse effects related to chronic abuse and the effects of abrupt withdrawl, procedures necessary to diagnose the dependent state, and principles of treating the effects of abrupt withdrawal."
+          description: "Information about characteristic effects resulting from both psychological and physical dependence that occur with the drug, the quantity of drug over a period of time that may lead to tolerance or dependence, details of adverse effects related to chronic abuse and the effects of abrupt withdrawal, procedures necessary to diagnose the dependent state, and principles of treating the effects of abrupt withdrawal."
           format:
           is_exact: false
           possible_values:
@@ -6041,7 +6041,7 @@ drug:
       dosage_and_administration:
         area: "prescription / OTC"
         items:
-          description: "Information about the drug product’s dosage and administration recommendations, including starting dose, dose range, titration regimens, and any other clinically sigificant information that affects dosing recommendations."
+          description: "Information about the drug product’s dosage and administration recommendations, including starting dose, dose range, titration regimens, and any other clinically significant information that affects dosing recommendations."
           format:
           is_exact: false
           possible_values:
@@ -6116,7 +6116,7 @@ drug:
       geriatric_use:
         area: "most prescription / very few OTC"
         items:
-          description: "Information about any limitations on any geriatric indications, needs for specific monitoring, hazards associated with use of the drug in the geriatric population."
+          description: "Information about any limitations on any geriatric indications, needs for specific monitoring, and hazards associated with use of the drug in the geriatric population."
           format:
           is_exact: false
           possible_values:
@@ -6156,7 +6156,7 @@ drug:
           type: string
         type: array
       id:
-        description: "The document ID, A globally unique identifier (GUID) for the particular revision of a labeling document."
+        description: "The document ID, a globally unique identifier (GUID) for the particular revision of a labeling document."
         format:
         is_exact: false
         possible_values:
@@ -6351,7 +6351,7 @@ drug:
               is_exact: true
               type: string
               pattern: ^[0-9]{5,4}-[0-9]{4,3}-[0-9]{1,2}$
-              description: "This ndc identifies the original packager."
+              description: "This NDC identifies the original packager."
               possible_values:
           package_ndc:
             type: array
@@ -6369,7 +6369,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]."
+              description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]`)."
               possible_values:
           pharm_class_epc:
             type: array
@@ -6378,7 +6378,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`."
+              description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`)."
               possible_values:
           pharm_class_pe:
             type: array
@@ -6387,7 +6387,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`."
+              description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`)."
               possible_values:
           pharm_class_moa:
             type: array
@@ -6396,7 +6396,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`."
+              description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`)."
               possible_values:
           product_ndc:
             type: array
@@ -6427,7 +6427,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "The route of administation of the drug product."
+              description: "The route of administration of the drug product."
               possible_values:
                 type: reference
                 value:
@@ -6510,7 +6510,7 @@ drug:
       overdosage:
         area: "prescription / some OTC"
         items:
-          description: "Information about signs, symptoms, and laboratory findings of acute ovedosage and the general principles of overdose treatment."
+          description: "Information about signs, symptoms, and laboratory findings of acute overdosage and the general principles of overdose treatment."
           format:
           is_exact: false
           possible_values:
@@ -6581,7 +6581,7 @@ drug:
       pregnancy:
         area: "prescription / few OTC"
         items:
-          description: "Information about effects the drug may have on pregnant women or on a fetus. This field may be ommitted if the drug is not absorbed systemically and the drug is not known to have a potential for indirect harm to the fetus. It may contain information about the established pregnancy category classification for the drug. (That information is nominally listed in the `teratogenic_effects` field, but may be listed here instead.)"
+          description: "Information about effects the drug may have on pregnant women or on a fetus. This field may be omitted if the drug is not absorbed systemically and the drug is not known to have a potential for indirect harm to the fetus. It may contain information about the established pregnancy category classification for the drug. (That information is nominally listed in the `teratogenic_effects` field, but may be listed here instead.)"
           format:
           is_exact: false
           possible_values:
@@ -6626,7 +6626,7 @@ drug:
       references:
         area: "some prescription / few OTC"
         items:
-          description: "This field may contain references when prescription drug labeling must summarize or otherwise relay on a recommendation by an authoritative scientific body, or on a standardized methodology, scale, or technique, because the information is important to prescribing decisions."
+          description: "This field may contain references when prescription drug labeling must summarize or otherwise rely on a recommendation by an authoritative scientific body, or on a standardized methodology, scale, or technique, because the information is important to prescribing decisions."
           format:
           is_exact: false
           possible_values:
@@ -6666,7 +6666,7 @@ drug:
           type: string
         type: array
       set_id:
-        description: "The Set ID, A globally unique identifier (GUID) for the labeling, stable across all versions or revisions."
+        description: "The Set ID, a globally unique identifier (GUID) for the labeling, stable across all versions or revisions."
         format:
         is_exact: false
         possible_values:
@@ -6828,7 +6828,7 @@ drug:
             is_exact: false
             type: string
             pattern:
-            description: "Important details notes about openFDA data and limitations of the dataset."
+            description: "Important details and notes about openFDA data and limitations of the dataset."
             possible_values:
           license:
             format:
@@ -6914,7 +6914,7 @@ drug:
         possible_values:
         type: string
       brand_name_suffix:
-        description: "A suffix to the proprietary name, a value here should be appended to the ProprietaryName field to obtain the complete name of the product. This suffix is often used to distinguish characteristics of a product such as extended release (“XR”) or sleep aid (“PM”)."
+        description: "A suffix to the proprietary name. A value here should be appended to the ProprietaryName field to obtain the complete name of the product. This suffix is often used to distinguish characteristics of a product such as extended release (“XR”) or sleep aid (“PM”)."
         format:
         is_exact: true
         possible_values:
@@ -6932,7 +6932,7 @@ drug:
         possible_values:
         type: string
       route:
-        description: "The route of administation of the drug product."
+        description: "The route of administration of the drug product."
         format:
         is_exact: true
         possible_values:
@@ -7058,25 +7058,25 @@ drug:
             possible_values:
             type: string
           pharm_class_cs:
-            description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]."
+            description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]`)."
             format:
             is_exact: true
             possible_values:
             type: string
           pharm_class_epc:
-            description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`."
+            description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`)."
             format:
             is_exact: true
             possible_values:
             type: string
           pharm_class_moa:
-            description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`."
+            description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`)."
             format:
             is_exact: true
             possible_values:
             type: string
           pharm_class_pe:
-            description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`."
+            description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`)."
             format:
             is_exact: true
             possible_values:
@@ -7124,7 +7124,7 @@ drug:
         possible_values:
         type: string
       approved_prior_to_1982:
-        description: 'Products approved prior to the January 1, 1982 contain the phrase: "Approved prior to Jan 1, 1982".'
+        description: 'Products approved prior to January 1, 1982 contain the phrase: "Approved prior to Jan 1, 1982".'
         format:
         is_exact: false
         possible_values:
@@ -7368,7 +7368,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]."
+              description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]`)."
               possible_values:
           pharm_class_epc:
             type: array
@@ -7377,7 +7377,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`."
+              description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`)."
               possible_values:
           pharm_class_pe:
             type: array
@@ -7386,7 +7386,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`."
+              description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`)."
               possible_values:
           pharm_class_moa:
             type: array
@@ -7395,7 +7395,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`."
+              description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`)."
               possible_values:
           product_ndc:
             type: array
@@ -7413,7 +7413,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "The route of administation of the drug product."
+              description: "The route of administration of the drug product."
               possible_values:
                 type: reference
                 value:
@@ -7519,7 +7519,7 @@ drug:
                 '3': "None (Tentative Approval)"
                 '4': "Over-the-counter"
           product_number:
-            description: "A product number is assigned to each drug product associated with an NDA (New Drug Application), ANDA (Abbreviated New Drug Application) and Biologic License Application (BLA) .  If a drug product is available in multiple strengths, there are multiple product numbers."
+            description: "A product number is assigned to each drug product associated with an NDA (New Drug Application), ANDA (Abbreviated New Drug Application) and Biologics License Application (BLA).  If a drug product is available in multiple strengths, there are multiple product numbers."
             format:
             is_exact: false
             possible_values:
@@ -7537,7 +7537,7 @@ drug:
             possible_values:
             type: string
           route:
-            description: "The route of administation of the drug product."
+            description: "The route of administration of the drug product."
             format:
             is_exact: true
             possible_values:
@@ -7836,7 +7836,7 @@ drug:
               is_exact: true
               type: string
               pattern: ^[0-9]{5,4}-[0-9]{4,3}-[0-9]{1,2}$
-              description: "This ndc identifies the original packager."
+              description: "This NDC identifies the original packager."
               possible_values:
           package_ndc:
             type: array
@@ -7854,7 +7854,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]."
+              description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]`)."
               possible_values:
           pharm_class_epc:
             type: array
@@ -7863,7 +7863,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`."
+              description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`)."
               possible_values:
           pharm_class_moa:
             type: array
@@ -7872,7 +7872,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`."
+              description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`)."
               possible_values:
           pharm_class_pe:
             type: array
@@ -7881,7 +7881,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`."
+              description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`)."
               possible_values:
           product_ndc:
             type: array
@@ -7907,7 +7907,7 @@ drug:
               is_exact: true
               type: string
               pattern:
-              description: "The route of administation of the drug product."
+              description: "The route of administration of the drug product."
               possible_values:
                 type: reference
                 value:
@@ -8347,7 +8347,7 @@ food:
             is_exact: false
             type: string
             pattern:
-            description: "Important details notes about openFDA data and limitations of the dataset."
+            description: "Important details and notes about openFDA data and limitations of the dataset."
             possible_values:
           license:
             format:
@@ -8450,7 +8450,7 @@ food:
               "LIFE THREATENING": "The adverse event was life threatening"
               "REQ. INTERVENTION TO PRVNT PERM. IMPRMNT.": "The adverse event caused an illness or injury serious enough to require intervention to prevent permanent impairment or disability"
               "SERIOUS INJURIES/ ILLNESS": "The adverse event caused serious injuries or illness"
-              "DISABILITY": "The adverse event caused the permanent disability"
+              "DISABILITY": "The adverse event caused a permanent disability"
               "DEATH": "The adverse event was the death of the consumer"
               "NONE": "The outcome was not reported"
               "OTHER": "The outcome was not one of the specified types"
@@ -8612,7 +8612,7 @@ food:
             is_exact: false
             type: string
             pattern:
-            description: "Important details notes about openFDA data and limitations of the dataset."
+            description: "Important details and notes about openFDA data and limitations of the dataset."
             possible_values:
           license:
             format:
@@ -8784,10 +8784,10 @@ other:
           is_exact: false
           type: string
           pattern:
-          description: "The National Council for Prescription Drug Programs (NCPDP) developed the Billing Unit Standard to assist in consistent and accurate billing of pharmaceutical products. Information on the NCPDP Billing Unit Standard may be found at http://www.ncpdp.org/PDF/BUS_overview.pdfdisclaimer icon. This column may contain a NCPDP Billing Unit (GM, ML or EA)."
+          description: "The National Council for Prescription Drug Programs (NCPDP) developed the Billing Unit Standard to assist in consistent and accurate billing of pharmaceutical products. Information on the NCPDP Billing Unit Standard may be found at http://www.ncpdp.org/PDF/BUS_overview.pdf. This column may contain an NCPDP Billing Unit (GM, ML or EA)."
           possible_values:
       inactivation_date:
-        description: "The date on which registration or listing data was inactivated by FDA due to inaccuracies, incompleteness or incompliance."
+        description: "The date on which registration or listing data was inactivated by FDA due to inaccuracies, incompleteness or noncompliance."
         format: date
         is_exact: false
         possible_values:
@@ -8811,7 +8811,7 @@ other:
             is_exact: false
             type: string
             pattern:
-            description: "Important details notes about openFDA data and limitations of the dataset."
+            description: "Important details and notes about openFDA data and limitations of the dataset."
             hide: true
             possible_values:
           license:
@@ -8871,7 +8871,7 @@ other:
               possible_values:
               type: string
             code_system:
-              description: 'The orginizational system which defines the code meaning (e.g. the originating database or classification system).'
+              description: 'The organizational system which defines the code meaning (e.g. the originating database or classification system).'
               format:
               is_exact: false
               possible_values:
@@ -8922,7 +8922,7 @@ other:
         possible_values:
         type: string
       mixture:
-        description: 'A container for the mixture information necesary to define a mixture substance. This includes the mixture components and an optioanl source material reference.'
+        description: 'A container for the mixture information necessary to define a mixture substance. This includes the mixture components and an optional source material reference.'
         properties:
           components:
             description: 'A list of components found in the mixture. Each component has a type specifying whether it is a necessary/optional element of the mixture, as well as a reference to the substance it specifies.'
@@ -8940,7 +8940,7 @@ other:
                   description: 'A reference to the substance which is considered a component of the mixture.'
                   properties:
                     linking_id:
-                      description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                      description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                       format:
                       is_exact: false
                       possible_values:
@@ -8972,7 +8972,7 @@ other:
                       possible_values:
                       type: string
                     substance_class:
-                      description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                      description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                       format:
                       is_exact: false
                       possible_values:
@@ -8991,7 +8991,7 @@ other:
                       type: string
                   type: object
                 type:
-                  description: "The component type relative to it's mixture ('may be present (any of)', 'must be present (all of)', etc.)."
+                  description: "The component type relative to its mixture ('may be present (any of)', 'must be present (all of)', etc.)."
                   format:
                   is_exact: false
                   possible_values:
@@ -9007,7 +9007,7 @@ other:
             description: 'A reference to the parent substance which this substance further qualifies. This tends to be null if this record is a "whole" structurally diverse record, and points back to the "whole" record if the part or other qualification is present.'
             properties:
               linking_id:
-                description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                 format:
                 is_exact: false
                 possible_values:
@@ -9039,7 +9039,7 @@ other:
                 possible_values:
                 type: string
               substance_class:
-                description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                 format:
                 is_exact: false
                 possible_values:
@@ -9101,7 +9101,7 @@ other:
                   description: 'A reference to the substance which acts as an agent in the agent modification.'
                   properties:
                     linking_id:
-                      description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                      description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                       format:
                       is_exact: false
                       possible_values:
@@ -9131,7 +9131,7 @@ other:
                       possible_values:
                       type: string
                     substance_class:
-                      description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                      description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                       format:
                       is_exact: false
                       possible_values:
@@ -9183,7 +9183,7 @@ other:
                       possible_values:
                       type: float
                     non_numeric_value:
-                      description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                      description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                       format:
                       is_exact: false
                       possible_values:
@@ -9197,7 +9197,7 @@ other:
                         type: string
                       type: array
                     type:
-                      description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', etc.)."
+                      description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', etc.)."
                       format:
                       is_exact: false
                       possible_values:
@@ -9216,7 +9216,7 @@ other:
                       type: string
                   type: object
                 modification_group:
-                  description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occuring as part of a single process or event, or descriptive of the same change to the substance.'
+                  description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occurring as part of a single process or event, or descriptive of the same change to the substance.'
                   format:
                   is_exact: false
                   possible_values:
@@ -9241,17 +9241,17 @@ other:
             items:
               properties:
                 modification_group:
-                  description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occuring as part of a single process or event, or descriptive of the same change to the substance.'
+                  description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occurring as part of a single process or event, or descriptive of the same change to the substance.'
                   format:
                   is_exact: false
                   possible_values:
                   type: string
                 parameters:
-                  description: 'The list of paramaters needed to define the conditions, context or environment of applicability for the property value specified.'
+                  description: 'The list of parameters needed to define the conditions, context or environment of applicability for the property value specified.'
                   items:
                     properties:
                       amount:
-                        description: 'The amount or value which qualifies the paramater describing the physical modification (e.g. the temperature used in a heating process).'
+                        description: 'The amount or value which qualifies the parameter describing the physical modification (e.g. the temperature used in a heating process).'
                         properties:
                           average:
                             description: "The amount's numeric average if present."
@@ -9272,7 +9272,7 @@ other:
                             possible_values:
                             type: float
                           non_numeric_value:
-                            description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                            description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                             format:
                             is_exact: false
                             possible_values:
@@ -9286,7 +9286,7 @@ other:
                               type: string
                             type: array
                           type:
-                            description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', 'other' etc.)."
+                            description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', 'other' etc.)."
                             format:
                             is_exact: false
                             possible_values:
@@ -9305,7 +9305,7 @@ other:
                             type: string
                         type: object
                       parameter_name:
-                        description: "The name of the paramater which qualifies / conditions the property's measurement or domain of applicability."
+                        description: "The name of the parameter which qualifies / conditions the property's measurement or domain of applicability."
                         format:
                         is_exact: false
                         possible_values:
@@ -9353,7 +9353,7 @@ other:
               type: string
             type: array
           structural_modifications:
-            description: 'A list of structural modifications applied to this substance. A stuctural modification is a known and specific change to the original source substane described, where a description of the chemical structural change, location, and amount are feasible.'
+            description: 'A list of structural modifications applied to this substance. A structural modification is a known and specific change to the original source substance described, where a description of the chemical structural change, location, and amount is feasible.'
             items:
               properties:
                 extent:
@@ -9396,7 +9396,7 @@ other:
                       possible_values:
                       type: float
                     non_numeric_value:
-                      description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                      description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                       format:
                       is_exact: false
                       possible_values:
@@ -9410,7 +9410,7 @@ other:
                         type: string
                       type: array
                     type:
-                      description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', etc.)"
+                      description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', etc.)"
                       format:
                       is_exact: false
                       possible_values:
@@ -9435,7 +9435,7 @@ other:
                   possible_values:
                   type: string
                 modification_group:
-                  description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occuring as part of a single process or event, or descriptive of the same change to the substance.'
+                  description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occurring as part of a single process or event, or descriptive of the same change to the substance.'
                   format:
                   is_exact: false
                   possible_values:
@@ -9444,7 +9444,7 @@ other:
                   description: 'A reference to the substance which is substituting, binding or connecting to the main substance and thus modifying it. For proteins, this is most typically a full amino acid which is considered to replace an existing amino acid at a specific site. For nucleic acids, this is more commonly a full nucleotide which is also considered to replace the linkage, sugar and nucleobase at some specified site(s).'
                   properties:
                     linking_id:
-                      description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                      description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                       format:
                       is_exact: false
                       possible_values:
@@ -9476,7 +9476,7 @@ other:
                       possible_values:
                       type: string
                     substance_class:
-                      description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                      description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                       format:
                       is_exact: false
                       possible_values:
@@ -9550,7 +9550,7 @@ other:
         items:
           properties:
             atropisomerism:
-              description: 'Whether or not the record has atropisomerism, or has a chirality where a hindered rotation about a single bond as a resolt of steric or electronic constraints.'
+              description: 'Whether or not the record has atropisomerism, or has a chirality where there is hindered rotation about a single bond as a result of steric or electronic constraints.'
               format:
               is_exact: false
               possible_values:
@@ -9601,7 +9601,7 @@ other:
                   possible_values:
                   type: float
                 non_numeric_value:
-                  description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                  description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                   format:
                   is_exact: false
                   possible_values:
@@ -9615,7 +9615,7 @@ other:
                     type: string
                   type: array
                 type:
-                  description: "The type of moiety count amount ('Mol ration', 'weight ratio', etc.)"
+                  description: "The type of moiety count amount ('mol ratio', 'weight ratio', etc.)"
                   format:
                   is_exact: false
                   possible_values:
@@ -9821,7 +9821,7 @@ other:
         description: 'A list of notes and general comments for the record.'
         properties:
           note:
-            description: 'The literal text of a note comment for a record. These is typically used to capture some orienting descriptive information, qualifications, or systematic notes on validation.'
+            description: 'The literal text of a note comment for a record. This is typically used to capture some orienting descriptive information, qualifications, or systematic notes on validation.'
             format:
             is_exact: false
             possible_values:
@@ -9906,7 +9906,7 @@ other:
               type: string
             type: array
           sequence_origin:
-            description: 'The original source of the amino acid sequence. This is a general category which, for organisms, typically specifies a useful general abstract taxonic level with increasing granularity as it approaches humans (e.g. "bacteria","mouse", "mouse chimeric", "human").'
+            description: 'The original source of the nucleic acid sequence. This is a general category which, for organisms, typically specifies a useful general abstract taxonomic level with increasing granularity as it approaches humans (e.g. "bacteria","mouse", "mouse chimeric", "human").'
             format:
             is_exact: false
             possible_values:
@@ -9930,7 +9930,7 @@ other:
                     type: string
                   type: array
                 sequence:
-                  description: 'The amino acid sequence as a string of 1-letter amino acids, from N-term to C-term. Lower-case letters represent D-amino acids, while upper-case are the standard L-amino acids.'
+                  description: 'The nucleic acid sequence as a string of 1-letter nucleobase codes.'
                   format:
                   is_exact: false
                   possible_values:
@@ -9949,7 +9949,7 @@ other:
                   type: string
             type: array
           sugars:
-            description: 'The list of sugars (e.g. ribose, deoxyribose, morphilino) which the nucleobases connect to, as well as their sites of use within the sequence.'
+            description: 'The list of sugars (e.g. ribose, deoxyribose, morpholino) which the nucleobases connect to, as well as their sites of use within the sequence.'
             items:
               properties:
                 references:
@@ -10007,7 +10007,7 @@ other:
                 description: 'A reference to the parent substance which this substance further qualifies. This tends to be null if this record is a "whole" structurally diverse record, and points back to the "whole" record if the part or other qualification is present.'
                 properties:
                   linking_id:
-                    description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                    description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                     format:
                     is_exact: false
                     possible_values:
@@ -10039,7 +10039,7 @@ other:
                     possible_values:
                     type: string
                   substance_class:
-                    description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                    description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                     format:
                     is_exact: false
                     possible_values:
@@ -10058,7 +10058,7 @@ other:
                     type: string
                 type: object
               polymer_class:
-                description: 'A general classication of the polymer type (e.g. "homopolymer", "copolymer").'
+                description: 'A general classification of the polymer type (e.g. "homopolymer", "copolymer").'
                 format:
                 is_exact: false
                 possible_values:
@@ -10171,7 +10171,7 @@ other:
                 type: string
             type: object
           idealized_structure:
-            description: 'A form of the structure which is meant for communicating a more accurate, but sometimes less intuitive view of the polymeric structure. This form of the polymer definition is also not meant to be an exhaustive cannonical form, but is meant to be the most compatible aranagement possible for unerstanding the structural units.'
+            description: 'A form of the structure which is meant for communicating a more accurate, but sometimes less intuitive view of the polymeric structure. This form of the polymer definition is also not meant to be an exhaustive canonical form, but is meant to be the most compatible arrangement possible for understanding the structural units.'
             properties:
               charge:
                 description: 'The net charge of the structure.'
@@ -10280,7 +10280,7 @@ other:
                       possible_values:
                       type: float
                     non_numeric_value:
-                      description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                      description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                       format:
                       is_exact: false
                       possible_values:
@@ -10294,7 +10294,7 @@ other:
                         type: string
                       type: array
                     type:
-                      description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', etc.)."
+                      description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', etc.)."
                       format:
                       is_exact: false
                       possible_values:
@@ -10321,7 +10321,7 @@ other:
                   description: 'A reference to the substance which is used as a starting material or monomer.'
                   properties:
                     linking_id:
-                      description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                      description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                       format:
                       is_exact: false
                       possible_values:
@@ -10353,7 +10353,7 @@ other:
                       possible_values:
                       type: string
                     substance_class:
-                      description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                      description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                       format:
                       is_exact: false
                       possible_values:
@@ -10438,7 +10438,7 @@ other:
                       possible_values:
                       type: string
                     non_numeric_value:
-                      description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                      description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                       format:
                       is_exact: false
                       possible_values:
@@ -10452,7 +10452,7 @@ other:
                         type: string
                       type: array
                     type:
-                      description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', etc.)."
+                      description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', etc.)."
                       format:
                       is_exact: false
                       possible_values:
@@ -10524,7 +10524,7 @@ other:
               possible_values:
               type: string
             parameters:
-              description: 'The list of paramaters needed to define the conditions, context or environment of applicability for the property value specified.'
+              description: 'The list of parameters needed to define the conditions, context or environment of applicability for the property value specified.'
               properties:
                 name:
                   description: 'The literal string text of a name.'
@@ -10541,7 +10541,7 @@ other:
                     type: string
                   type: array
                 type:
-                  description: "The type of parameter specified, (e.g. 'CHEMICAL', ''PHYSICAL', 'ENZYMATIC', or other)."
+                  description: "The type of parameter specified, (e.g. 'CHEMICAL', 'PHYSICAL', 'ENZYMATIC', or other)."
                   format:
                   is_exact: false
                   possible_values:
@@ -10574,7 +10574,7 @@ other:
                       possible_values:
                       type: float
                     non_numeric_value:
-                      description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                      description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                       format:
                       is_exact: false
                       possible_values:
@@ -10588,7 +10588,7 @@ other:
                         type: string
                       type: array
                     type:
-                      description: "The type of the property parameter (e.g. 'CHEMICAL', ''PHYSICAL', 'ENZYMATIC', or other)."
+                      description: "The type of the property parameter (e.g. 'CHEMICAL', 'PHYSICAL', 'ENZYMATIC', or other)."
                       format:
                       is_exact: false
                       possible_values:
@@ -10667,7 +10667,7 @@ other:
                   possible_values:
                   type: string
                 non_numeric_value:
-                  description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                  description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                   format:
                   is_exact: false
                   possible_values:
@@ -10681,7 +10681,7 @@ other:
                     type: string
                   type: array
                 type:
-                  description: "The type of property specified, (e.g. 'CHEMICAL', ''PHYSICAL', 'ENZYMATIC', or other)."
+                  description: "The type of property specified, (e.g. 'CHEMICAL', 'PHYSICAL', 'ENZYMATIC', or other)."
                   format:
                   is_exact: false
                   possible_values:
@@ -10701,7 +10701,7 @@ other:
               type: object
         type: array
       protein:
-        description: 'The definitional information of a protein substance. Contains information about the amino acid sequence, gylcosylation, classification, disulfide links and other links.'
+        description: 'The definitional information of a protein substance. Contains information about the amino acid sequence, glycosylation, classification, disulfide links and other links.'
         properties:
           disulfide_links:
             description: 'The set of disulfide links that connect different cysteine residues to each other via a sulfur-sulfur covalent bond.'
@@ -10862,7 +10862,7 @@ other:
               type: string
             type: array
           sequence_origin:
-            description: 'The original source of the amino acid sequence. This is a general category which, for organisms, typically specifies a useful general abstract taxonic level with increasing granularity as it approaches humans (e.g. "bacteria","mouse", "mouse chimeric", "human").'
+            description: 'The original source of the amino acid sequence. This is a general category which, for organisms, typically specifies a useful general abstract taxonomic level with increasing granularity as it approaches humans (e.g. "bacteria","mouse", "mouse chimeric", "human").'
             format:
             is_exact: false
             possible_values:
@@ -11004,7 +11004,7 @@ other:
                   possible_values:
                   type: float
                 non_numeric_value:
-                  description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                  description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                   format:
                   is_exact: false
                   possible_values:
@@ -11018,7 +11018,7 @@ other:
                     type: string
                   type: array
                 type:
-                  description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', etc.)."
+                  description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', etc.)."
                   format:
                   is_exact: false
                   possible_values:
@@ -11052,7 +11052,7 @@ other:
               description: 'A reference to the substance which is considered to be mediating the relationship or interaction between the two substance records. For example, in a metabolism relationship the mediator will typically be the metabolizing enzyme.'
               properties:
                 linking_id:
-                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                   format:
                   is_exact: false
                   possible_values:
@@ -11084,7 +11084,7 @@ other:
                   possible_values:
                   type: string
                 substance_class:
-                  description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                  description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                   format:
                   is_exact: false
                   possible_values:
@@ -11120,7 +11120,7 @@ other:
               description: 'A reference to the related substance (or concept) record.'
               properties:
                 linking_id:
-                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                   format:
                   is_exact: false
                   possible_values:
@@ -11152,7 +11152,7 @@ other:
                   possible_values:
                   type: string
                 substance_class:
-                  description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                  description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                   format:
                   is_exact: false
                   possible_values:
@@ -11171,7 +11171,7 @@ other:
                   type: string
               type: object
             type:
-              description: "The type of relationship (e.g. 'parent -> salt solvate', 'active moiety', 'inhibitor -> 'target', 'toxin -> conjugate' etc.)."
+              description: "The type of relationship (e.g. 'parent -> salt solvate', 'active moiety', 'inhibitor -> target', 'toxin -> conjugate' etc.)."
               format:
               is_exact: false
               possible_values:
@@ -11184,7 +11184,7 @@ other:
               type: string
         type: array
       structurally_diverse:
-        description: 'The definitional information of a structurally diverse substance. This includes informaiton about the source of the material (e.g. taxonomy for organisms) as well as the state, form and part of the source material used.'
+        description: 'The definitional information of a structurally diverse substance. This includes information about the source of the material (e.g. taxonomy for organisms) as well as the state, form and part of the source material used.'
         properties:
           developmental_stage:
             description: 'The developmental stage of the organism, when necessary to describe the material. (e.g. "adult", "larva", etc).'
@@ -11199,7 +11199,7 @@ other:
             possible_values:
             type: string
           fraction_name:
-            description: 'A specific name for the fraction which is isolated in a structirally diverse substance (e.g. "low molecular weight oils").'
+            description: 'A specific name for the fraction which is isolated in a structurally diverse substance (e.g. "low molecular weight oils").'
             format:
             is_exact: false
             possible_values:
@@ -11208,7 +11208,7 @@ other:
             description: 'The scientific name of the species which provided the ovum for a hybrid. Sometimes the left hand side of the "x" in hybrid nomenclature.'
             properties:
               linking_id:
-                description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                 format:
                 is_exact: false
                 possible_values:
@@ -11240,7 +11240,7 @@ other:
                 possible_values:
                 type: string
               substance_class:
-                description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                 format:
                 is_exact: false
                 possible_values:
@@ -11262,7 +11262,7 @@ other:
             description: 'The scientific name of the species which provided the sperm for a hybrid. Sometimes the right hand side of the "x" in hybrid nomenclature.'
             properties:
               linking_id:
-                description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                 format:
                 is_exact: false
                 possible_values:
@@ -11294,7 +11294,7 @@ other:
                 possible_values:
                 type: string
               substance_class:
-                description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                 format:
                 is_exact: false
                 possible_values:
@@ -11313,7 +11313,7 @@ other:
                 type: string
             type: object
           infra_specific_name:
-            description: 'The part of the organisms name that is more specific than the species rank.'
+            description: 'The part of the organism''s name that is more specific than the species rank.'
             format:
             is_exact: false
             possible_values:
@@ -11352,7 +11352,7 @@ other:
             description: 'A reference to the parent substance which this substance further qualifies. This tends to be null if this record is a "whole" structurally diverse record, and points back to the "whole" record if the part or other qualification is present.'
             properties:
               linking_id:
-                description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                 format:
                 is_exact: false
                 possible_values:
@@ -11384,7 +11384,7 @@ other:
                 possible_values:
                 type: string
               substance_class:
-                description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                 format:
                 is_exact: false
                 possible_values:
@@ -11431,13 +11431,13 @@ other:
             possible_values:
             type: string
           source_material_state:
-            description: 'A textual catagorization of what state the material is in, if needed (e.g. "live", "killed").'
+            description: 'A textual categorization of what state the material is in, if needed (e.g. "live", "killed").'
             format:
             is_exact: false
             possible_values:
             type: string
           source_material_type:
-            description: 'The type of source material. This is a general category which, for organisms, typically specifies a useful general abstract taxonic level with increasing granularity as it approaches humans (e.g. "plant", "fungus", "mammal", "primate", "human").'
+            description: 'The type of source material. This is a general category which, for organisms, typically specifies a useful general abstract taxonomic level with increasing granularity as it approaches humans (e.g. "plant", "fungus", "mammal", "primate", "human").'
             format:
             is_exact: false
             possible_values:
@@ -11453,7 +11453,7 @@ other:
         description: 'Chemical Structure of a chemical substance.'
         properties:
           atropisomerism:
-            description: 'Whether or not the record has atropisomerism, or has a chirality where a hindered rotation about a single bond as a resolt of steric or electronic constraints.'
+            description: 'Whether or not the record has atropisomerism, or has a chirality where there is hindered rotation about a single bond as a result of steric or electronic constraints.'
             format:
             is_exact: false
             possible_values:
@@ -11546,7 +11546,7 @@ other:
             type: string
         type: object
       substance_class:
-        description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+        description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
         format:
         is_exact: false
         possible_values:
@@ -11587,7 +11587,7 @@ other:
           is_exact: true
           type: string
           pattern:
-          description: "The specific substance identified by the unii."
+          description: "The specific substance identified by the UNII."
           possible_values:
       unii:
         type: array
@@ -15704,7 +15704,7 @@ research:
         possible_values:
         type: string
       channel_or_format:
-        description: "The channel and placement type that participant viewed as part of the experiment: Instagram reels infeed video ad, Instagram stories video ad, YouTube non-skippable preroll ad, YouTube skippable preroll ad."
+        description: "The channel and placement type that the participant viewed as part of the experiment: Instagram reels infeed video ad, Instagram stories video ad, YouTube non-skippable preroll ad, YouTube skippable preroll ad."
         format:
         is_exact: true
         possible_values:
@@ -15812,7 +15812,7 @@ research:
             possible_values:
             type: float
           the_real_cost_campaign_denominator:
-            description: "This number represents the total number of single session (not including return visitors) website visits to smokefree.gov that originated from The Real Cost campaign assets over the study period. This number is listed for each variable;"
+            description: "This number represents the total number of single session (not including return visitors) website visits to smokefree.gov that originated from The Real Cost campaign assets over the study period. This number is listed for each variable."
             format:
             is_exact: false
             possible_values:
@@ -15938,7 +15938,7 @@ research:
               possible_values:
               type: string
             telephone_or_web:
-              description: "Future quit method: Telephone quit line or web-based progra"
+              description: "Future quit method: Telephone quit line or web-based program"
               format:
               is_exact: false
               possible_values:
@@ -16237,7 +16237,7 @@ research:
               possible_values:
               type: string
       relative_addiction_menthol:
-        description: "Perceived addictiveness of menthol to non-menthol"
+        description: "Perceived addictiveness of menthol relative to non-menthol"
         format:
         is_exact: true
         possible_values:
@@ -16249,7 +16249,7 @@ research:
         possible_values:
         type: string
       quit_intentions:
-        description: "Intentions to quit smoking cigarette"
+        description: "Intentions to quit smoking cigarettes"
         format:
         is_exact: false
         possible_values:
@@ -16699,7 +16699,7 @@ transparency:
         is_exact: false
         type: string
         pattern:
-        description: "They type of letter."
+        description: "The type of letter."
         possible_values:
       letter_date:
         format:

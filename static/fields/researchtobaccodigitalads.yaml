@@ -6,7 +6,7 @@ properties:
     possible_values:
     type: string
   channel_or_format:
-    description: "The channel and placement type that participant viewed as part of the experiment: Instagram reels infeed video ad, Instagram stories video ad, YouTube non-skippable preroll ad, YouTube skippable preroll ad."
+    description: "The channel and placement type that the participant viewed as part of the experiment: Instagram reels infeed video ad, Instagram stories video ad, YouTube non-skippable preroll ad, YouTube skippable preroll ad."
     format:
     is_exact: true
     possible_values:

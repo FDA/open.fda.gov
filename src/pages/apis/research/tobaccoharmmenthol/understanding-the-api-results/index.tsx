@@ -10,9 +10,9 @@ class IndexRoute extends React.Component {
     return (
       <section className='doc-content'>
         <h2>Understanding the API Results</h2>
-        <p>For <code>search</code> queries (such as: <a href='https://api.fda.gov/tobacco/tobaccoharmmenthol.json?search=tobacco_ad_exposure.retail:Yes'>https://api.fda.gov/tobacco/tobaccoharmmenthol.json?search=tobacco_ad_exposure.retail:Yes</a>), the <code>results</code> section includes matching records returned by the API.</p>
+        <p>For <code>search</code> queries (such as: <a href='https://api.fda.gov/research/tobaccoharmmenthol.json?search=tobacco_ad_exposure.retail:Yes'>https://api.fda.gov/research/tobaccoharmmenthol.json?search=tobacco_ad_exposure.retail:Yes</a>), the <code>results</code> section includes matching records returned by the API.</p>
 
-        <p>For <code>count</code> queries (such as: <a href='https://api.fda.gov/tobacco/tobaccoharmmenthol.json?count=quit_intention'>https://api.fda.gov/tobacco/tobaccoharmmenthol.json?count=quit_intention</a>), the results section will look something like the following:</p>
+        <p>For <code>count</code> queries (such as: <a href='https://api.fda.gov/research/tobaccoharmmenthol.json?count=quit_intention'>https://api.fda.gov/research/tobaccoharmmenthol.json?count=quit_intention</a>), the results section will look something like the following:</p>
         <Highlight
           className='javascript'
           language='english'>

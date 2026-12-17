@@ -4,7 +4,7 @@
     - "Display the top sponsors filtered by route."
   countParam: "sponsor_name"
   filters:
-    - title: "All applicaitions"
+    - title: "All applications"
       searchParam: ""
     - title: "Oral"
       searchParam: 'products.route:oral'

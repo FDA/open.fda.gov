@@ -17,7 +17,7 @@ dateRange:
 tobaccoProducts:
   title: Problem reports by tobacco product
   description:
-    - The suffix .exact is required by openFDA to count the unique full phrases in the field product_type. Without it, the API will count each word in that field individually—Firm Initiated would be counted as separate values, Firm and Initiated.
+    - The suffix .exact is required by openFDA to count the unique full phrases in the field tobacco_products. Without it, the API will count each word in that field individually.
   params:
     - search the tobacco products selected by the reporter
   query: 'tobacco/problem.json?count=tobacco_products.exact'

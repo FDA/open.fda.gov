@@ -2,7 +2,7 @@ type: endpoint
 documentTitle: openFDA › Food › Adverse events API
 label: HFCS reports
 title: HFCS Reports
-description: An adverse event is submitted to the FDA to report adverse health effects and product complaints about foods and dietary supplements.
+description: An adverse event report is submitted to the FDA to report adverse health effects and product complaints about foods and dietary supplements.
 datasets:
   - HFCS
 path: /apis/food/event

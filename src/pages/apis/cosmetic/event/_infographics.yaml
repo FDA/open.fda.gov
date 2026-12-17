@@ -11,7 +11,7 @@
       searchParam: 'report_type:"Direct"'
     - title: "Expedited Report"
       searchParam: 'report_type:"Expedited (15-Day)"'
-    - title: "Reported before Modernization of Cosmetics Regulations Act"
+    - title: "Reported before Modernization of Cosmetics Regulation Act"
       searchParam: 'report_type:"Pre-MoCRA"'
   dateConstraint:
   type: Line

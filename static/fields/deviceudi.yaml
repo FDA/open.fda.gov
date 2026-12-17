@@ -1,6 +1,6 @@
 properties:
   brand_name:
-    description: "The Proprietary/Trade/Brand name of the medical device as used in device labeling or in the catalog. This information may 1) be on a label attached to a durable device, 2) be on a package of a disposable device, or 3) appear in labeling materials of an implantable device. The brand name is the name that is typically registered with USPTO and have the ® and/or TM symbol."
+    description: "The Proprietary/Trade/Brand name of the medical device as used in device labeling or in the catalog. This information may 1) be on a label attached to a durable device, 2) be on a package of a disposable device, or 3) appear in labeling materials of an implantable device. The brand name is the name that is typically registered with USPTO and has the ® and/or TM symbol."
     format:
     is_exact: true
     possible_values:
@@ -198,7 +198,7 @@ properties:
       type: object
     type: array
   has_donation_id_number:
-    description: "The Donation Identification Number is applicable to devices that are also regulated as HCT/Ps and is a number that is assigned to each donation.This number/code is required to be part of the UDI when included on the label in order to provide the means to track the device back to its manufacturing source or otherwise allow the history of the device manufacturing, packaging, labeling, distribution and use to be determined."
+    description: "The Donation Identification Number is applicable to devices that are also regulated as HCT/Ps and is a number that is assigned to each donation. This number/code is required to be part of the UDI when included on the label in order to provide the means to track the device back to its manufacturing source or otherwise allow the history of the device manufacturing, packaging, labeling, distribution and use to be determined."
     format:
     is_exact: false
     possible_values:
@@ -228,7 +228,7 @@ properties:
        'false': 'false'
     type: boolean
   has_manufacturing_date:
-    description: "The date on which a device is manufactured.This date is required to be part of the UDI when included on the label in order to provide the means to track the device back to its manufacturing source or otherwise allow the history of the device manufacturing, packaging, labeling, distribution and use to be determined."
+    description: "The date on which a device is manufactured. This date is required to be part of the UDI when included on the label in order to provide the means to track the device back to its manufacturing source or otherwise allow the history of the device manufacturing, packaging, labeling, distribution and use to be determined."
     format:
     is_exact: false
     possible_values:
@@ -485,7 +485,7 @@ properties:
           type: object
           properties:
             device_class:
-              description: "A risk based classification system for all medical devices ((Federal Food, Drug, and Cosmetic Act, section 513)."
+              description: "A risk based classification system for all medical devices (Federal Food, Drug, and Cosmetic Act, section 513)."
               format:
               is_exact: false
               possible_values:
@@ -511,7 +511,7 @@ properties:
               possible_values:
               type: string
             regulation_number:
-              description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
+              description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal Regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
               format:
               is_exact: true
               possible_values:

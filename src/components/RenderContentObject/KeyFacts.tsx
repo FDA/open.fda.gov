@@ -115,7 +115,7 @@ const timePeriod: any = {
     'covid19serology': '2020 to'
   },
   'drug': {
-    'event': 'Currently, this API includes publically releasable records submitted to the FDA through FAERS from 2004 to',
+    'event': 'Currently, this API includes publicly releasable records submitted to the FDA through FAERS from 2004 to',
     'label': 'The bulk of the data is from June 2009 (when labeling was first posted publicly in the SPL format) to the present. However, there are a small number of records from earlier than mid-2009. The last update was on',
     'ndc': 'Last updated on',
     'enforcement': '2004 to',

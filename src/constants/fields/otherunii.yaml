@@ -6,7 +6,7 @@ properties:
       is_exact: true
       type: string
       pattern:
-      description: "The specific substance identified by the unii."
+      description: "The specific substance identified by the UNII."
       possible_values:
   unii:
     type: array

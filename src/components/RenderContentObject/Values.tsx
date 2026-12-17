@@ -65,7 +65,7 @@ const Values = ({ values }: PROPS) => {
     return (
       <div className='row marg-t-2'>
         <p>
-          Fore more information, see&nbsp;
+          For more information, see&nbsp;
           <a
             className='link-external'
             href={values.value.link}

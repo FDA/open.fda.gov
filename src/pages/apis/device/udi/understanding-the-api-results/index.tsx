@@ -16,7 +16,7 @@ class IndexRoute extends React.Component {
           className='javascript'>
           {anatomy}
         </Highlight>
-        <p>For <code>count</code> queries (such as: <a href='https://api.fda.gov/device/udi.json?count=product_codes.openfda.device_class'>https://api.fda.gov/device/udi.json?count=device_class</a>), the results section will look something like the following:</p>
+        <p>For <code>count</code> queries (such as: <a href='https://api.fda.gov/device/udi.json?count=product_codes.openfda.device_class'>https://api.fda.gov/device/udi.json?count=product_codes.openfda.device_class</a>), the results section will look something like the following:</p>
         <Highlight
           className='javascript'>
           {count}
