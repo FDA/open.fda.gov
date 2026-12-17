@@ -234,7 +234,7 @@ properties:
               is_exact: false
               type: string
               pattern:
-              description: "Encoding format of the field `drugenddateformat`. Always set to `102` (YYYYMMDD)."
+              description: "Encoding format of the field `drugenddate`. Always set to `102` (YYYYMMDD)."
               possible_values:
             drugindication:
               format:
@@ -248,7 +248,7 @@ properties:
               is_exact: false
               type: string
               pattern:
-              description: "The unit for the interval in the field `drugintervaldosageunitnumb.`"
+              description: "The unit for the interval in the field `drugintervaldosageunitnumb`."
               possible_values:
                 type: one_of
                 value:
@@ -275,7 +275,7 @@ properties:
               is_exact: false
               type: string
               pattern:
-              description: "Whether the reaction occured after readministration of the drug."
+              description: "Whether the reaction occurred after readministration of the drug."
               possible_values:
                 type: one_of
                 value:
@@ -366,7 +366,7 @@ properties:
               type: string
               pattern:
               is_exact: true
-              description: "Drug name. This may be the valid trade name of the product (such as `ADVIL` or `ALEVE`) or the generic name (such as `IBUPROFEN`). This field is not systematically normalized. It may contain misspellings or idiosyncratic descriptions of drugs, such as combination products such as those used for birth control."
+              description: "Drug name. This may be the valid trade name of the product (such as `ADVIL` or `ALEVE`) or the generic name (such as `IBUPROFEN`). This field is not systematically normalized. It may contain misspellings or idiosyncratic descriptions of drugs, including combination products such as those used for birth control."
               possible_values:
             openfda:
               type: object
@@ -436,7 +436,7 @@ properties:
                     is_exact: true
                     type: string
                     pattern:
-                    description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]."
+                    description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]`)."
                     possible_values:
                 pharm_class_epc:
                   type: array
@@ -445,7 +445,7 @@ properties:
                     is_exact: true
                     type: string
                     pattern:
-                    description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`."
+                    description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`)."
                     possible_values:
                 pharm_class_pe:
                   type: array
@@ -454,7 +454,7 @@ properties:
                     is_exact: true
                     type: string
                     pattern:
-                    description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`."
+                    description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`)."
                     possible_values:
                 pharm_class_moa:
                   type: array
@@ -463,7 +463,7 @@ properties:
                     is_exact: true
                     type: string
                     pattern:
-                    description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`."
+                    description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`)."
                     possible_values:
                 product_ndc:
                   type: array
@@ -494,7 +494,7 @@ properties:
                     is_exact: true
                     type: string
                     pattern:
-                    description: "The route of administation of the drug product."
+                    description: "The route of administration of the drug product."
                     possible_values:
                       type: reference
                       value:
@@ -590,14 +590,14 @@ properties:
         is_exact: false
         type: string
         pattern:
-        description: "Age of the patient when the event first occured."
+        description: "Age of the patient when the event first occurred."
         possible_values:
       patientonsetageunit:
         format:
         is_exact: false
         type: string
         pattern:
-        description: "The unit for the interval in the field `patientonsetage.`"
+        description: "The unit for the interval in the field `patientonsetage`."
         possible_values:
           type: one_of
           value:
@@ -636,7 +636,7 @@ properties:
               is_exact: true
               type: string
               pattern:
-              description: "Patient reaction, as a MedDRA term. Note that these terms are encoded in British English. For instance, diarrhea is spelled `diarrohea`. MedDRA is a standardized medical terminology."
+              description: "Patient reaction, as a MedDRA term. Note that these terms are encoded in British English. For instance, diarrhea is spelled `diarrhoea`. MedDRA is a standardized medical terminology."
               possible_values:
                 type: reference
                 value:
@@ -760,14 +760,14 @@ properties:
         is_exact: false
         type: string
         pattern:
-        description: "The type of organization receiving the report. The value,`6`, is only specified if it is `other`, otherwise it is left blank."
+        description: "The type of organization receiving the report. The value, `6`, is only specified if it is `other`; otherwise, it is left blank."
         possible_values:
           type: one_of
           value:
             '6': "Other"
   reportduplicate:
     type: object
-    description: "If a report is a duplicate or more recent version than a previously submitted report, this field will provide additional details on source provider."
+    description: "If a report is a duplicate or a more recent version of a previously submitted report, this field will provide additional details on the source provider."
     properties:
       duplicatenumb:
         format:
@@ -808,7 +808,7 @@ properties:
     is_exact: false
     type: string
     pattern:
-    description: "The version number of the `safetyreportid`. Multiple versions of the same report may exist, it is generally best to only count the latest report and disregard others. openFDA will only return the latest version of a report."
+    description: "The version number of the `safetyreportid`. Multiple versions of the same report may exist; it is generally best to only count the latest report and disregard others. openFDA will only return the latest version of a report."
     possible_values:
   sender:
     type: object
@@ -818,14 +818,14 @@ properties:
         is_exact: true
         type: string
         pattern:
-        description: "Name of the organization sending the report. Because FDA is providing these reports to you, the value is always `FDA-Public Use.`"
+        description: "Name of the organization sending the report. Because FDA is providing these reports to you, the value is always `FDA-Public Use`."
         possible_values:
       sendertype:
         format: int32
         is_exact: false
         type: string
         pattern:
-        description: "The name of the organization sending the report. Because FDA is providing these reports to you, the value is always `2`."
+        description: "The type of organization sending the report. Because FDA is providing these reports to you, the value is always `2`."
         possible_values:
           type: one_of
           value:

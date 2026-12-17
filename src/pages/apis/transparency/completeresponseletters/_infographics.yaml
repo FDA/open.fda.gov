@@ -2,7 +2,7 @@
   short: "Search Term Frequency"
   dataset: CRL
   description:
-    - "Distribution of search term frequencies in the approved CRLs by date"
+    - "Distribution of search term frequencies in the CRLs by date"
   countParam: "letter_type"
   filters:
     - title: "Letters from the Division of Hematology Products"

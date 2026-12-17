@@ -10,8 +10,8 @@ class IndexRoute extends React.Component {
     return (
       <section className='doc-content'>
         <h2>Substance Data Overview</h2>
-        <p>FDA is a key source for substance information that is precise to the molecular level for use internally and externally (where appropriate).  FDA’s Health Informatics program defines these substances, assigns unique identifiers (UNIIs), and collaborates with internal and external stakeholders worldwide to define requirements and provides content for the ISO compliant Global Substance Registration System (GSRS) currently in development at NIH.</p>
-        <p>The overall purpose of the joint FDA/USP Substance Registration System (SRS) is to support health information technology initiatives by generating unique ingredient identifiers (UNIIs) for substances in drugs, biologics, foods, and devices. The UNII is a non- proprietary, free, unique, unambiguous, non semantic, alphanumeric identifier based on a substance’s molecular structure and/or descriptive information.</p>
+        <p>FDA is a key source for substance information that is precise to the molecular level for use internally and externally (where appropriate).  FDA’s Health Informatics program defines these substances, assigns unique identifiers (UNIIs), and collaborates with internal and external stakeholders worldwide to define requirements and provide content for the ISO compliant Global Substance Registration System (GSRS) currently in development at NIH.</p>
+        <p>The overall purpose of the joint FDA/USP Substance Registration System (SRS) is to support health information technology initiatives by generating unique ingredient identifiers (UNIIs) for substances in drugs, biologics, foods, and devices. The UNII is a non-proprietary, free, unique, unambiguous, non-semantic, alphanumeric identifier based on a substance’s molecular structure and/or descriptive information.</p>
         <p>The UNII is:</p>
         <ul>
           <li>One of the core components of the United States Federal Medication Terminology.</li>

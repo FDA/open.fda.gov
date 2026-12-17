@@ -14,7 +14,7 @@ class IndexRoute extends React.Component {
         <p>Each enforcement report consists of two major sections:</p>
         <ul>
           <li><strong>Enforcement report data:</strong> General information about the enforcement report.</li>
-          <li><strong>An openfda section:</strong> An annotation with additional product identifiers, such as UPC and brand name, of the drug products listed in the enforcement report, if available.</li>
+          <li><strong>An openfda section:</strong> An annotation with additional product identifiers, such as UPC and brand name, of the device products listed in the enforcement report, if available.</li>
         </ul>
         <p>The data format of RES enforcement reports changed in June 2012. In openFDA API results, reports from before that time do not contain the following fields:</p>
         <ul>

@@ -364,7 +364,7 @@ properties:
         is_exact: false
         type: string
         pattern:
-        description: "Important details notes about openFDA data and limitations of the dataset."
+        description: "Important details and notes about openFDA data and limitations of the dataset."
         possible_values:
       license:
         format:

@@ -10,13 +10,13 @@ The U.S. Food and Drug Administration (“FDA”) offers some of its public data
 
 ## Scope
 
-The service (“openFDA”) through which you may access FDA public data is subject to these terms. Use of openFDA constitutes acceptance to this Agreement.
+The service (“openFDA”) through which you may access FDA public data is subject to these terms. Use of openFDA constitutes acceptance of this Agreement.
 
 ### Data Rights and Usage
 
-Unless otherwise noted, the content, data, documentation, code, and related materials on openFDA is public domain and made available with a Creative Commons CC0 1.0 Universal dedication. In short, FDA waives all rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute, and perform the work, even for commercial purposes, all without asking permission. FDA makes no warranties about the work, and disclaims liability for all uses of the work, to the fullest extent permitted by applicable law.
+Unless otherwise noted, the content, data, documentation, code, and related materials on openFDA are public domain and made available with a Creative Commons CC0 1.0 Universal dedication. In short, FDA waives all rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute, and perform the work, even for commercial purposes, all without asking permission. FDA makes no warranties about the work, and disclaims liability for all uses of the work, to the fullest extent permitted by applicable law.
 
-Some data on openFDA may not be public domain, such as copies of copyrightable works made available to the FDA by private entities. FDA may make these works available under the fair use provision of the Copyright Act or as a result of regulatory directives. Therefore, your rights to use those works may be similarly limited. Works where CC0 do not apply will be clearly marked by a warning in the relevant documentation (for example: “This data is not in the public domain. Third party copy rights may apply.”).
+Some data on openFDA may not be public domain, such as copies of copyrightable works made available to the FDA by private entities. FDA may make these works available under the fair use provision of the Copyright Act or as a result of regulatory directives. Therefore, your rights to use those works may be similarly limited. Works where CC0 does not apply will be clearly marked by a warning in the relevant documentation (for example: “This data is not in the public domain. Third party copyrights may apply.”).
 
 ### Attribution
 
@@ -34,11 +34,11 @@ If you wish to terminate this Agreement, you may do so by refraining from furthe
 
 ### Changes
 
-FDA reserves the right, at its sole discretion, to modify or replace this Agreement, in whole or in part. Your continued use of or access to openFDA following posting of any changes to this Agreement constitutes acceptance of those modified terms. FDA may in the future, offer new services and/or features through openFDA. Such new features and/or services shall be subject to the terms and conditions of this Agreement.
+FDA reserves the right, at its sole discretion, to modify or replace this Agreement, in whole or in part. Your continued use of or access to openFDA following posting of any changes to this Agreement constitutes acceptance of those modified terms. FDA may, in the future, offer new services and/or features through openFDA. Such new features and/or services shall be subject to the terms and conditions of this Agreement.
 
 ### Disclaimer of Warranties
 
-The openFDA platform is provided “as is” and on an “as-available” basis. While we will do our best to ensure the service is available and functional as much as possible, FDA hereby disclaim all warranties of any kind, express or implied, including without limitation the warranties of merchantability, fitness for a particular purpose, and non-infringement. FDA makes no warranty that openFDA data will be error free or that access thereto will be continuous or uninterrupted.
+The openFDA platform is provided “as is” and on an “as-available” basis. While we will do our best to ensure the service is available and functional as much as possible, FDA hereby disclaims all warranties of any kind, express or implied, including without limitation the warranties of merchantability, fitness for a particular purpose, and non-infringement. FDA makes no warranty that openFDA data will be error free or that access thereto will be continuous or uninterrupted.
 
 ### Limitations on Liability
 
@@ -52,7 +52,7 @@ This Agreement constitutes the entire Agreement between FDA and you concerning t
 
 Any disputes arising out of this Agreement and access to or use of openFDA shall be governed by federal law.
 
-### No Waiver Rights
+### No Waiver of Rights
 
 FDA’s failure to exercise or enforce any right or provision of this Agreement shall not constitute waiver of such right or provision.
 

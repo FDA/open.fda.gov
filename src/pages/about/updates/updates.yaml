@@ -50,7 +50,7 @@ updates:
   - title: openFDA Community App webpage
     path: /community/
     date: 2016-09-26
-    desc: "Community created apps can now be found directly on the openFDA website."
+    desc: "Community-created apps can now be found directly on the openFDA website."
   - title: "New Dataset: Unique Device Identifier"
     path: /apis/device/udi/
     date: 2016-09-26

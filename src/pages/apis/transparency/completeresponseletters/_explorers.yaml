@@ -9,9 +9,9 @@ letter22:
 evalIII:
   params:
     - search for letters under the approval of the Office of Drug Evaluation III
-    - limit to 5 record.
+    - limit to 5 records.
   query: 'transparency/crl.json?search=approver_center:"Office of Drug Evaluation III"&limit=5'
   description:
-    - This query searches for letters under the appoval of the Office of Drug Evaluation III and returns 5 results
+    - This query searches for letters under the approval of the Office of Drug Evaluation III and returns 5 results
   title: Letters under the approval of the Office of Drug Evaluation III
 

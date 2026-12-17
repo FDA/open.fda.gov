@@ -122,7 +122,7 @@
                 "fn": "openFDA",
                 "hasEmail": "mailto:open@fda.hhs.gov"
             },
-            "description": "Epidemiologic investigations conducted by health officials in California, Colorado, and Minnesota revealed several restaurants or events where more than one person who fell ill with Salmonella Enteriditis had eaten. Information from these investigations suggested that shell eggs were the likely source of infections in many of these restaurants or events. And on August 13, 2010, Wright County Egg of Galt, Iowa, conducted a nationwide voluntary recalls of shell eggs that it had shipped since May 19, 2010. ",
+            "description": "Epidemiologic investigations conducted by health officials in California, Colorado, and Minnesota revealed several restaurants or events where more than one person who fell ill with Salmonella Enteritidis had eaten. Information from these investigations suggested that shell eggs were the likely source of infections in many of these restaurants or events. And on August 13, 2010, Wright County Egg of Galt, Iowa, conducted a nationwide voluntary recall of shell eggs that it had shipped since May 19, 2010. ",
             "distribution": [
             {
                 "downloadURL": "http://www.accessdata.fda.gov/scripts/shelleggsrecall/ShellEggsRecallList2010.xml",
@@ -159,7 +159,7 @@
                 "fn": "Glenda R. Lewis",
                 "hasEmail": "mailto:retailfoodprotectionteam@fda.hhs.gov"
             },
-            "description": "The Food Code Reference System (FCRS) is a searchable database that provides access to FDA�s interpretative positions and responses to questions related to the FDA Food Code.  Users of the FCRS can search the database using dropdown menus, keywords and date. This system is a searchable repository of food code interpretations.  There are no exportable data sets.  All reports are in PDF format.",
+            "description": "The Food Code Reference System (FCRS) is a searchable database that provides access to FDA’s interpretative positions and responses to questions related to the FDA Food Code.  Users of the FCRS can search the database using dropdown menus, keywords and date. This system is a searchable repository of food code interpretations.  There are no exportable data sets.  All reports are in PDF format.",
             "distribution": [
             {
                 "description": "This system is a searchable repository of food code interpretations.  There are no exportable data sets.  All reports are in PDF format.  ",
@@ -298,7 +298,7 @@
                 "fn": "openFDA",
                 "hasEmail": "mailto:open@fda.hhs.gov"
             },
-            "description": "MedWatch alerts provide timely new safety information on human drugs, medical devices, vaccines and other biologics, dietary supplements, and cosmetics. The alerts contain actionable information that may impact both treatment and diagnostic choices for healthcare professional and patient.",
+            "description": "MedWatch alerts provide timely new safety information on human drugs, medical devices, vaccines and other biologics, dietary supplements, and cosmetics. The alerts contain actionable information that may impact both treatment and diagnostic choices for healthcare professionals and patients.",
             "distribution": [
             {
                 "downloadURL": "http://www.fda.gov/downloads/Safety/MedWatch/SafetyInformation/UCM189811.zip",
@@ -382,7 +382,7 @@
             "identifier": "5E4326F3-B3EC-40C7-B5B9-1115F3394E94",
             "keyword": [
                 "Orange Book",
-                "Approved Drug Products with Therapuetic Equivalence Evaluations"
+                "Approved Drug Products with Therapeutic Equivalence Evaluations"
             ],
             "modified": "2014-01-08",
             "programCode": [
@@ -615,7 +615,7 @@
                     "name": "U.S. Food and Drug Administration"
                 }
             },
-            "title": "FDA Adverse Event Reporting System (FAERS): Latest Quartely Data Files",
+            "title": "FDA Adverse Event Reporting System (FAERS): Latest Quarterly Data Files",
             "landingPage": "http://www.fda.gov/Drugs/GuidanceComplianceRegulatoryInformation/Surveillance/AdverseDrugEffects/ucm082193.htm"
         },
         {
@@ -771,7 +771,7 @@
                     "name": "U.S. Food and Drug Administration"
                 }
             },
-            "title": "Clinical Investigator Inspector List (CLIIL)",
+            "title": "Clinical Investigator Inspection List (CLIIL)",
             "describedBy": "http://www.fda.gov/Drugs/GuidanceComplianceRegulatoryInformation/EnforcementActivitiesbyFDA/ucm073059.htm",
             "landingPage": "http://www.fda.gov/Drugs/InformationOnDrugs/ucm135198.htm"
         },
@@ -857,7 +857,7 @@
                 "fn": "openFDA",
                 "hasEmail": "mailto:open@fda.hhs.gov"
             },
-            "description": "Companies are required under Section 506C of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (as amended by the Food and Drug Administration Safety and Innovation Act) to notify FDA of a permanent discontinuance of certain drug products, six months in advance, or if that is not possible, as soon as practicable. These drugs include those that are life-supporting, life-sustaining or for use in the prevention or treatment of a debilitating disease or condition, including any such drug used in emergency medical care or during surgery). The discontinuations provided below reflect information received from manufacturers, and are for informational purposes only.",
+            "description": "Companies are required under Section 506C of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (as amended by the Food and Drug Administration Safety and Innovation Act) to notify FDA of a permanent discontinuance of certain drug products, six months in advance, or if that is not possible, as soon as practicable. These drugs include those that are life-supporting, life-sustaining or for use in the prevention or treatment of a debilitating disease or condition, including any such drug used in emergency medical care or during surgery. The discontinuations provided below reflect information received from manufacturers, and are for informational purposes only.",
             "distribution": [
             {
                 "downloadURL": "http://www.fda.gov/Drugs/DrugSafety/DrugShortages/ucm050794.htm",
@@ -1758,7 +1758,7 @@
                 "fn": "openFDA",
                 "hasEmail": "mailto:open@fda.hhs.gov"
             },
-            "description": "Medical device manufacturers are required to submit a premarket notification or 510(k) if they intend to introduce a device into commercial distribution for the first time or reintroduce a device that will be significantly changed or modified to the extent that its safety or effectiveness could be affected. This database of releasable 510(k)s can be searched by 510(k) number, applicant, device name or FDA product code. Summaries of safety and effectiveness information is available via the web interface for more recent records. ",
+            "description": "Medical device manufacturers are required to submit a premarket notification or 510(k) if they intend to introduce a device into commercial distribution for the first time or reintroduce a device that will be significantly changed or modified to the extent that its safety or effectiveness could be affected. This database of releasable 510(k)s can be searched by 510(k) number, applicant, device name or FDA product code. Summaries of safety and effectiveness information are available via the web interface for more recent records. ",
             "temporal": "1976-01-01/2013-12-31",
             "distribution": [
             {
@@ -2367,7 +2367,7 @@
                 "fn": "John Quinn",
                 "hasEmail": "mailto:john.quinn@fda.hhs.gov"
             },
-            "description": "POCA is a software that produces a data set used internally to assess the  safety, and feasibility of proposed proprietary drug names.  FDA product name safety evaluators have access to an internal version of the POCA system behind the FDA firewall.   Source code to develop external non-FDA instances of POCA are available at http://www.fda.gov/Drugs/ResourcesForYou/Industry/ucm400127.htm",
+            "description": "POCA is software that produces a data set used internally to assess the  safety and feasibility of proposed proprietary drug names.  FDA product name safety evaluators have access to an internal version of the POCA system behind the FDA firewall.   Source code to develop external non-FDA instances of POCA is available at http://www.fda.gov/Drugs/ResourcesForYou/Industry/ucm400127.htm",
             "distribution": [
             {
                 "mediaType": "application/pdf",
@@ -2403,7 +2403,7 @@
                 "fn": "openFDA",
                 "hasEmail": "mailto:open@fda.hhs.gov"
             },
-            "description": "Whereas not all recalls are announced in the media or on our Recalls press release page, all recalls montiored by FDA are included in FDA's weekly Enforcement Report once they are classified according to the level of hazard involved. ",
+            "description": "Whereas not all recalls are announced in the media or on our Recalls press release page, all recalls monitored by FDA are included in FDA's weekly Enforcement Report once they are classified according to the level of hazard involved. ",
             "distribution": [
             {
                 "downloadURL": "http://www.fda.gov/Safety/Recalls/EnforcementReports/default.htm",
@@ -2479,7 +2479,7 @@
                 "fn": "openFDA",
                 "hasEmail": "mailto:open@fda.hhs.gov"
             },
-            "description": "FDA is disclosing the final inspection classification for inspections related to currently marketed FDA-regulated products. The disclosure of this information is not intended to interfere with planned enforcement actions, therefore some information may be withheld from posting until such action is taken.",
+            "description": "FDA is disclosing the final inspection classification for inspections related to currently marketed FDA-regulated products. The disclosure of this information is not intended to interfere with planned enforcement actions; therefore, some information may be withheld from posting until such action is taken.",
             "distribution": [
             {
                 "downloadURL": "http://www.fda.gov/downloads/ICECI/EnforcementActions/UCM224485.xls",
@@ -2515,7 +2515,7 @@
                 "fn": "openFDA",
                 "hasEmail": "mailto:open@fda.hhs.gov"
             },
-            "description": "Disclosure of reporting citations provide the public with a rationale for the Agency�s enforcement actions and will also help to inform public and industry decision-making, allowing them to make more informed marketplace choices and help to encourage compliance.",
+            "description": "Disclosure of reporting citations provides the public with a rationale for the Agency’s enforcement actions and will also help to inform public and industry decision-making, allowing them to make more informed marketplace choices and help to encourage compliance.",
             "distribution": [
             {
                 "downloadURL": "http://www.fda.gov/ICECI/EnforcementActions/ucm346077.htm",
@@ -2590,7 +2590,7 @@
                 "fn": "openFDA",
                 "hasEmail": "mailto:open@fda.hhs.gov"
             },
-            "description": "On November 16, 1988, the President of the United States signed into law the Generic Animal Drug and Patent Restoration Act (GADPTRA). Among its major provisions, the Act extends eligibility for submission of Abbreviated New Animal Drug Applications (ANADAs) to all animal drug products approved for safety and effectiveness under the Federal Food, Drug, and Cosmetic Act. The Act also requires that each sponsor of an approved animal drug product submit to the FDA certain information regarding patents held for the animal drug or its method of use. The Act requires that this information, as well as a list of all animal drug products approved for safety and effectiveness, be made available to the public. This list must be updated monthly under the provisions of the Act. This publication, which is known as the �Green Book�, was first published in January of 1989. Updates have been added monthly since then. The list is published in its entirety each January. ",
+            "description": "On November 16, 1988, the President of the United States signed into law the Generic Animal Drug and Patent Restoration Act (GADPTRA). Among its major provisions, the Act extends eligibility for submission of Abbreviated New Animal Drug Applications (ANADAs) to all animal drug products approved for safety and effectiveness under the Federal Food, Drug, and Cosmetic Act. The Act also requires that each sponsor of an approved animal drug product submit to the FDA certain information regarding patents held for the animal drug or its method of use. The Act requires that this information, as well as a list of all animal drug products approved for safety and effectiveness, be made available to the public. This list must be updated monthly under the provisions of the Act. This publication, which is known as the “Green Book”, was first published in January of 1989. Updates have been added monthly since then. The list is published in its entirety each January. ",
             "distribution": [
             {
                 "downloadURL": "http://www.accessdata.fda.gov/scripts/animaldrugsatfda/index.cfm",
@@ -2628,7 +2628,7 @@
                 "fn": "openFDA",
                 "hasEmail": "mailto:open@fda.hhs.gov"
             },
-            "description": "The drug labels and other drug-specific information on this Web site represent the most recent drug listing information companies have submitted to the Food and Drug Administration (FDA). (See 21 CFR part 207.) The drug labeling and other information has been reformatted to make it easier to read but its content has neither been altered nor verified by FDA. The drug labeling on this Web site may not be the labeling on currently distributed products or identical to the labeling that is approved. Most OTC drugs are not reviewed and approved by FDA, however they may be marketed if they comply with applicable regulations and policies described in monographs. Drugs marked 'OTC monograph final' or OTC monograph not final' are not checked for conformance to the monograph. Drugs marked 'unapproved medical gas', 'unapproved homeopathic' or 'unapproved drug other' on this Web site have not been evaluated by FDA for safety and efficacy and their labeling has not been approved. In addition, FDA is not aware of scientific evidence to support homeopathy as effective.",
+            "description": "The drug labels and other drug-specific information on this Web site represent the most recent drug listing information companies have submitted to the Food and Drug Administration (FDA). (See 21 CFR part 207.) The drug labeling and other information has been reformatted to make it easier to read but its content has neither been altered nor verified by FDA. The drug labeling on this Web site may not be the labeling on currently distributed products or identical to the labeling that is approved. Most OTC drugs are not reviewed and approved by FDA; however, they may be marketed if they comply with applicable regulations and policies described in monographs. Drugs marked 'OTC monograph final' or 'OTC monograph not final' are not checked for conformance to the monograph. Drugs marked 'unapproved medical gas', 'unapproved homeopathic' or 'unapproved drug other' on this Web site have not been evaluated by FDA for safety and efficacy and their labeling has not been approved. In addition, FDA is not aware of scientific evidence to support homeopathy as effective.",
             "distribution": [
             {
                 "downloadURL": "http://www.fda.gov/ForIndustry/DataStandards/StructuredProductLabeling/ucm240580.htm",
@@ -2731,7 +2731,7 @@
                     "name": "U.S. Food and Drug Administration"
                 }
             },
-            "title": "Bioresearch Monitonoring Information System (BMIS)",
+            "title": "Bioresearch Monitoring Information System (BMIS)",
             "landingPage": "http://www.fda.gov/Drugs/InformationOnDrugs/ucm135162.htm"
         },
         {
@@ -2771,7 +2771,7 @@
             "references": [
                 "http://www.accessdata.fda.gov/scripts/cder/ob/default.cfm"
             ],
-            "title": "Approved Drug Products with Therapuetic Equivalence Evaluations (Orange Book)",
+            "title": "Approved Drug Products with Therapeutic Equivalence Evaluations (Orange Book)",
             "landingPage": "http://www.fda.gov/Drugs/InformationOnDrugs/ucm129662.htm"
         },
         {
@@ -2822,7 +2822,7 @@
                 "fn": "openFDA",
                 "hasEmail": "mailto:open@fda.hhs.gov"
             },
-            "description": "The Drug Listing Act of 1972 requires registered drug establishments to provide the Food and Drug Administration (FDA) with a current list of all drugs manufactured, prepared, propagated, compounded, or processed by it for commercial distribution. (See Section 510 of the Federal Food, Drug, and Cosmetic Act (Act) (21 U.S.C. � 360)). Drug products are identified and reported using a unique, three-segment number, called the National Drug Code (NDC), which serves as a universal product identifier for drugs. FDA publishes the listed NDC numbers and the information submitted as part of the listing information in the NDC Directory which is updated daily.",
+            "description": "The Drug Listing Act of 1972 requires registered drug establishments to provide the Food and Drug Administration (FDA) with a current list of all drugs manufactured, prepared, propagated, compounded, or processed by them for commercial distribution. (See Section 510 of the Federal Food, Drug, and Cosmetic Act (Act) (21 U.S.C. § 360)). Drug products are identified and reported using a unique, three-segment number, called the National Drug Code (NDC), which serves as a universal product identifier for drugs. FDA publishes the listed NDC numbers and the information submitted as part of the listing information in the NDC Directory, which is updated daily.",
             "distribution": [
             {
                 "downloadURL": "http://www.fda.gov/downloads/Drugs/DevelopmentApprovalProcess/UCM070838.zip",

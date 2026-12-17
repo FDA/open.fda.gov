@@ -47,7 +47,7 @@ class IndexRoute extends React.Component {
           <li><p>Fields native to records served by that endpoint.</p></li>
           <li><p>Harmonized <code>openFDA</code> fields, if they exist.</p></li>
         </ul>
-        <p>openFDA does not rewrite original records. These additional fields are annotations, in special <code>openfda</code> dictionary of values.</p>
+        <p>openFDA does not rewrite original records. These additional fields are annotations, in a special <code>openfda</code> dictionary of values.</p>
 
         <h2>Harmonization Chart</h2>
         <p>The below chart provides the specific fields which are harmonized in each category. Note that not all datasets utilize harmonization.</p>
@@ -62,7 +62,7 @@ class IndexRoute extends React.Component {
         <p>The documentation below describes fields that you may find in an <code>openfda</code> section of an API result. They are organized by the dataset from which they originate.</p>
         <div>
           <h2>NDC</h2>
-          <p>NDC stands for <a href="http://www.fda.gov/Drugs/InformationOnDrugs/ucm142438.htm">National Drug Code</a>. The Drug Listing Act of 1972 requires registered drug establishments to provide the FDA with a current list of all drugs manufactured, prepared, propagated, compounded, or processed by it for commercial distribution. (See Section 510 of the Federal Food, Drug, and Cosmetic Act (Act) (21 U.S.C. § 360)).</p>
+          <p>NDC stands for <a href="http://www.fda.gov/Drugs/InformationOnDrugs/ucm142438.htm">National Drug Code</a>. The Drug Listing Act of 1972 requires registered drug establishments to provide the FDA with a current list of all drugs manufactured, prepared, propagated, compounded, or processed by them for commercial distribution. (See Section 510 of the Federal Food, Drug, and Cosmetic Act (Act) (21 U.S.C. § 360)).</p>
           <p>Drug products are identified and reported using a unique, three-segment number, called the National Drug Code (NDC), which serves as a universal product identifier for drugs.</p>
           <p>Several NDC dataset fields are used to annotate records in openFDA.</p>
           <Fields
@@ -83,7 +83,7 @@ class IndexRoute extends React.Component {
 
         <div>
           <h2>UNII</h2>
-          <p>UNII stands for <a href="http://www.fda.gov/forindustry/datastandards/substanceregistrationsystem-uniqueingredientidentifierunii/default.htm">Unique Ingredient Identifier</a>. The overall purpose of the joint FDA/USP Substance Registration System (SRS) is to support health information technology initiatives by generating unique ingredient identifiers (UNIIs) for substances in drugs, biologics, foods, and devices. The UNII is a non- proprietary, free, unique, unambiguous, non semantic, alphanumeric identifier based on a substance’s molecular structure and/or descriptive information.</p>
+          <p>UNII stands for <a href="http://www.fda.gov/forindustry/datastandards/substanceregistrationsystem-uniqueingredientidentifierunii/default.htm">Unique Ingredient Identifier</a>. The overall purpose of the joint FDA/USP Substance Registration System (SRS) is to support health information technology initiatives by generating unique ingredient identifiers (UNIIs) for substances in drugs, biologics, foods, and devices. The UNII is a non-proprietary, free, unique, unambiguous, non-semantic, alphanumeric identifier based on a substance’s molecular structure and/or descriptive information.</p>
           <Fields
             data={field_list['UNII']}
             fields={fields}

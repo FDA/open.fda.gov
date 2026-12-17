@@ -40,11 +40,11 @@ class IndexRoute extends React.Component {
         </ul>
 
         <h3>How do I request a copy of a submitted report?</h3>
-        <p>If you submitted the report - you may view your submission by following the instructions found in the Frequently Asked Questions about the Safety Reporting Portal, see <a href="https://www.safetyreporting.hhs.gov/SRP2/en/FAQ.aspx" target="_blank" rel="noopener noreferrer">How do I view a submitted report?</a>.</p>
+        <p>If you submitted the report, you may view your submission by following the instructions found in the Frequently Asked Questions about the Safety Reporting Portal; see <a href="https://www.safetyreporting.hhs.gov/SRP2/en/FAQ.aspx" target="_blank" rel="noopener noreferrer">How do I view a submitted report?</a></p>
         <p>You can <a href="https://www.fda.gov/regulatory-information/freedom-information/how-make-foia-request" target="_blank" rel="noopener noreferrer">request a copy of reports</a> submitted by others under the <a href="https://www.fda.gov/regulatory-information/freedom-information" target="_blank" rel="noopener noreferrer">Freedom of Information Act.</a> Per the provisions of the FOIA and the Privacy Act, access to personally identifiable information cannot be given to unauthorized third parties without the individuals' written consent and will not be included in the responses to these requests.</p>
 
         <h3>How do I report a problem with a tobacco product?</h3>
-        <p>Anyone can <a href="https://www.fda.gov/tobacco-products/tobacco-science-research/safety-reporting-portal-tobacco-products" target="_blank" rel="noopener noreferrer">report a problem with a tobacco product</a> including damaged, defective, or contaminated tobacco products, or tobacco products that may have caused health or safety problems.</p>
+        <p>Anyone can <a href="https://www.fda.gov/tobacco-products/tobacco-science-research/safety-reporting-portal-tobacco-products" target="_blank" rel="noopener noreferrer">report a problem with a tobacco product</a>, including damaged, defective, or contaminated tobacco products, or tobacco products that may have caused health or safety problems.</p>
 
         <h3>Responsible use of the data</h3>
         <p>Do not rely on openFDA to make decisions regarding medical care. Always speak to your health provider about the risks and benefits of FDA-regulated products. We may limit or otherwise restrict your access to the API in line with our <Link to="/terms/">Terms of Service</Link>.</p>

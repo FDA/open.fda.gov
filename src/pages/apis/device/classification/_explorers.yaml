@@ -9,10 +9,10 @@ oneDevice:
 nob:
   title: One classification for a NOB product code
   description:
-    - search for all records with `product_code` equals `NOB`.
+    - search for all records with `product_code` equal to `NOB`.
     - See [searchable fields](/apis/device/classification/searchable-fields/) for more fields you can use to count and understand the nature of device classification.
   params:
-    - search for all records with `product_code` equals `LWP`.
+    - search for all records with `product_code` equal to `NOB`.
     - limit to 1 record.
   query: 'device/classification.json?search=product_code:NOB&limit=1'
 topFei:

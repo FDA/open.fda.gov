@@ -39,7 +39,7 @@ properties:
         possible_values:
         type: float
       the_real_cost_campaign_denominator:
-        description: "This number represents the total number of single session (not including return visitors) website visits to smokefree.gov that originated from The Real Cost campaign assets over the study period. This number is listed for each variable;"
+        description: "This number represents the total number of single session (not including return visitors) website visits to smokefree.gov that originated from The Real Cost campaign assets over the study period. This number is listed for each variable."
         format:
         is_exact: false
         possible_values:

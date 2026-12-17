@@ -23,7 +23,7 @@ provider:
   name: 'FDA'
   link: 'http://www.fda.gov/'
 additionalContent:
-  - 'Drugs@FDA allows you to search for official information about FDA approved innovator (brand name) and generic drugs and therapeutic biological products.'
+  - 'Drugs@FDA allows you to search for official information about FDA-approved innovator (brand name) and generic drugs and therapeutic biological products.'
   - 'Drugs@FDA contains information about the following FDA-approved products for human use:'
   - 'Prescription brand-name drug products, generic drug products, and many therapeutic biological products'
   - 'Over-the-counter brand-name and generic drugs'

@@ -404,7 +404,7 @@ properties:
           possible_values:
           type: string
   relative_addiction_menthol:
-    description: "Perceived addictiveness of menthol to non-menthol"
+    description: "Perceived addictiveness of menthol relative to non-menthol"
     format:
     is_exact: true
     possible_values:
@@ -416,7 +416,7 @@ properties:
     possible_values:
     type: string
   quit_intentions:
-    description: "Intentions to quit smoking cigarette"
+    description: "Intentions to quit smoking cigarettes"
     format:
     is_exact: false
     possible_values:
