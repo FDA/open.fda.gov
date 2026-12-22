@@ -22,12 +22,8 @@
   url: 'https://statim.app/'
 - title: "BeneDoc"
   url: 'https://benedoc.co/'
-- title: "Shortage Watch"
-  url: "https://shortagewatch.netlify.app"
 - title: "Humanome"
   url: "https://humanome.co/?utm_source=openfda&utm_medium=listing&utm_campaign=data-sources-2026-10"
-- title: "DRUGPilot"
-  url: "https://drugpilot.up.railway.app/"
 - title: "Pet Med Reports"
   url: "https://petmedreports.com/"
 - title: "Recall Rundown"
@@ -48,3 +44,5 @@
   url: "https://supplementnews.com/recalls"
 - title: "CandyForKids"
   url: "https://www.candyforkids.org/ingredients/"
+- title: "PeptideTherapy.guru"
+  url: "https://peptidetherapy.guru/"
