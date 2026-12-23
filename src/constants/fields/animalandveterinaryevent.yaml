@@ -62,7 +62,7 @@ properties:
         possible_values:
         type: string
       gender:
-        description: "Described whether the affected animal(s) is male or female."
+        description: "Describes whether the affected animal(s) is male or female."
         format:
         is_exact: false
         possible_values:
@@ -106,7 +106,7 @@ properties:
               type: one_of
               value:
                 Measured: "The animal was weighed."
-                Estimated: "The animal was not weighed but an estimation of the age can be made."
+                Estimated: "The animal was not weighed but an estimation of the weight can be made."
                 Unknown: "The animal's weight is not known."
             type: string
           unit:
@@ -160,7 +160,7 @@ properties:
             Unknown: "Information is not available."
             Not Applicable: "The veterinary medicinal product was neither stopped nor re-introduced."
       atc_vet_code:
-        description: "The Anatomic Therapeutic Chemical system for the classification of substance intended for therapeutic use, which can serve as a tool for the classification of Veterinary Medicinal Products."
+        description: "The Anatomical Therapeutic Chemical system for the classification of substances intended for therapeutic use, which can serve as a tool for the classification of Veterinary Medicinal Products."
         format:
         is_exact: false
         possible_values:
@@ -303,7 +303,7 @@ properties:
           type: one_of
           value:
             Yes: "The veterinary medicinal product was used according to its labeled recommendations/directions of use."
-            No: "The veterinary medicinal product was used in an off-label use manner."
+            No: "The veterinary medicinal product was used in an off-label manner."
             Unknown: "Information is not available."
   duration:
     description: "The actual or approximate time the adverse event lasted."
@@ -435,7 +435,7 @@ properties:
         possible_values:
         type: string
       veddra_version:
-        description: "The version of VeDDRA from which the veddra codes and terms have been supplied for use in this adverse event report."
+        description: "The version of VeDDRA from which the VeDDRA codes and terms have been supplied for use in this adverse event report."
         format:
         is_exact: false
         possible_values:

@@ -7,19 +7,19 @@ oneReport:
     - limit to 1 record.
   query: 'device/registrationlisting.json?search=products.product_code:HQY&limit=1'
 regulationNumber:
-  title: One registrations and listings for 886.5850 regulation number
+  title: One registration and listing for regulation number 886.5850
   description:
     - This query searches for records matching a certain search term, and asks for a single one.
     - See [searchable fields](/apis/device/registrationlisting/searchable-fields/) for more fields you can use to narrow searches for device registrations and listings.
   params:
-  - search for all records with `products.openfda.regulation_number` equals `886.5850`
+  - search for all records with `products.openfda.regulation_number` equal to `886.5850`
   - limit to 1 record.
   query: 'device/registrationlisting.json?search=products.openfda.regulation_number:886.5850&limit=1'
 topClasses:
   title: Count of top device classes for device registrations and listings.
   description:
-    - This query is similar to the prior one, but returns a count of the most device classes.
-    - See [searchable fields](/apis/device/registrationlisting/searchable-fields/) for more fields you can use to count and understand the nature of device adverse event reports.
+    - This query is similar to the prior one, but returns a count of the most frequent device classes.
+    - See [searchable fields](/apis/device/registrationlisting/searchable-fields/) for more fields you can use to count and understand the nature of device registrations and listings.
   params:
   - search for all records.
   - count the field `products.openfda.device_class`

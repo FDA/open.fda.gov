@@ -15,11 +15,9 @@ class IndexRoute extends React.Component {
         <h2>Drug Shortages Overview</h2>
         <p>
           <a href='https://www.fda.gov/media/163858/download?attachment'>Drug Shortages</a> can occur for many reasons,
-          including manufacturing and quality problems, delays, and discontinuations. Manufacturers provide FDA most
-          drug shortage information, and the agency works closely with them to prevent or reduce the impact of
+          including manufacturing and quality problems, delays, and discontinuations. Manufacturers provide FDA with most drug shortage information, and the agency works closely with them to prevent or reduce the impact of
           shortages. When a shortage is listed as current on the Drug Shortage Database, the FDA is aware of the supply
-          situation and is working with the manufactures on efforts to mitigate the supply disruption. FDA also continue
-          to work with manufacturers on shortage prevention efforts for drugs not yet listed on the Drug Shortage
+          situation and is working with the manufacturers on efforts to mitigate the supply disruption. FDA also continues to work with manufacturers on shortage prevention efforts for drugs not yet listed on the Drug Shortage
           Database.
         </p>
 

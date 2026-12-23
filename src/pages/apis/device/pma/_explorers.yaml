@@ -12,7 +12,7 @@ oneLWP:
     - This query searches for records matching a certain search term, and asks for a single one.
     - See [searchable fields](/apis/device/pma/searchable-fields/) for more fields you can use to count and understand the nature of device PMA approval.
   params:
-    - search for all records with `product_code` equals `LWP`.
+    - search for all records with `product_code` equal to `LWP`.
     - limit to 1 record.
   query: 'device/pma.json?search=product_code:LWP&limit=1'
 topAdvisory:

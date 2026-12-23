@@ -1,7 +1,7 @@
-- title: "Adverse food and dietary supplements event reports since 2004"
+- title: "Adverse food and dietary supplement event reports since 2004"
   short: "Reports over time"
   description:
-    - "This is the openFDA API endpoint for adverse food and dietary supplements product events. An adverse event is submitted to the FDA to report adverse health effects and product complaints about food and dietary supplements."
+    - "This is the openFDA API endpoint for adverse food and dietary supplement product events. An adverse event report is submitted to the FDA to report adverse health effects and product complaints about food and dietary supplements."
   countParam: "date_created"
   filters:
     - title: "All adverse event reports"

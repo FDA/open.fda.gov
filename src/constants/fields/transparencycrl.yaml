@@ -18,7 +18,7 @@ properties:
     is_exact: false
     type: string
     pattern:
-    description: "They type of letter."
+    description: "The type of letter."
     possible_values:
   letter_date:
     format:

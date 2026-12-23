@@ -16,7 +16,7 @@ class IndexRoute extends React.Component {
           <li><strong>Application data:</strong> The top level information which contains the details of the application.</li>
           <li><strong>Product data:</strong> A list of all products included in the application with details on each.</li>
           <li><strong>Submissions data:</strong> A list of all submissions associated with the application with details of each.</li>
-          <li><strong>An openfda section:</strong> An annotation with additional identifiers associate with the application number, if available.</li>
+          <li><strong>An openfda section:</strong> An annotation with additional identifiers associated with the application number, if available.</li>
         </ul>
         <p>For <code>count</code> queries (such as: <a href='https://api.fda.gov/drug/drugsfda.json?count=products.route.exact&limit=10'>https://api.fda.gov/drug/drugsfda.json?count=products.route.exact&limit=10</a>), the results section will look something like the following:</p>
         <Highlight

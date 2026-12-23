@@ -6,7 +6,7 @@ properties:
     possible_values:
     type: string
   device_class:
-    description: "A risk based classification system for all medical devices ((Federal Food, Drug, and Cosmetic Act, section 513)."
+    description: "A risk based classification system for all medical devices (Federal Food, Drug, and Cosmetic Act, section 513)."
     format:
     is_exact: false
     possible_values:
@@ -26,7 +26,7 @@ properties:
     possible_values:
     type: string
   gmp_exempt_flag:
-    description: "An indication the device is exempt from Good Manufacturing Processes CFR 820. U.S. zip code of the Applicant. See [here](http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/315.cfm) for more detail."
+    description: "An indication that the device is exempt from Good Manufacturing Practice requirements (21 CFR Part 820). See [here](http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/315.cfm) for more detail."
     format:
     is_exact: false
     possible_values:
@@ -84,7 +84,7 @@ properties:
         'TX': "Clinical Toxicology"
     type: string
   medical_specialty_description:
-    description: "Same as above but with the codes replaced with a human readable description. Note that & and and have been removed from the descriptions as they conflicted with the API syntax)."
+    description: "Same as above but with the codes replaced with a human readable description. Note that & and and have been removed from the descriptions as they conflicted with the API syntax."
     format:
     is_exact: true
     possible_values:
@@ -101,7 +101,7 @@ properties:
         type: array
       k_number:
         items:
-          description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicates 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicates De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification. `Source`: 510(k)"
+          description: "FDA-assigned premarket notification number, including leading letters. Leading letters “BK” indicate 510(k) clearance, or Premarket Notification, cleared by Center for Biologics Evaluation and Research. Leading letters “DEN” indicate De Novo, or Evaluation of Automatic Class III Designation. Leading letter “K” indicates 510(k) clearance, or Premarket Notification. `Source`: 510(k)"
           format:
           is_exact: false
           possible_values:
@@ -123,7 +123,7 @@ properties:
     possible_values:
     type: string
   regulation_number:
-    description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
+    description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal Regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
     format:
     is_exact: true
     possible_values:

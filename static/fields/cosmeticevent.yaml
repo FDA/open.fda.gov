@@ -123,7 +123,7 @@ properties:
           "OTHER SERIOUS OR IMPORTANT MEDICAL EVENTS": "The outcome included non-specified serious medical events"
           "DEATH": "The adverse event was the death of the consumer"
           "HOSPITALIZATION": "The consumer was hospitalized"
-          "DISABILITY": "The adverse event caused the permanent disability"
+          "DISABILITY": "The adverse event caused a permanent disability"
           "REQUIRED INTERVENTION": "The adverse event caused an illness or injury serious enough to require intervention to prevent permanent impairment or disability"
           "LIFE THREATENING": "The adverse event was life threatening"
           "CONGENITAL ANOMALY": "The adverse event caused a birth defect in a baby"

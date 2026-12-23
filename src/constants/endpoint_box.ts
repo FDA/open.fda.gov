@@ -21,7 +21,7 @@ export const description: Record<NounName, Partial<Record<EndpointName, string>>
     'registrationlisting': 'The registration and listing dataset contains the location of medical device establishments and the devices manufactured at those establishments.',
     'recall': 'A recall is an action taken to address a problem with a medical device that violates FDA law. Recalls occur when a medical device is defective, when it could be a risk to health, or when it is both defective and a risk to health.',
     'enforcement': 'Medical device product recall enforcement reports.',
-    'udi': 'Global Unique Device Identification Database (GUIDID) Device Identification dataset.',
+    'udi': 'Global Unique Device Identification Database (GUDID) Device Identification dataset.',
     'covid19serology': 'Serology tests detect the presence of antibodies in the blood when the body is responding to a specific infection, like COVID-19.'
   },
   'drug': {

@@ -17,7 +17,7 @@
 - title: "Top dosage form results"
   short: "Dosage form"
   description:
-    - "Display the top dosage forms of among all products."
+    - "Display the top dosage forms among all products."
   countParam: "products.dosage_form.exact"
   filters:
     - title: "All products"
@@ -41,7 +41,7 @@
 - title: "Routes of administration"
   short: "Routes of administration"
   description:
-    - "Most drug products describe a product with a single route of administration — oral, intravenous, topical, and so forth. Click the buttons below to see the top routes of administration."
+    - "Most drug products have a single route of administration — oral, intravenous, topical, and so forth. Click the buttons below to see the top routes of administration."
   countParam: "products.route.exact"
   filters:
     - title: "All products"
