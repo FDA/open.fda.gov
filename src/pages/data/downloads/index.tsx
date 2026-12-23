@@ -33,7 +33,7 @@ import other_historicaldocument_meta from '../../apis/other/historicaldocument/_
 import other_nsde_meta from '../../apis/other/nsde/_meta.yaml'
 import other_substance_meta from '../../apis/other/substance/_meta.yaml'
 import other_unii_meta from '../../apis/other/unii/_meta.yaml'
-import research_covidmirnaandproteomics_meta from '../../apis/other/unii/_meta.yaml'
+import research_covidmirnaandproteomics_meta from '../../apis/research/covidmirnaandproteomics/_meta.yaml'
 import research_tobaccopreventionads_meta from '../../apis/research/tobaccopreventionads/_meta.yaml'
 import research_tobaccodigitalads_meta from '../../apis/research/tobaccodigitalads/_meta.yaml'
 import research_tobaccosmokefree_meta from '../../apis/research/tobaccosmokefree/_meta.yaml'
