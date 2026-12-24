@@ -7979,6 +7979,240 @@ drug:
                   name: "Universal Product Code"
                   link: "https://en.wikipedia.org/wiki/Universal_Product_Code"
     type: object
+  rems:
+    properties:
+      rems_id:
+        description: "A unique key used to identify each REMS."
+        is_exact: false
+        possible_values:
+        type: integer
+      rems_name:
+        description: "The name used on the REMS website to refer to the REMS program. Generally, single-product REMS are referred to by the brand name of the product, while shared system REMS are referred to by the name of the molecule or class to which they apply."
+        is_exact: true
+        possible_values:
+        type: string
+      rems_shared_system:
+        description: "A flag that indicates whether a REMS is a shared system REMS."
+        is_exact: false
+        possible_values:
+        type: boolean
+      website:
+        description: "A link to the application-holder's official website for the REMS."
+        is_exact: false
+        possible_values:
+        type: string
+      inactive_flag:
+        description: "A flag that indicates REMS programs that are no longer active. A REMS program may become inactive if the REMS requirement is released, if it is a single-product REMS that is incorporated into a shared system, or if all products under the REMS have been withdrawn and are published in the Federal Register (FR)."
+        is_exact: false
+        possible_values:
+        type: string
+      rems_approved_date:
+        description: "The date the REMS was approved."
+        format: date
+        is_exact: false
+        possible_values:
+        type: string
+      rems_released_date:
+        description: "The date the REMS was released."
+        format: date
+        is_exact: false
+        possible_values:
+        type: string
+      products:
+        type: array
+        items:
+          type: object
+          properties:
+            rems_product_id:
+              description: "A unique key used to identify the drug."
+              format:
+              is_exact: false
+              possible_values:
+              type: integer
+            established_name:
+              description: 'The official nonproprietary name assigned to the drug. Generally, this is the "generic" name of the drug.'
+              format:
+              is_exact: true
+              possible_values:
+              type: string
+            trade_name:
+              description: "The proprietary or brand name for the drug, where it exists. Many generic products do not have trade names."
+              format:
+              is_exact: true
+              possible_values:
+              type: string
+            dosage_form:
+              description: "The dosage form of the drug."
+              format:
+              is_exact: true
+              possible_values:
+              type: string
+            application_type:
+              description: "The type of marketing approval the drug received. A drug may be marketed under a New Drug Application (NDA), Biologics License Application (BLA), or as a generic drug under an Abbreviated New Drug Application (ANDA)."
+              format:
+              is_exact: true
+              possible_values:
+              type: string
+            application_number:
+              description: "The number assigned by FDA staff to each application. One drug can have more than one application number if it has different dosage forms or routes of administration."
+              format:
+              is_exact: false
+              possible_values:
+              type: string
+            product_number:
+              description: "The group or category of approved drugs."
+              format:
+              is_exact: true
+              possible_values:
+              type: string
+            added_date:
+              description: "The date the drug was added to the REMS. For most drugs, this is the same as the date that the REMS was initially put into place, but the dates may be different, if, for instance, a new drug is added to an existing shared system."
+              format: date
+              is_exact: false
+              possible_values:
+              type: string
+            approval_date:
+              description: "The date the drug was initially approved for marketing."
+              format: date
+              is_exact: false
+              possible_values:
+              type: string
+            withdrawal_date:
+              description: "The date published in the Federal Register announcing the drug was withdrawn from the market. If the drug was not withdrawn or the withdrawal was not announced in the Federal Register then this date will be blank."
+              format: date
+              is_exact: false
+              possible_values:
+              type: string
+            label_link:
+              description: "A link to the drug's label on DailyMed. DailyMed is a website hosted by the National Library of Medicine that provides information on the drug's current labeling. The current labeling shown on DailyMed may be different from the version that was initially approved by FDA and displayed at Drugs@FDA."
+              format:
+              is_exact: true
+              possible_values:
+              type: string
+            drugs_at_fda_link:
+              description: "A link to regulatory information about a drug at Drugs@FDA. Drugs@FDA is a catalog that provides information about FDA-approved products, including the product's approval history, FDA-approved labeling, therapeutically equivalent products, and consumer information."
+              format:
+              is_exact: true
+              possible_values:
+              type: string
+      versions:
+        type: array
+        items:
+          type: object
+          properties:
+            version_id:
+              description: "A unique key used to identify the version of the REMS."
+              format:
+              is_exact: false
+              possible_values:
+              type: integer
+            version_date:
+              description: "The date this version of the REMS was approved. The earliest version_date of the REMS is the date that the REMS was initially approved. For REMS that are no longer in place, the latest version_date indicates the date that the REMS was removed."
+              format:
+              is_exact: false
+              possible_values:
+              type: date
+            released_flag:
+              description: "A flag that indicates whether the REMS was released as of that version_date."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            moved_to_shared_system_flag:
+              description: "A flag that indicates whether the REMS was moved to a shared system as of that version_date."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            medication_guide_flag:
+              description: "A flag that indicates whether a REMS has a Medication Guide as one of its elements. Note that many REMS products have medication guides that are not part of the REMS program and are not captured here."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            communication_plan_flag:
+              description: "A flag that indicates whether this version of the REMS has a communication plan as one of its elements."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            elements_to_assure_safe_use_flag:
+              description: "A flag that indicates whether this version of the REMS has elements to assure safe use."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            implementation_system_flag:
+              description: "A flag that indicates whether this version of the REMS has an implementation system as one of its elements. This applies only to REMS with elements to assure safe use."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            prescriber_certification_flag:
+              description: "A flag that indicates whether this version of the REMS requires prescribers to become certified in order to be able to prescribe the drug. This applies only to REMS with elements to assure safe use."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            dispenser_certification_flag:
+              description: "A flag that indicates whether this version of the REMS requires dispenser to become certified in order to be able to dispense the drug. This applies only to REMS with elements to assure safe use."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            patient_enrollment_flag:
+              description: "A flag that indicates whether this version of the REMS requires patients to be enrolled in the REMS program. This applies only to REMS with elements to assure safe use."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            prescriber_training_flag:
+              description: "A flag that indicates whether the REMS provides training to prescriber as part of its Elements to Assure Safe Use."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            revision_flag:
+              description: "A flag that indicates whether this version of the REMS is a revision as defined in FDA's Draft Guidance, Risk Evaluation and Mitigation Strategies: Modifications and Revisions Guidance for Industry. REMS revisions are defined as being limited to editorial changes, corrections of typographical errors, and changes in the application holder name or address. If the flag is equal to 0, this indicates that this version of the REMS is a newly approved REMS or a modification to that REMS."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            current_approved_flag:
+              description: "A flag that indicates whether this is the most recent version of a currently approved REMS (i.e., the version of the REMS that would appear on the REMS website homepage)."
+              format:
+              is_exact: false
+              possible_values:
+              type: boolean
+            rems_goals:
+              description: "The goals for each REMS Program, as specified in the REMS Document."
+              format:
+              is_exact: true
+              possible_values:
+              type: string
+            materials:
+              type: array
+              items:
+                type: object
+                properties:
+                  material_id:
+                    description: "A unique key used to identify the material."
+                    format:
+                    is_exact: false
+                    possible_values:
+                    type: integer
+                  material_name:
+                    description: "The name used on the REMS website to refer to the material."
+                    format:
+                    is_exact: true
+                    possible_values:
+                    type: string
+                  material_link:
+                    description: "A link to the material itself at Drugs@FDA."
+                    format:
+                    is_exact: false
+                    possible_values:
+                    type: string
 food:
   enforcement:
     properties:
