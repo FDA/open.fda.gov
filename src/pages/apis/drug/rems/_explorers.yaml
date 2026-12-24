@@ -5,7 +5,7 @@ oneREMS:
   params:
     - "Search for rems id 238."
     - "Limit to 1 record."
-  query: 'drug/rems.json?search=products.application_number:238&limit=1'
+  query: 'drug/rems.json?search=rems_id:238&limit=1'
 approved2010:
   title: Approved in 2010
   description:
