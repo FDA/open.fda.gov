@@ -39,6 +39,7 @@ properties:
   products:
     type: array
     items:
+      type: object
       properties:
         rems_product_id:
           description: "A unique key used to identify the drug."
@@ -71,7 +72,6 @@ properties:
           possible_values:
           type: string
         application_number:
-          pattern: ^{3,4}[0-9]{6}$
           description: "The number assigned by FDA staff to each application. One drug can have more than one application number if it has different dosage forms or routes of administration."
           format:
           is_exact: false
@@ -116,6 +116,7 @@ properties:
   versions:
     type: array
     items:
+      type: object
       properties:
         version_id:
           description: "A unique key used to identify the version of the REMS."
@@ -142,7 +143,7 @@ properties:
           possible_values:
           type: boolean
         medication_guide_flag:
-          description: "A flag that indicates whether a REMS has a Medication Guide as one of its elements. Note that many REMS products have medication guides that are not part of the REMS program and are not captured here. For a full list of medication guides, click here."
+          description: "A flag that indicates whether a REMS has a Medication Guide as one of its elements. Note that many REMS products have medication guides that are not part of the REMS program and are not captured here."
           format:
           is_exact: false
           possible_values:
@@ -210,6 +211,7 @@ properties:
         materials:
           type: array
           items:
+            type: object
             properties:
               material_id:
                 description: "A unique key used to identify the material."

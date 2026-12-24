@@ -36,7 +36,7 @@ const source: Record<string, Record<string, string>> = {
     'orangebook': 'Approved Drug Products with Therapeutic Equivalence Evaluations (Orange Book)',
     'drugsfda': 'Drugs@FDA',
     'shortages': 'Drug Shortages',
-    'rems': 'Rems'
+    'rems': 'Drug Risk Evaluation and Mitigation Strategies (REMS)'
   },
   'other': {
     'historicaldocument': 'Historic FDA Press Releases',

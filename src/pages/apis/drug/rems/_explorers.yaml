@@ -1,9 +1,9 @@
 oneREMS:
   title: One REMS
   description:
-    - "This query searches for a specific product by rems id."
+    - "This query searches for a specific product by rems_id."
   params:
-    - "Search for rems id 238."
+    - "Search for rems_id 238."
     - "Limit to 1 record."
   query: 'drug/rems.json?search=rems_id:238&limit=1'
 approved2010:
@@ -12,9 +12,9 @@ approved2010:
     - "This query searches all rems approved in the calendar year 2010."
     - 'Date ranges are wrapped in square brackets `[]`.'
   params:
-    - "Search for all products which have `rems_approved_date` falling within 2010."
+    - "Search for all REMS which have `rems_approved_date` falling within 2010."
     - "Limit to 1 record."
-  query: 'drug/rems.json?search=rems_approved_date:[2010-01-01+TO+2010-12-31]'
+  query: 'drug/rems.json?search=rems_approved_date:[2010-01-01+TO+2010-12-31]&limit=1'
 countByType:
   title: Count of products, by application type (N = New Drug Applications and A = Abbreviated New Drug Applications)
   description:
