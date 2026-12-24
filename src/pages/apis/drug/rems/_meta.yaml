@@ -1,0 +1,12 @@
+documentTitle: openFDA › Drugs › REMS
+label: REMS
+title: REMS
+description: "The Food and Drug Administration Amendments Act of 2007 gave FDA the authority to require a Risk Evaluation and Mitigation Strategy (REMS) from manufacturers to ensure that the benefits of a drug or biological product outweigh its risks."
+datasets:
+  - REMS
+path: /apis/drug/rems
+api_path: /drug/rems
+start: 20000101
+status: drugrems
+dateConstraintKey: rems_released_date
+type: endpoint

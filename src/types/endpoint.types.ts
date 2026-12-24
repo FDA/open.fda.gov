@@ -18,6 +18,7 @@ export type EndpointName =
     | 'historicaldocument'
     | 'nsde'
     | 'substance'
+    | 'rems'
     | 'unii'
     | 'problem'
     | 'tobaccopreventionads'
