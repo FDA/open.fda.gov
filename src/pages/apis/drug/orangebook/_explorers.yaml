@@ -6,16 +6,16 @@ oneProduct:
     - "Search for application number 078687."
     - "Limit to 1 record."
   query: 'drug/orangebook.json?search=products.application_number:078687&limit=1'
-expiring2020:
-  title: Expiring in 2020
+expiring2030:
+  title: Expiring in 2030
   description:
-    - "This query searches all products that have patents and exclusivities expiring in the calendar year 2020."
+    - "This query searches all products that have patents and exclusivities expiring in the calendar year 2030."
     - 'Date ranges are wrapped in square brackets `[]`.'
   params:
-    - "Search for all products which have `patents.expiration_date` falling within 2020."
-    - "Search for all products which have `exclusivity.exclusivity_expiration_date` falling within 2020."
+    - "Search for all products which have `patents.expiration_date` falling within 2030."
+    - "Search for all products which have `exclusivity.exclusivity_expiration_date` falling within 2030."
     - "Limit to 1 record."
-  query: 'drug/orangebook.json?search=patents.expiration_date:[2020-01-01+TO+2020-12-31]+exclusivity.exclusivity_expiration_date:[2020-01-01+TO+2020-12-31]'
+  query: 'drug/orangebook.json?search=patents.expiration_date:[2030-01-01+TO+2030-12-31]+exclusivity.exclusivity_expiration_date:[2030-01-01+TO+2030-12-31]'
 singleSource:
   title: Single source products
   description:

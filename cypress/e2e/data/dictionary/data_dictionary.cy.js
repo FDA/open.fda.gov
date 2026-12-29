@@ -107,7 +107,9 @@ context('Data Dictionary', () => {
       'Label', 'NDC', 'Orange Book', 'Drugs@FDA'], 'openfda.')
     changeDataCategory(4, 'Food', ['Enforcement', 'Event'], 'meta.')
     changeDataCategory(5, 'Other', ['Historical Documents', 'NSDE', 'Substance Data', 'UNII'], '')
-    changeDataCategory(6, 'Tobacco', ['Problem'], '')
+    changeDataCategory(6, 'Research', ['Covid miRNA and Proteomics Research', 'Tobacco Prevention Ads Research',
+      'Tobacco Digital Ads Research', 'Tobacco Smokefree Research', 'Tobacco Harm Menthol Research'], '')
+    changeDataCategory(7, 'Tobacco', ['Problem'], '')
   })
 
   it('Inline table search should work', () => {

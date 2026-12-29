@@ -3,7 +3,6 @@ class EndpointPagesTestHelper {
   constructor (baseURL, apiPath) {
     this.baseURL = baseURL
     this.apiPath = apiPath
-    cy.intercept(`https://api.fda.gov/download.json`).as('download-api-call')
     cy.intercept(`https://api.fda.gov${this.apiPath}*`).as('search-api-call')
   }
 
@@ -137,7 +136,9 @@ class EndpointPagesTestHelper {
   }
 
   _waitUntilIdle () {
-    cy.wait('@download-api-call')
+    // Every chart update makes three calls to the endpoint: one for the last updated date,
+    // one for the number of matching records, and one for the counts shown in the chart.
+    cy.wait('@search-api-call')
     cy.wait('@search-api-call')
     cy.wait('@search-api-call')
     this._requestIdleCallback()
