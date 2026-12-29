@@ -90,10 +90,10 @@ properties:
       is_exact: false
       type: string
       pattern:
-      description: "The National Council for Prescription Drug Programs (NCPDP) developed the Billing Unit Standard to assist in consistent and accurate billing of pharmaceutical products. Information on the NCPDP Billing Unit Standard may be found at http://www.ncpdp.org/PDF/BUS_overview.pdfdisclaimer icon. This column may contain a NCPDP Billing Unit (GM, ML or EA)."
+      description: "The National Council for Prescription Drug Programs (NCPDP) developed the Billing Unit Standard to assist in consistent and accurate billing of pharmaceutical products. Information on the NCPDP Billing Unit Standard may be found at http://www.ncpdp.org/PDF/BUS_overview.pdf. This column may contain an NCPDP Billing Unit (GM, ML or EA)."
       possible_values:
   inactivation_date:
-    description: "The date on which registration or listing data was inactivated by FDA due to inaccuracies, incompleteness or incompliance."
+    description: "The date on which registration or listing data was inactivated by FDA due to inaccuracies, incompleteness or noncompliance."
     format: date
     is_exact: false
     possible_values:
@@ -117,7 +117,7 @@ properties:
         is_exact: false
         type: string
         pattern:
-        description: "Important details notes about openFDA data and limitations of the dataset."
+        description: "Important details and notes about openFDA data and limitations of the dataset."
         hide: true
         possible_values:
       license:

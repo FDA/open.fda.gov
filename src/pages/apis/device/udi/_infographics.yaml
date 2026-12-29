@@ -30,7 +30,7 @@
   filters:
     - title: "All UDI"
       searchParam: ""
-    - title: "By Medical Speciality associated with product_code"
+    - title: "By Medical Specialty associated with product_code"
       searchParam: "product_codes.openfda.medical_specialty_description:Surgery"
   filterByDate: false
   type: Bar

@@ -1,7 +1,7 @@
 - title: "Device recalls by product codes"
   short: "By product code"
   description:
-    - "The name and product code identify the generic category of a device for FDA assigned to a device is based upon the medical device product classification designated under 21 CFR Parts 862-892."
+    - "The name and product code identify the generic category of a device for FDA. The product code assigned to a device is based upon the medical device product classification designated under 21 CFR Parts 862-892."
   countParam: "product_code"
   filters:
     - title: "All recalls"

@@ -13,8 +13,8 @@ class IndexRoute extends React.Component {
         <p>For <code>search</code> queries (such as: <a href='https://api.fda.gov/other/nsde.json?search=package_ndc:"55700-019-60"'>https://api.fda.gov/other/nsde.json?search=package_ndc:"55700-019-60"</a>), the <code>results</code> section includes matching nsde records returned by the API.</p>
         <p>Each nsde result consists of these major sections:</p>
         <ul>
-          <li><code>Product Information:</code>These fields relate to the product itself.</li>
-          <li><code>Marketing Information:</code>Information about the marketing of the product.</li>
+          <li><code>Product Information:</code> These fields relate to the product itself.</li>
+          <li><code>Marketing Information:</code> Information about the marketing of the product.</li>
         </ul>
         <p>For count queries (such as: <a href='https://api.fda.gov/other/nsde.json?count=product_type'>https://api.fda.gov/other/nsde.json?count=product_type</a>), the results section will look something like the following:</p>
         <Highlight

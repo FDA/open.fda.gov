@@ -107,7 +107,7 @@ class ApiKey extends React.Component<{}, ApiKeyState> {
               !emailSent && showForm &&
                 <form>
                   <label>
-                    <span className='visually-hidden'>Api key form</span>
+                    <span className='visually-hidden'>API key form</span>
                     <input
                       className='marg-b-2 font-size-5 pad-1 row'
                       id='api-key'

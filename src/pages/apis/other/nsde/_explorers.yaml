@@ -16,7 +16,7 @@ byNDC:
   title: NSDE Record by NDC
 onTheMarket:
   params:
-  - search for records without a markering_end_date.
+  - search for records without a marketing_end_date.
   query: 'other/nsde.json?search=_missing_:"marketing_end_date"'
   description:
     - This query searches for records which don't have a marketing_end_date assigned, indicating that they're still on the market.

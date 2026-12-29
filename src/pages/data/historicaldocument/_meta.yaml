@@ -24,4 +24,4 @@ provider:
   name: 'FDA'
   link: 'http://www.fda.gov/'
 additionalContent:
-  - 'Historical Documents endpoint allows you to search FDA past press releases on topics of your interest'
+  - 'The Historical Documents endpoint allows you to search past FDA press releases on topics of interest to you'

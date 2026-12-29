@@ -16,7 +16,7 @@ instagramAd:
 adNumberCount:
   title: Count Records by ad_number
   description:
-    - The suffix .exact is required by openFDA to count the unique full phrases in the field product. Without it, the API will count each word in that field individually.
+    - The suffix .exact is required by openFDA to count the unique full phrases in the field ad_number. Without it, the API will count each word in that field individually.
   params:
     - count the records associated with each ad_number
   query: 'research/tobaccodigitalads.json?count=ad_number.exact'

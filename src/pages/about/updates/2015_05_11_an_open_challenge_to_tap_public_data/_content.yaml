@@ -1,19 +1,19 @@
-- "The FDA is launching its very first openFDA challenge to the developer community to take advantage of the following datasets and explore the range and extent of its impact for research."
+- "The FDA is launching its very first openFDA challenge to the developer community to take advantage of the following datasets and explore the range and extent of their impact for research."
 - ul:
   - "**Adverse events data.** FDA's publicly available drug adverse event and medication error reports, and medical device adverse event reports."
   - "**Recalls data.** Enforcement report data, containing information gathered from public notices about certain recalls of FDA-regulated products."
   - "**Labeling data.** Structured Product Labeling (SPL) data for FDA-regulated human prescription drug, OTC drug and biological product labeling."
-- 'Below you can learn more about our challenges and how to get started. Choose to focus on Adverse Events & Spikes OR Structured Product Labeling & Language. Starting with Level 1, see how far you can get. For more detailed instructions, see “How to Participate” section below.'
+- 'Below you can learn more about our challenges and how to get started. Choose to focus on Adverse Events & Spikes OR Structured Product Labeling & Language. Starting with Level 1, see how far you can get. For more detailed instructions, see the “How to Participate” section below.'
 
 - "## Background on openFDA"
-- "openFDA is an [Elasticsearch-based](https://www.elastic.co/) [API](http://apievangelist.com) that serves public FDA data about drugs, devices, and foods. It was created by FDA's Chief Health Informatics officer, Taha Kass-Hout, MD, MS and launched in Beta mode in June 2014 to facilitate easy access to public data, to ensure the security of public FDA data, and ultimately to educate the public and save lives."
+- "openFDA is an [Elasticsearch-based](https://www.elastic.co/) [API](http://apievangelist.com) that serves public FDA data about drugs, devices, and foods. It was created by FDA's Chief Health Informatics Officer, Taha Kass-Hout, MD, MS and launched in Beta mode in June 2014 to facilitate easy access to public data, to ensure the security of public FDA data, and ultimately to educate the public and save lives."
 - "The concept is to index high-value public-access data, format and document that data in developer and consumer-friendly standards, and make it available via a public-access portal that enables developers to quickly and easily use it in applications. [Learn more about openFDA](https://open.fda.gov/about/)."
 
 - "## Research challenge"
 - "### Option 1: Adverse Events & Spikes"
 - "Start with level 1 and see how far you can get."
 - ul:
-  - "**Level 1: Identify it.** Find a spike for a given drug query in the Adverse Events dataset and attempt explain it. For example, was there a recall or an enforcement report issued? Try bucketing by the following variables over time: weight, gender, or drug pairs (further broken down by drug characterization)."
+  - "**Level 1: Identify it.** Find a spike for a given drug query in the Adverse Events dataset and attempt to explain it. For example, was there a recall or an enforcement report issued? Try bucketing by the following variables over time: weight, gender, or drug pairs (further broken down by drug characterization)."
   - "**Level 2: Normalize it.** Using publicly-available health-related data (medical care claims, discharge data, emergency room data) as a normalization method —  how does the spike in the adverse event series change, if at all?"
   - "**Level 3: Automate it.** Is there an algorithm that could be used to automatically identify such spikes?"
 
@@ -26,7 +26,7 @@
 
 - "## How to Participate"
 - ul:
-  - "Choose option you're most interested in, from above."
+  - "Choose the option you're most interested in, from above."
   - "Tweet [@openFDA](http://twitter.com/openfda) with the challenge you'll be working on, using #openFDAchallenge. To level up your competition, invite your friends."
   - "Start working on a solution to the challenge either by flying solo or with a team."
   - "When you've got something to show, submit a link to your project on the [openFDA subreddit](http://www.reddit.com/r/openfda), and vote or comment on your favorites."
@@ -43,6 +43,6 @@
 - "**Question**:  How do the challenges reflect the sorts of new directions that are now possible with openFDA's APIs? <br/>"
 - "**Answer**: There are two types of challenges: enhancing the data and integrating the platform with other sources. The specific options are options meant to spark ideas. As stated above, FDA expects that there are people with great ideas we didn't think of for using openFDA. The example options also don't mean anything about FDA's regulatory or research priorities, or FDA's ideas about the public's priorities for using openFDA."
 - "**Question**: Are the challenges open-ended, i.e., is there a deadline? How long do you expect them to take for participants to start submitting? <br/>"
-- "**Answer**: The openFDA developer challenges are meant to be open-ended and to spark creative responses, as explained above. Being open-ended, there is no set beginning or ending date. The responses are expected to appear in {openFDA subreddit](http://www.reddit.com/r/openfda) whenever responders feel ready. In the meantime, questions or discussions may appear in the openFDA section of StackExchange."
+- "**Answer**: The openFDA developer challenges are meant to be open-ended and to spark creative responses, as explained above. Being open-ended, there is no set beginning or ending date. The responses are expected to appear in the [openFDA subreddit](http://www.reddit.com/r/openfda) whenever responders feel ready. In the meantime, questions or discussions may appear in the openFDA section of StackExchange."
 - "**Question**: What's next? <br/>"
-- "**Answer**: What comes next depends on all of you!  The larger community will comment and vote on the challenge responses as they get posted in {openFDA subreddit](http://www.reddit.com/r/openfda). FDA will evaluate them and decide what to do next. Meanwhile, other members of the community may also decide to take further action on any of the challenges."
+- "**Answer**: What comes next depends on all of you!  The larger community will comment and vote on the challenge responses as they get posted in the [openFDA subreddit](http://www.reddit.com/r/openfda). FDA will evaluate them and decide what to do next. Meanwhile, other members of the community may also decide to take further action on any of the challenges."

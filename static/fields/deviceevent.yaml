@@ -67,7 +67,7 @@ properties:
           possible_values:
           type: string
         date_received:
-          description: "Documentation forthcoming. TK"
+          description: "Documentation forthcoming."
           format: date
           is_exact: false
           possible_values:
@@ -95,7 +95,7 @@ properties:
           possible_values:
           type: string
         device_age_text:
-          description: "Age of the device or a best estimate, often including the unit of time used. Contents vary widely, but common patterns include: ## Mo or ## Yr (meaning number of months or years, respectively."
+          description: "Age of the device or a best estimate, often including the unit of time used. Contents vary widely, but common patterns include: ## Mo or ## Yr (meaning number of months or years, respectively)."
           format:
           is_exact: true
           possible_values:
@@ -193,13 +193,13 @@ properties:
               link: "http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm"
           type: string
         device_sequence_number:
-          description: "Number identifying this particular device. For example, the first device object will have the value 1. This is an enumeration corresponding to the number of patients involved in an adverse event."
+          description: "Number identifying this particular device. For example, the first device object will have the value 1. This is an enumeration corresponding to the number of devices involved in an adverse event."
           format:
           is_exact: true
           possible_values:
           type: string
         expiration_date_of_device:
-          description: "If available; this date is often be found on the device itself or printed on the accompanying packaging."
+          description: "If available; this date can often be found on the device itself or printed on the accompanying packaging."
           format: date
           is_exact: false
           possible_values:
@@ -291,7 +291,7 @@ properties:
         openfda:
           properties:
             device_class:
-              description: "A risk based classification system for all medical devices ((Federal Food, Drug, and Cosmetic Act, section 513)"
+              description: "A risk based classification system for all medical devices (Federal Food, Drug, and Cosmetic Act, section 513)"
               format:
               is_exact: false
               possible_values:
@@ -333,7 +333,7 @@ properties:
                 type: string
               type: array
             regulation_number:
-              description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
+              description: "The classification regulation in the Code of Federal Regulations (CFR) under which the device is identified, described, and formally classified (Code of Federal Regulations Title 21, 862.00 through 892.00). The classification regulation covers various aspects of design, clinical evaluation, manufacturing, packaging, labeling, and postmarket surveillance of the specific medical device."
               format:
               is_exact: true
               possible_values:
@@ -388,7 +388,7 @@ properties:
     possible_values:
     type: string
   distributor_state:
-    description: "User facility or importer (distributor) two-digit state code."
+    description: "User facility or importer (distributor) two-letter state code."
     format:
     is_exact: true
     possible_values:
@@ -434,7 +434,7 @@ properties:
         'Maternity ward - nursery': "Maternity ward - nursery"
         'Operating room': "Operating room"
         'Outpatient clinic/surgery': "Outpatient clinic/surgery"
-        'Patients room or ward': "Patients room or ward"
+        'Patients room or ward': "Patient's room or ward"
         'Radiology department': "Radiology department"
         'Ambulatory health care facility': "Ambulatory health care facility"
         'Ambulatory surgical center': "Ambulatory surgical center"
@@ -449,7 +449,7 @@ properties:
         'Imaging center - stationary': "Imaging center - stationary"
         'Laboratory': "Laboratory"
         'Mobile health unit': "Mobile health unit"
-        'Mri centers': "Mri centers"
+        'Mri centers': "MRI centers"
         'Psychiatric center - walk in, other': "Psychiatric center - walk in, other"
         'Tuberculosis clinic': "Tuberculosis clinic"
         'Urgent care center': "Urgent care center"
@@ -458,7 +458,7 @@ properties:
         'Psychiatric facility': "Psychiatric facility"
         'Rehabilitation center': "Rehabilitation center"
         'Retirement home': "Retirement home"
-        'Patients home': "Patients home"
+        'Patients home': "Patient's home"
         'In transit to user/medical facility': "In transit to user/medical facility"
         'Public venue': "Public venue"
         'Outdoors': "Outdoors"
@@ -488,7 +488,7 @@ properties:
         'No answer provided': "No information was provided."
     type: string
   expiration_date_of_device:
-    description: "If available; this date is often be found on the device itself or printed on the accompanying packaging."
+    description: "If available; this date can often be found on the device itself or printed on the accompanying packaging."
     format: date
     is_exact: false
     possible_values:

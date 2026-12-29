@@ -7,19 +7,19 @@ oneReport:
     - "*limit* to 1 record"
   query: 'device/recall.json?search=product_code:FOZ&limit=1'
 regulationNumber:
-  title: One recall for a *880.5200* regulation number
+  title: One recall for an *880.5200* regulation number
   description:
     - This query searches for records matching a certain search term, and asks for a single one.
-    - See [searchable fields](/apis/device/recall/searchable-fields/) for more fields you can use to narrow searches for device recall.
+    - See [searchable fields](/apis/device/recall/searchable-fields/) for more fields you can use to narrow searches for device recalls.
   params:
-    - "*search* for all records with `openfda.regulation_number` equals *880.5200*"
+    - "*search* for all records with `openfda.regulation_number` equal to *880.5200*"
     - "*limit* to 1 record"
   query: 'device/recall.json?search=openfda.regulation_number:880.5200&limit=1'
 topProductCodes:
   title: Count of top product codes for device recalls
   description:
     - This query is similar to the prior one, but returns a count of the most popular product codes.
-    - See [searchable fields](/apis/device/recall/searchable-fields/) for more fields you can use to narrow searches for device recall.
+    - See [searchable fields](/apis/device/recall/searchable-fields/) for more fields you can use to narrow searches for device recalls.
   params:
     - "*search* for all records."
     - count the field `product_code`

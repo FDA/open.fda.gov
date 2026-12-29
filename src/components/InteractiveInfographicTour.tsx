@@ -65,7 +65,7 @@ class InteractiveInfographicTour extends React.Component<InteractiveInfographicT
     const steps: Array<any> = [
       {
         target: ('#infographic-tabs'),
-        content: 'These tabs represents the different charts available to view.',
+        content: 'These tabs represent the different charts available to view.',
         placement: 'top',
         disableBeacon: true,
         placementBeacon: 'top-end'

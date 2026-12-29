@@ -37,7 +37,7 @@ class IndexRoute extends React.Component {
 
         <h3>Fields Harmonization</h3>
         <p>Different datasets use different unique identifiers, which can make it difficult to find the same device in each dataset.</p>
-        <p>openFDA features harmonization on specific identifiers to make it easier to both search for and understand the drug products returned by API queries. These additional fields are attached to records in all categories, if applicable.</p>
+        <p>openFDA features harmonization on specific identifiers to make it easier to both search for and understand the devices returned by API queries. These additional fields are attached to records in all categories, if applicable.</p>
         <p>Review the chart below to better understand which fields are harmonized.</p>
         <FieldsHarmonization
           master_harmonization={master_harmonization}
@@ -49,7 +49,7 @@ class IndexRoute extends React.Component {
 
         <h3>Disclaimer</h3>
         <p>This data should not be used as a method to collect data to issue alerts to the public, nor should it be used to track the lifecycle of a recall. FDA seeks publicity about a recall only when it believes the public needs to be alerted to a serious hazard. FDA works with industry and our state partners to publish press releases and other public notices about recalls that may potentially present a significant or serious risk to the consumer or user of the product. Subscribe to this Recall/Safety Alert feed here.</p>
-        <p>Further, FDA does not update the status of a recall after the recall has been classified according to its level of hazard. As such, the status of a recall (open, completed, or terminated) will remain unchanged after published in the Enforcement Reports.</p>
+        <p>Further, FDA does not update the status of a recall after the recall has been classified according to its level of hazard. As such, the status of a recall (open, completed, or terminated) will remain unchanged after it is published in the Enforcement Reports.</p>
         <p>When necessary, the FDA will make corrections or changes to recall information previously disclosed in a past Enforcement Report for various reasons. For instance, the firm may discover that the initial recall should be expanded to include more batches or lots of the same recalled product than formerly reported.</p>
       </section>
     )

@@ -95,7 +95,7 @@
     {
       "title": "<i><i class='datamap-infographic-header-text-bold'>Device UDIs</i> By Distribution Status</i>",
       "subtitle": "Devices",
-      "xTitle": " Medical Speciality ",
+      "xTitle": " Medical Specialty ",
       "yTitle": "Distribution",
       "type": "PieChart",
       "countBy": "commercial_distribution_status.exact",
@@ -140,7 +140,7 @@
     {
       "title": "<i><i class='datamap-infographic-header-text-bold'>Device UDIs</i> By Distribution Status</i>",
       "subtitle": "Devices",
-      "xTitle": " Medical Speciality ",
+      "xTitle": " Medical Specialty ",
       "yTitle": "Distribution",
       "type": "PieChart",
       "countBy": "commercial_distribution_status.exact",
@@ -184,7 +184,7 @@
     {
       "title": "<i><i class='datamap-infographic-header-text-bold'>Device UDIs</i> By Distribution Status</i>",
       "subtitle": "Devices",
-      "xTitle": " Medical Speciality ",
+      "xTitle": " Medical Specialty ",
       "yTitle": "Distribution",
       "type": "PieChart",
       "countBy": "commercial_distribution_status.exact",

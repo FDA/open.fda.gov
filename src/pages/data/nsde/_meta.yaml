@@ -5,7 +5,7 @@ crumbs:
   - Datasets
   - NSDE
 title: 'NDC SPL Data Element (NSDE)'
-description: 'The information in the SPL documents is for products in final marketed form..'
+description: 'The information in the SPL documents is for products in final marketed form.'
 source:
   name: 'NSDE'
   nameLong: 'NDC SPL Data Element'

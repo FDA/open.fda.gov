@@ -1,7 +1,7 @@
 - title: "Device registrations and listings by product code"
   short: "By product code"
   description:
-    - "The name and product code identify the generic category of a device for FDA assigned to a device is based upon the medical device product classification designated under 21 CFR Parts 862-892."
+    - "The name and product code identify the generic category of a device for FDA. The product code assigned to a device is based upon the medical device product classification designated under 21 CFR Parts 862-892."
   countParam: "products.product_code"
   filters:
     - title: "All registrations and listings"
@@ -17,7 +17,7 @@
 - title: "Device registrations and listings by country"
   short: "By country"
   description:
-    - "The country code on the postal delivery address of owner operator listed on the registration."
+    - "The country code on the postal delivery address of the owner operator listed on the registration."
   countParam: "registration.owner_operator.contact_address.iso_country_code"
   filters:
     - title: "All registrations and listings"

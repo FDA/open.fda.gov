@@ -10,7 +10,7 @@ properties:
           possible_values:
           type: string
         code_system:
-          description: 'The orginizational system which defines the code meaning (e.g. the originating database or classification system).'
+          description: 'The organizational system which defines the code meaning (e.g. the originating database or classification system).'
           format:
           is_exact: false
           possible_values:
@@ -61,7 +61,7 @@ properties:
     possible_values:
     type: string
   mixture:
-    description: 'A container for the mixture information necesary to define a mixture substance. This includes the mixture components and an optioanl source material reference.'
+    description: 'A container for the mixture information necessary to define a mixture substance. This includes the mixture components and an optional source material reference.'
     properties:
       components:
         description: 'A list of components found in the mixture. Each component has a type specifying whether it is a necessary/optional element of the mixture, as well as a reference to the substance it specifies.'
@@ -79,7 +79,7 @@ properties:
               description: 'A reference to the substance which is considered a component of the mixture.'
               properties:
                 linking_id:
-                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                   format:
                   is_exact: false
                   possible_values:
@@ -111,7 +111,7 @@ properties:
                   possible_values:
                   type: string
                 substance_class:
-                  description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                  description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                   format:
                   is_exact: false
                   possible_values:
@@ -130,7 +130,7 @@ properties:
                   type: string
               type: object
             type:
-              description: "The component type relative to it's mixture ('may be present (any of)', 'must be present (all of)', etc.)."
+              description: "The component type relative to its mixture ('may be present (any of)', 'must be present (all of)', etc.)."
               format:
               is_exact: false
               possible_values:
@@ -146,7 +146,7 @@ properties:
         description: 'A reference to the parent substance which this substance further qualifies. This tends to be null if this record is a "whole" structurally diverse record, and points back to the "whole" record if the part or other qualification is present.'
         properties:
           linking_id:
-            description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+            description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
             format:
             is_exact: false
             possible_values:
@@ -178,7 +178,7 @@ properties:
             possible_values:
             type: string
           substance_class:
-            description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+            description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
             format:
             is_exact: false
             possible_values:
@@ -240,7 +240,7 @@ properties:
               description: 'A reference to the substance which acts as an agent in the agent modification.'
               properties:
                 linking_id:
-                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                   format:
                   is_exact: false
                   possible_values:
@@ -270,7 +270,7 @@ properties:
                   possible_values:
                   type: string
                 substance_class:
-                  description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                  description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                   format:
                   is_exact: false
                   possible_values:
@@ -322,7 +322,7 @@ properties:
                   possible_values:
                   type: float
                 non_numeric_value:
-                  description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                  description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                   format:
                   is_exact: false
                   possible_values:
@@ -336,7 +336,7 @@ properties:
                     type: string
                   type: array
                 type:
-                  description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', etc.)."
+                  description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', etc.)."
                   format:
                   is_exact: false
                   possible_values:
@@ -355,7 +355,7 @@ properties:
                   type: string
               type: object
             modification_group:
-              description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occuring as part of a single process or event, or descriptive of the same change to the substance.'
+              description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occurring as part of a single process or event, or descriptive of the same change to the substance.'
               format:
               is_exact: false
               possible_values:
@@ -380,17 +380,17 @@ properties:
         items:
           properties:
             modification_group:
-              description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occuring as part of a single process or event, or descriptive of the same change to the substance.'
+              description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occurring as part of a single process or event, or descriptive of the same change to the substance.'
               format:
               is_exact: false
               possible_values:
               type: string
             parameters:
-              description: 'The list of paramaters needed to define the conditions, context or environment of applicability for the property value specified.'
+              description: 'The list of parameters needed to define the conditions, context or environment of applicability for the property value specified.'
               items:
                 properties:
                   amount:
-                    description: 'The amount or value which qualifies the paramater describing the physical modification (e.g. the temperature used in a heating process).'
+                    description: 'The amount or value which qualifies the parameter describing the physical modification (e.g. the temperature used in a heating process).'
                     properties:
                       average:
                         description: "The amount's numeric average if present."
@@ -411,7 +411,7 @@ properties:
                         possible_values:
                         type: float
                       non_numeric_value:
-                        description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                        description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                         format:
                         is_exact: false
                         possible_values:
@@ -425,7 +425,7 @@ properties:
                           type: string
                         type: array
                       type:
-                        description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', 'other' etc.)."
+                        description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', 'other' etc.)."
                         format:
                         is_exact: false
                         possible_values:
@@ -444,7 +444,7 @@ properties:
                         type: string
                     type: object
                   parameter_name:
-                    description: "The name of the paramater which qualifies / conditions the property's measurement or domain of applicability."
+                    description: "The name of the parameter which qualifies / conditions the property's measurement or domain of applicability."
                     format:
                     is_exact: false
                     possible_values:
@@ -492,7 +492,7 @@ properties:
           type: string
         type: array
       structural_modifications:
-        description: 'A list of structural modifications applied to this substance. A stuctural modification is a known and specific change to the original source substane described, where a description of the chemical structural change, location, and amount are feasible.'
+        description: 'A list of structural modifications applied to this substance. A structural modification is a known and specific change to the original source substance described, where a description of the chemical structural change, location, and amount is feasible.'
         items:
           properties:
             extent:
@@ -535,7 +535,7 @@ properties:
                   possible_values:
                   type: float
                 non_numeric_value:
-                  description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                  description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                   format:
                   is_exact: false
                   possible_values:
@@ -549,7 +549,7 @@ properties:
                     type: string
                   type: array
                 type:
-                  description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', etc.)"
+                  description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', etc.)"
                   format:
                   is_exact: false
                   possible_values:
@@ -574,7 +574,7 @@ properties:
               possible_values:
               type: string
             modification_group:
-              description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occuring as part of a single process or event, or descriptive of the same change to the substance.'
+              description: 'A key specifying how this modification relates to other modifications. All modifications sharing a group key are considered to be occurring as part of a single process or event, or descriptive of the same change to the substance.'
               format:
               is_exact: false
               possible_values:
@@ -583,7 +583,7 @@ properties:
               description: 'A reference to the substance which is substituting, binding or connecting to the main substance and thus modifying it. For proteins, this is most typically a full amino acid which is considered to replace an existing amino acid at a specific site. For nucleic acids, this is more commonly a full nucleotide which is also considered to replace the linkage, sugar and nucleobase at some specified site(s).'
               properties:
                 linking_id:
-                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                   format:
                   is_exact: false
                   possible_values:
@@ -615,7 +615,7 @@ properties:
                   possible_values:
                   type: string
                 substance_class:
-                  description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                  description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                   format:
                   is_exact: false
                   possible_values:
@@ -689,7 +689,7 @@ properties:
     items:
       properties:
         atropisomerism:
-          description: 'Whether or not the record has atropisomerism, or has a chirality where a hindered rotation about a single bond as a resolt of steric or electronic constraints.'
+          description: 'Whether or not the record has atropisomerism, or has a chirality where there is hindered rotation about a single bond as a result of steric or electronic constraints.'
           format:
           is_exact: false
           possible_values:
@@ -740,7 +740,7 @@ properties:
               possible_values:
               type: float
             non_numeric_value:
-              description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+              description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
               format:
               is_exact: false
               possible_values:
@@ -754,7 +754,7 @@ properties:
                 type: string
               type: array
             type:
-              description: "The type of moiety count amount ('Mol ration', 'weight ratio', etc.)"
+              description: "The type of moiety count amount ('mol ratio', 'weight ratio', etc.)"
               format:
               is_exact: false
               possible_values:
@@ -960,7 +960,7 @@ properties:
     description: 'A list of notes and general comments for the record.'
     properties:
       note:
-        description: 'The literal text of a note comment for a record. These is typically used to capture some orienting descriptive information, qualifications, or systematic notes on validation.'
+        description: 'The literal text of a note comment for a record. This is typically used to capture some orienting descriptive information, qualifications, or systematic notes on validation.'
         format:
         is_exact: false
         possible_values:
@@ -1045,7 +1045,7 @@ properties:
           type: string
         type: array
       sequence_origin:
-        description: 'The original source of the amino acid sequence. This is a general category which, for organisms, typically specifies a useful general abstract taxonic level with increasing granularity as it approaches humans (e.g. "bacteria","mouse", "mouse chimeric", "human").'
+        description: 'The original source of the nucleic acid sequence. This is a general category which, for organisms, typically specifies a useful general abstract taxonomic level with increasing granularity as it approaches humans (e.g. "bacteria","mouse", "mouse chimeric", "human").'
         format:
         is_exact: false
         possible_values:
@@ -1069,7 +1069,7 @@ properties:
                 type: string
               type: array
             sequence:
-              description: 'The amino acid sequence as a string of 1-letter amino acids, from N-term to C-term. Lower-case letters represent D-amino acids, while upper-case are the standard L-amino acids.'
+              description: 'The nucleic acid sequence as a string of 1-letter nucleobase codes.'
               format:
               is_exact: false
               possible_values:
@@ -1088,7 +1088,7 @@ properties:
               type: string
         type: array
       sugars:
-        description: 'The list of sugars (e.g. ribose, deoxyribose, morphilino) which the nucleobases connect to, as well as their sites of use within the sequence.'
+        description: 'The list of sugars (e.g. ribose, deoxyribose, morpholino) which the nucleobases connect to, as well as their sites of use within the sequence.'
         items:
           properties:
             references:
@@ -1146,7 +1146,7 @@ properties:
             description: 'A reference to the parent substance which this substance further qualifies. This tends to be null if this record is a "whole" structurally diverse record, and points back to the "whole" record if the part or other qualification is present.'
             properties:
               linking_id:
-                description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                 format:
                 is_exact: false
                 possible_values:
@@ -1178,7 +1178,7 @@ properties:
                 possible_values:
                 type: string
               substance_class:
-                description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                 format:
                 is_exact: false
                 possible_values:
@@ -1197,7 +1197,7 @@ properties:
                 type: string
             type: object
           polymer_class:
-            description: 'A general classication of the polymer type (e.g. "homopolymer", "copolymer").'
+            description: 'A general classification of the polymer type (e.g. "homopolymer", "copolymer").'
             format:
             is_exact: false
             possible_values:
@@ -1310,7 +1310,7 @@ properties:
             type: string
         type: object
       idealized_structure:
-        description: 'A form of the structure which is meant for communicating a more accurate, but sometimes less intuitive view of the polymeric structure. This form of the polymer definition is also not meant to be an exhaustive cannonical form, but is meant to be the most compatible aranagement possible for unerstanding the structural units.'
+        description: 'A form of the structure which is meant for communicating a more accurate, but sometimes less intuitive view of the polymeric structure. This form of the polymer definition is also not meant to be an exhaustive canonical form, but is meant to be the most compatible arrangement possible for understanding the structural units.'
         properties:
           charge:
             description: 'The net charge of the structure.'
@@ -1419,7 +1419,7 @@ properties:
                   possible_values:
                   type: float
                 non_numeric_value:
-                  description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                  description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                   format:
                   is_exact: false
                   possible_values:
@@ -1433,7 +1433,7 @@ properties:
                     type: string
                   type: array
                 type:
-                  description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', etc.)."
+                  description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', etc.)."
                   format:
                   is_exact: false
                   possible_values:
@@ -1460,7 +1460,7 @@ properties:
               description: 'A reference to the substance which is used as a starting material or monomer.'
               properties:
                 linking_id:
-                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+                  description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
                   format:
                   is_exact: false
                   possible_values:
@@ -1492,7 +1492,7 @@ properties:
                   possible_values:
                   type: string
                 substance_class:
-                  description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+                  description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
                   format:
                   is_exact: false
                   possible_values:
@@ -1577,7 +1577,7 @@ properties:
                   possible_values:
                   type: string
                 non_numeric_value:
-                  description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                  description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                   format:
                   is_exact: false
                   possible_values:
@@ -1591,7 +1591,7 @@ properties:
                     type: string
                   type: array
                 type:
-                  description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', etc.)."
+                  description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', etc.)."
                   format:
                   is_exact: false
                   possible_values:
@@ -1663,7 +1663,7 @@ properties:
           possible_values:
           type: string
         parameters:
-          description: 'The list of paramaters needed to define the conditions, context or environment of applicability for the property value specified.'
+          description: 'The list of parameters needed to define the conditions, context or environment of applicability for the property value specified.'
           properties:
             name:
               description: 'The literal string text of a name.'
@@ -1680,7 +1680,7 @@ properties:
                 type: string
               type: array
             type:
-              description: "The type of parameter specified, (e.g. 'CHEMICAL', ''PHYSICAL', 'ENZYMATIC', or other)."
+              description: "The type of parameter specified, (e.g. 'CHEMICAL', 'PHYSICAL', 'ENZYMATIC', or other)."
               format:
               is_exact: false
               possible_values:
@@ -1713,7 +1713,7 @@ properties:
                   possible_values:
                   type: float
                 non_numeric_value:
-                  description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+                  description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
                   format:
                   is_exact: false
                   possible_values:
@@ -1727,7 +1727,7 @@ properties:
                     type: string
                   type: array
                 type:
-                  description: "The type of the property parameter (e.g. 'CHEMICAL', ''PHYSICAL', 'ENZYMATIC', or other)."
+                  description: "The type of the property parameter (e.g. 'CHEMICAL', 'PHYSICAL', 'ENZYMATIC', or other)."
                   format:
                   is_exact: false
                   possible_values:
@@ -1806,7 +1806,7 @@ properties:
               possible_values:
               type: string
             non_numeric_value:
-              description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+              description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
               format:
               is_exact: false
               possible_values:
@@ -1820,7 +1820,7 @@ properties:
                 type: string
               type: array
             type:
-              description: "The type of property specified, (e.g. 'CHEMICAL', ''PHYSICAL', 'ENZYMATIC', or other)."
+              description: "The type of property specified, (e.g. 'CHEMICAL', 'PHYSICAL', 'ENZYMATIC', or other)."
               format:
               is_exact: false
               possible_values:
@@ -1840,7 +1840,7 @@ properties:
           type: object
     type: array
   protein:
-    description: 'The definitional information of a protein substance. Contains information about the amino acid sequence, gylcosylation, classification, disulfide links and other links.'
+    description: 'The definitional information of a protein substance. Contains information about the amino acid sequence, glycosylation, classification, disulfide links and other links.'
     properties:
       disulfide_links:
         description: 'The set of disulfide links that connect different cysteine residues to each other via a sulfur-sulfur covalent bond.'
@@ -2001,7 +2001,7 @@ properties:
           type: string
         type: array
       sequence_origin:
-        description: 'The original source of the amino acid sequence. This is a general category which, for organisms, typically specifies a useful general abstract taxonic level with increasing granularity as it approaches humans (e.g. "bacteria","mouse", "mouse chimeric", "human").'
+        description: 'The original source of the amino acid sequence. This is a general category which, for organisms, typically specifies a useful general abstract taxonomic level with increasing granularity as it approaches humans (e.g. "bacteria","mouse", "mouse chimeric", "human").'
         format:
         is_exact: false
         possible_values:
@@ -2143,7 +2143,7 @@ properties:
               possible_values:
               type: float
             non_numeric_value:
-              description: 'A textual description of a value which can not be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
+              description: 'A textual description of a value which cannot be quantified numerically. For example, "solubility" may be described quantitatively or it may be described with certain textual categories. Non-numeric values are meant to specify qualitative values and other values not easily described by numbers or ranges of numbers.'
               format:
               is_exact: false
               possible_values:
@@ -2157,7 +2157,7 @@ properties:
                 type: string
               type: array
             type:
-              description: "The type of the amount specified ('mol ratio'. 'degree of polymerization', 'weight ratio', etc.)."
+              description: "The type of the amount specified ('mol ratio', 'degree of polymerization', 'weight ratio', etc.)."
               format:
               is_exact: false
               possible_values:
@@ -2191,7 +2191,7 @@ properties:
           description: 'A reference to the substance which is considered to be mediating the relationship or interaction between the two substance records. For example, in a metabolism relationship the mediator will typically be the metabolizing enzyme.'
           properties:
             linking_id:
-              description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+              description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
               format:
               is_exact: false
               possible_values:
@@ -2223,7 +2223,7 @@ properties:
               possible_values:
               type: string
             substance_class:
-              description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+              description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
               format:
               is_exact: false
               possible_values:
@@ -2259,7 +2259,7 @@ properties:
           description: 'A reference to the related substance (or concept) record.'
           properties:
             linking_id:
-              description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+              description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
               format:
               is_exact: false
               possible_values:
@@ -2291,7 +2291,7 @@ properties:
               possible_values:
               type: string
             substance_class:
-              description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+              description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
               format:
               is_exact: false
               possible_values:
@@ -2310,7 +2310,7 @@ properties:
               type: string
           type: object
         type:
-          description: "The type of relationship (e.g. 'parent -> salt solvate', 'active moiety', 'inhibitor -> 'target', 'toxin -> conjugate' etc.)."
+          description: "The type of relationship (e.g. 'parent -> salt solvate', 'active moiety', 'inhibitor -> target', 'toxin -> conjugate' etc.)."
           format:
           is_exact: false
           possible_values:
@@ -2323,7 +2323,7 @@ properties:
           type: string
     type: array
   structurally_diverse:
-    description: 'The definitional information of a structurally diverse substance. This includes informaiton about the source of the material (e.g. taxonomy for organisms) as well as the state, form and part of the source material used.'
+    description: 'The definitional information of a structurally diverse substance. This includes information about the source of the material (e.g. taxonomy for organisms) as well as the state, form and part of the source material used.'
     properties:
       developmental_stage:
         description: 'The developmental stage of the organism, when necessary to describe the material. (e.g. "adult", "larva", etc).'
@@ -2338,7 +2338,7 @@ properties:
         possible_values:
         type: string
       fraction_name:
-        description: 'A specific name for the fraction which is isolated in a structirally diverse substance (e.g. "low molecular weight oils").'
+        description: 'A specific name for the fraction which is isolated in a structurally diverse substance (e.g. "low molecular weight oils").'
         format:
         is_exact: false
         possible_values:
@@ -2347,7 +2347,7 @@ properties:
         description: 'The scientific name of the species which provided the ovum for a hybrid. Sometimes the left hand side of the "x" in hybrid nomenclature.'
         properties:
           linking_id:
-            description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+            description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
             format:
             is_exact: false
             possible_values:
@@ -2379,7 +2379,7 @@ properties:
             possible_values:
             type: string
           substance_class:
-            description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+            description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
             format:
             is_exact: false
             possible_values:
@@ -2401,7 +2401,7 @@ properties:
         description: 'The scientific name of the species which provided the sperm for a hybrid. Sometimes the right hand side of the "x" in hybrid nomenclature.'
         properties:
           linking_id:
-            description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+            description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
             format:
             is_exact: false
             possible_values:
@@ -2433,7 +2433,7 @@ properties:
             possible_values:
             type: string
           substance_class:
-            description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+            description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
             format:
             is_exact: false
             possible_values:
@@ -2452,7 +2452,7 @@ properties:
             type: string
         type: object
       infra_specific_name:
-        description: 'The part of the organisms name that is more specific than the species rank.'
+        description: 'The part of the organism''s name that is more specific than the species rank.'
         format:
         is_exact: false
         possible_values:
@@ -2491,7 +2491,7 @@ properties:
         description: 'A reference to the parent substance which this substance further qualifies. This tends to be null if this record is a "whole" structurally diverse record, and points back to the "whole" record if the part or other qualification is present.'
         properties:
           linking_id:
-            description: 'The approvalID of the record if it exists, otherwise some compact and exchangable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
+            description: 'The approvalID of the record if it exists, otherwise some compact and exchangeable ID useful for linking to the referenced record (often the first 8 chars of its uuid).'
             format:
             is_exact: false
             possible_values:
@@ -2523,7 +2523,7 @@ properties:
             possible_values:
             type: string
           substance_class:
-            description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+            description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
             format:
             is_exact: false
             possible_values:
@@ -2570,13 +2570,13 @@ properties:
         possible_values:
         type: string
       source_material_state:
-        description: 'A textual catagorization of what state the material is in, if needed (e.g. "live", "killed").'
+        description: 'A textual categorization of what state the material is in, if needed (e.g. "live", "killed").'
         format:
         is_exact: false
         possible_values:
         type: string
       source_material_type:
-        description: 'The type of source material. This is a general category which, for organisms, typically specifies a useful general abstract taxonic level with increasing granularity as it approaches humans (e.g. "plant", "fungus", "mammal", "primate", "human").'
+        description: 'The type of source material. This is a general category which, for organisms, typically specifies a useful general abstract taxonomic level with increasing granularity as it approaches humans (e.g. "plant", "fungus", "mammal", "primate", "human").'
         format:
         is_exact: false
         possible_values:
@@ -2592,7 +2592,7 @@ properties:
     description: 'Chemical Structure of a chemical substance.'
     properties:
       atropisomerism:
-        description: 'Whether or not the record has atropisomerism, or has a chirality where a hindered rotation about a single bond as a resolt of steric or electronic constraints.'
+        description: 'Whether or not the record has atropisomerism, or has a chirality where there is hindered rotation about a single bond as a result of steric or electronic constraints.'
         format:
         is_exact: false
         possible_values:
@@ -2685,7 +2685,7 @@ properties:
         type: string
     type: object
   substance_class:
-    description: 'This value wall always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
+    description: 'This value will always be "reference" if it is intended as a real reference and "mention" if it is a place-holder. However, it can also specify a full substance class, in which case the whole record reference object is meant to be a full entire record rather than a reference.'
     format:
     is_exact: false
     possible_values:

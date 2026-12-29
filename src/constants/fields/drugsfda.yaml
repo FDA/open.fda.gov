@@ -74,7 +74,7 @@ properties:
           is_exact: true
           type: string
           pattern:
-          description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]."
+          description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]`)."
           possible_values:
       pharm_class_epc:
         type: array
@@ -83,7 +83,7 @@ properties:
           is_exact: true
           type: string
           pattern:
-          description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`."
+          description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`)."
           possible_values:
       pharm_class_pe:
         type: array
@@ -92,7 +92,7 @@ properties:
           is_exact: true
           type: string
           pattern:
-          description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`."
+          description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`)."
           possible_values:
       pharm_class_moa:
         type: array
@@ -101,7 +101,7 @@ properties:
           is_exact: true
           type: string
           pattern:
-          description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`."
+          description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`)."
           possible_values:
       product_ndc:
         type: array
@@ -119,7 +119,7 @@ properties:
           is_exact: true
           type: string
           pattern:
-          description: "The route of administation of the drug product."
+          description: "The route of administration of the drug product."
           possible_values:
             type: reference
             value:
@@ -225,7 +225,7 @@ properties:
             '3': "None (Tentative Approval)"
             '4': "Over-the-counter"
       product_number:
-        description: "A product number is assigned to each drug product associated with an NDA (New Drug Application), ANDA (Abbreviated New Drug Application) and Biologic License Application (BLA) .  If a drug product is available in multiple strengths, there are multiple product numbers."
+        description: "A product number is assigned to each drug product associated with an NDA (New Drug Application), ANDA (Abbreviated New Drug Application) and Biologics License Application (BLA).  If a drug product is available in multiple strengths, there are multiple product numbers."
         format:
         is_exact: false
         possible_values:
@@ -243,7 +243,7 @@ properties:
         possible_values:
         type: string
       route:
-        description: "The route of administation of the drug product."
+        description: "The route of administration of the drug product."
         format:
         is_exact: true
         possible_values:

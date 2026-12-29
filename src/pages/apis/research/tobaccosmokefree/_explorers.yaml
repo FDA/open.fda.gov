@@ -17,7 +17,7 @@ directTraffic:
 metricCount:
   title: Count Records by metric
   description:
-    - The suffix .exact is required by openFDA to count the unique full phrases in the field product. Without it, the API will count each word in that field individually.
+    - The suffix .exact is required by openFDA to count the unique full phrases in the field metric. Without it, the API will count each word in that field individually.
   params:
     - count the records associated with each metric
   query: 'research/tobaccosmokefree.json?count=metric.exact'

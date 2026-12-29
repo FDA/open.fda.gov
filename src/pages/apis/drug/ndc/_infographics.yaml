@@ -19,7 +19,7 @@
 - title: "Products by DEA Schedule"
   short: "DEA Schedule"
   description:
-    - "All products fall into one of several DEA schedules. Values are CI, CII, CIII, CIV, and CV."
+    - "Controlled substances fall into one of several DEA schedules. Values are CI, CII, CIII, CIV, and CV."
   countParam: "dea_schedule"
   filters:
     - title: "All products"

@@ -54,7 +54,7 @@ properties:
   ask_doctor:
     area: "few prescription / many OTC"
     items:
-      description: "Information about when a doctor should be consulted about existing conditions or sumptoms before using the drug product, including all warnings for persons with certain preexisting conditions (excluding pregnancy) and all warnings for persons experiencing certain symptoms. The warnings under this heading are those intended only for situations in which consumers should not use the product until a doctor is consulted."
+      description: "Information about when a doctor should be consulted about existing conditions or symptoms before using the drug product, including all warnings for persons with certain preexisting conditions (excluding pregnancy) and all warnings for persons experiencing certain symptoms. The warnings under this heading are those intended only for situations in which consumers should not use the product until a doctor is consulted."
       format:
       is_exact: false
       possible_values:
@@ -166,7 +166,7 @@ properties:
   dependence:
     area: "prescription"
     items:
-      description: "Information about characteristic effects resulting from both psychological and physical dependence that occur with the drug, the quantity of drug over a period of time that may lead to tolerance or dependence, details of adverse effects related to chronic abuse and the effects of abrupt withdrawl, procedures necessary to diagnose the dependent state, and principles of treating the effects of abrupt withdrawal."
+      description: "Information about characteristic effects resulting from both psychological and physical dependence that occur with the drug, the quantity of drug over a period of time that may lead to tolerance or dependence, details of adverse effects related to chronic abuse and the effects of abrupt withdrawal, procedures necessary to diagnose the dependent state, and principles of treating the effects of abrupt withdrawal."
       format:
       is_exact: false
       possible_values:
@@ -210,7 +210,7 @@ properties:
   dosage_and_administration:
     area: "prescription / OTC"
     items:
-      description: "Information about the drug product’s dosage and administration recommendations, including starting dose, dose range, titration regimens, and any other clinically sigificant information that affects dosing recommendations."
+      description: "Information about the drug product’s dosage and administration recommendations, including starting dose, dose range, titration regimens, and any other clinically significant information that affects dosing recommendations."
       format:
       is_exact: false
       possible_values:
@@ -285,7 +285,7 @@ properties:
   geriatric_use:
     area: "most prescription / very few OTC"
     items:
-      description: "Information about any limitations on any geriatric indications, needs for specific monitoring, hazards associated with use of the drug in the geriatric population."
+      description: "Information about any limitations on any geriatric indications, needs for specific monitoring, and hazards associated with use of the drug in the geriatric population."
       format:
       is_exact: false
       possible_values:
@@ -325,7 +325,7 @@ properties:
       type: string
     type: array
   id:
-    description: "The document ID, A globally unique identifier (GUID) for the particular revision of a labeling document."
+    description: "The document ID, a globally unique identifier (GUID) for the particular revision of a labeling document."
     format:
     is_exact: false
     possible_values:
@@ -523,7 +523,7 @@ properties:
           is_exact: true
           type: string
           pattern:
-          description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]."
+          description: "Chemical structure classification of the drug product’s pharmacologic class. Takes the form of the classification, followed by `[Chemical/Ingredient]` (such as `Thiazides [Chemical/Ingredient]` or `Antibodies, Monoclonal [Chemical/Ingredient]`)."
           possible_values:
       pharm_class_epc:
         type: array
@@ -532,7 +532,7 @@ properties:
           is_exact: true
           type: string
           pattern:
-          description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`."
+          description: "Established pharmacologic class associated with an approved indication of an active moiety (generic drug) that the FDA has determined to be scientifically valid and clinically meaningful. Takes the form of the pharmacologic class, followed by `[EPC]` (such as `Thiazide Diuretic [EPC]` or `Tumor Necrosis Factor Blocker [EPC]`)."
           possible_values:
       pharm_class_pe:
         type: array
@@ -541,7 +541,7 @@ properties:
           is_exact: true
           type: string
           pattern:
-          description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`."
+          description: "Physiologic effect or pharmacodynamic effect—tissue, organ, or organ system level functional activity—of the drug’s established pharmacologic class. Takes the form of the effect, followed by `[PE]` (such as `Increased Diuresis [PE]` or `Decreased Cytokine Activity [PE]`)."
           possible_values:
       pharm_class_moa:
         type: array
@@ -550,7 +550,7 @@ properties:
           is_exact: true
           type: string
           pattern:
-          description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`."
+          description: "Mechanism of action of the drug—molecular, subcellular, or cellular functional activity—of the drug’s established pharmacologic class. Takes the form of the mechanism of action, followed by `[MoA]` (such as `Calcium Channel Antagonists [MoA]` or `Tumor Necrosis Factor Receptor Blocking Activity [MoA]`)."
           possible_values:
       product_ndc:
         type: array
@@ -581,7 +581,7 @@ properties:
           is_exact: true
           type: string
           pattern:
-          description: "The route of administation of the drug product."
+          description: "The route of administration of the drug product."
           possible_values:
             type: reference
             value:
@@ -664,7 +664,7 @@ properties:
   overdosage:
     area: "prescription / some OTC"
     items:
-      description: "Information about signs, symptoms, and laboratory findings of acute ovedosage and the general principles of overdose treatment."
+      description: "Information about signs, symptoms, and laboratory findings of acute overdosage and the general principles of overdose treatment."
       format:
       is_exact: false
       possible_values:
@@ -735,7 +735,7 @@ properties:
   pregnancy:
     area: "prescription / few OTC"
     items:
-      description: "Information about effects the drug may have on pregnant women or on a fetus. This field may be ommitted if the drug is not absorbed systemically and the drug is not known to have a potential for indirect harm to the fetus. It may contain information about the established pregnancy category classification for the drug. (That information is nominally listed in the `teratogenic_effects` field, but may be listed here instead.)"
+      description: "Information about effects the drug may have on pregnant women or on a fetus. This field may be omitted if the drug is not absorbed systemically and the drug is not known to have a potential for indirect harm to the fetus. It may contain information about the established pregnancy category classification for the drug. (That information is nominally listed in the `teratogenic_effects` field, but may be listed here instead.)"
       format:
       is_exact: false
       possible_values:
@@ -780,7 +780,7 @@ properties:
   references:
     area: "some prescription / few OTC"
     items:
-      description: "This field may contain references when prescription drug labeling must summarize or otherwise relay on a recommendation by an authoritative scientific body, or on a standardized methodology, scale, or technique, because the information is important to prescribing decisions."
+      description: "This field may contain references when prescription drug labeling must summarize or otherwise rely on a recommendation by an authoritative scientific body, or on a standardized methodology, scale, or technique, because the information is important to prescribing decisions."
       format:
       is_exact: false
       possible_values:
@@ -820,7 +820,7 @@ properties:
       type: string
     type: array
   set_id:
-    description: "The Set ID, A globally unique identifier (GUID) for the labeling, stable across all versions or revisions."
+    description: "The Set ID, a globally unique identifier (GUID) for the labeling, stable across all versions or revisions."
     format:
     is_exact: false
     possible_values:
@@ -982,7 +982,7 @@ properties:
         is_exact: false
         type: string
         pattern:
-        description: "Important details notes about openFDA data and limitations of the dataset."
+        description: "Important details and notes about openFDA data and limitations of the dataset."
         possible_values:
       license:
         format:

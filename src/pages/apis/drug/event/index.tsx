@@ -29,16 +29,16 @@ class IndexRoute extends React.Component {
         />
 
         <h3>About FAERS data</h3>
-        <p>An adverse event is submitted to the FDA to report any undesirable experience associated with the use of a medical product in a patient. For drugs, this includes serious drug side effects, product use errors, product quality problems, and therapeutic failures for prescription or over-the-counter medicines and medicines administered to hospital patients or at outpatient infusion centers.</p>
+        <p>An adverse event report is submitted to the FDA to report any undesirable experience associated with the use of a medical product in a patient. For drugs, this includes serious drug side effects, product use errors, product quality problems, and therapeutic failures for prescription or over-the-counter medicines and medicines administered to hospital patients or at outpatient infusion centers.</p>
         <p>Reporting of adverse events by healthcare professionals and consumers is voluntary in the United States. FDA receives some adverse event reports directly from healthcare professionals (such as physicians, pharmacists, nurses and others) and consumers (such as patients, family members, lawyers and others). Healthcare professionals and consumers may also report adverse events to the products’ manufacturers. If a manufacturer receives an adverse event report, it is normally required to send the report to FDA.</p>
         <p>Learn more about FAERS here:</p>
         <ul>
           <li><a href='https://www.fda.gov/Drugs/GuidanceComplianceRegulatoryInformation/Surveillance/AdverseDrugEffects/'>Questions and Answers on FDA's Adverse Event Reporting System (FAERS)</a></li>
-          <li><a href='https://www.fda.gov/Drugs/GuidanceComplianceRegulatoryInformation/Surveillance/AdverseDrugEffects/ucm070093.htm'>FDA Adverse Events Reporting System (FAERS) Public Dashboard</a></li>
+          <li><a href='https://www.fda.gov/Drugs/GuidanceComplianceRegulatoryInformation/Surveillance/AdverseDrugEffects/ucm070093.htm'>FDA Adverse Event Reporting System (FAERS) Public Dashboard</a></li>
         </ul>
 
         <h3>How adverse events are collected</h3>
-        <p>Adverse events are collected through a series of <strong>safety reports</strong>. Each is identified by a 8-digit string (for instance, <code>6176304-1</code>). The first 7 digits (before the hyphen) identify the individual report, and the last digit (after the hyphen) is a checksum. Rather than updating individual records in FAERS, subsequent updates are submitted in seperate reports.</p>
+        <p>Adverse events are collected through a series of <strong>safety reports</strong>. Each is identified by an 8-digit string (for instance, <code>6176304-1</code>). The first 7 digits (before the hyphen) identify the individual report, and the last digit (after the hyphen) is a checksum. Rather than updating individual records in FAERS, subsequent updates are submitted in separate reports.</p>
 
         <h3>How adverse events are formatted and organized</h3>
         <p>Adverse event reports use the <a href='http://estri.ich.org/e2br22/ICH_ICSR_Specification_V2-3.pdf'>ICH E2b/M2 version 2.1 standard.</a></p>
@@ -49,7 +49,7 @@ class IndexRoute extends React.Component {
 
         <h3>Responsible use of the data</h3>
         <p>Adverse event reports submitted to FDA do not undergo extensive validation or verification. Therefore, <strong>a causal relationship cannot be established between product and reactions listed in a report.</strong> While a suspected relationship <em>may</em> exist, it is not medically validated and should not be the sole source of information for clinical decision making or other assumptions about the safety or efficacy of a product.</p>
-        <p>Additionally, it is important to remember that adverse event reports represent a small percentage of total usage numbers of a product. Common products may have a higher number of adverse events due to the higher total number of people using the product. In recent years the FDA has undertaken efforts to increase collection of adverse events. Increases in the total number of adverse events is likely caused by improved reporting.</p>
+        <p>Additionally, it is important to remember that adverse event reports represent a small percentage of total usage numbers of a product. Common products may have a higher number of adverse events due to the higher total number of people using the product. In recent years the FDA has undertaken efforts to increase collection of adverse events. Increases in the total number of adverse events are likely caused by improved reporting.</p>
 
         <h3>Disclaimer</h3>
         <p>FAERS data does have limitations. There is no certainty that the reported event (adverse event or medication error) was actually due to the product. FDA does not require that a causal relationship between a product and event be proven, and reports do not always contain enough detail to properly evaluate an event.</p>

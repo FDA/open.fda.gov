@@ -9,7 +9,7 @@ botulism:
 poison:
   params:
     - search for press releases on poison prevention packaging
-    - limit to 5 record.
+    - limit to 5 records.
   query: 'other/historicaldocument.json?search=doc_type:pr+AND+text:"poison prevention packaging"&limit=5'
   description:
     - This query searches press releases that discuss poison prevention packaging

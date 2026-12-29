@@ -1,7 +1,7 @@
 - title: "Availability by Pharm Class Results"
   short: "Pharm Class"
   description:
-    - "Display the availability for each pharm classes."
+    - "Display the availability for each pharm class."
   countParam: "availability"
   filters:
     - title: "All records"

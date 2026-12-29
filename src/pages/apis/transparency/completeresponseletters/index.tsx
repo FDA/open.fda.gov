@@ -19,18 +19,18 @@ class IndexRoute extends React.Component {
 
         <p>FDA’s authority to release complete response letters is derived from the Federal Freedom of Information Act (FOIA) at 5 USC 552(a), section 505(l) of the Federal Food,
           Drug, and Cosmetic Act (FDCA) at 21 USC 355(l), and FDA information disclosure regulations at 21 CFR Part 20 and 21 CFR 312.130, 314.430, and 601.51. Complete response
-          letters often contain confidential commercial information (CCI) and trade secret information (TSI), that will be redacted prior to public disclosure under the Trade
+          letters often contain confidential commercial information (CCI) and trade secret information (TSI), which will be redacted prior to public disclosure under the Trade
           Secrets Act 18 U.S.C. 1905 (TSA) and section 301(j) of the FDCA (21 USC 331(j)).</p>
 
         <p>Proactive disclosure of redacted complete response letters offers important benefits to the public health, including:</p>
         <ul>
           <li>Greater transparency can empower drug developers to avoid blind alleys and common missteps to accelerate development and efficiently bring more cures and meaningful treatments to American patients and their families.</li>
-          <li>Improved predictability for drug development and industry stakeholders will advance the development of safe and effective drug products and potentially reduce research and development time and resource needed.</li>
-          <li>Information related to the safety and effectiveness (and timeliness) of available treatments is an issue of the utmost importance to American patients and their families, and health care professionals evaluating and recommending care for patients especially where there is an unmet need for which there are no available or adequate treatment options.</li>
+          <li>Improved predictability for drug development and industry stakeholders will advance the development of safe and effective drug products and potentially reduce research and development time and resources needed.</li>
+          <li>Information related to the safety and effectiveness (and timeliness) of available treatments is an issue of the utmost importance to American patients and their families, and health care professionals evaluating and recommending care for patients, especially where there is an unmet need for which there are no available or adequate treatment options.</li>
           <li>Restoring public trust in the integrity of FDA decision-making is an issue of paramount importance. Such disclosures will help to ensure sponsors provide complete and contextualized information regarding key milestones to investors, shareholders, and the general public.</li>
         </ul>
 
-        <p>FDA current leadership’s efforts to prioritize radical transparency by making CRLs publicly available is consistent with the agency’s broader strategic objectives to
+        <p>The efforts of FDA’s current leadership to prioritize radical transparency by making CRLs publicly available are consistent with the agency’s broader strategic objectives to
           innovate and modernize the agency and to rebuild public trust in the integrity of the agency’s regulatory decision-making.</p>
 
         <p>The disclosure of this information is consistent with the Administration’s directive under Executive Order No. 14303, to release “data, analyses, and conclusions

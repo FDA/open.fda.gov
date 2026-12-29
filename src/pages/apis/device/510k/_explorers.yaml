@@ -7,19 +7,19 @@ advisoryCommittee:
     - "*limit* to 1 record"
   query: 'device/510k.json?search=advisory_committee:cv&limit=1'
 regulationNumber:
-  title: One device 510(k) for a *868.5895* regulation number
+  title: One device 510(k) for an *868.5895* regulation number
   description:
     - "This query searches for records matching a certain search term, and asks for a single one."
-    - "See [searchable fields](/apis/device/510k/searchable-fields/) for more fields you can use to narrow searches for device recall."
+    - "See [searchable fields](/apis/device/510k/searchable-fields/) for more fields you can use to narrow searches for 510(k) records."
   params:
-    - "*search* for all records with `openfda.regulation_number` equals *868.5895*"
+    - "*search* for all records with `openfda.regulation_number` equal to *868.5895*"
     - "*limit* to 1 record"
   query: 'device/510k.json?search=openfda.regulation_number:868.5895&limit=1'
 topCountryCodes:
   title: Count of top country codes for device 510(k)
   description:
     - "This query is similar to the prior one, but returns a count of the most frequent country codes."
-    - "See [searchable fields](/apis/device/510k/searchable-fields/) for more fields you can use to narrow searches for device recall."
+    - "See [searchable fields](/apis/device/510k/searchable-fields/) for more fields you can use to narrow searches for 510(k) records."
   params:
     - "*search* for all records."
     - count the field `country_code`

@@ -12,7 +12,7 @@ properties:
     possible_values:
     type: string
   approved_prior_to_1982:
-    description: 'Products approved prior to the January 1, 1982 contain the phrase: "Approved prior to Jan 1, 1982".'
+    description: 'Products approved prior to January 1, 1982 contain the phrase: "Approved prior to Jan 1, 1982".'
     format:
     is_exact: false
     possible_values:

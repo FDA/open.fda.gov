@@ -10,8 +10,8 @@ class IndexRoute extends React.Component {
     return (
       <section className='doc-content'>
         <h2>Understanding the API Results</h2>
-        <p>For <code>search</code> queries (such as: <a href='https://api.fda.gov/cosmetic/event.json?search=initial_received_date:20040106&limit=1'>https://api.fda.gov/cosmetic/event.json?search=initial_received_date:20040106&limit=1</a>), the <code>results</code> section includes matching adverse events reports returned by the API.</p>
-        <p>Each adverse events report consists of these major sections:</p>
+        <p>For <code>search</code> queries (such as: <a href='https://api.fda.gov/cosmetic/event.json?search=initial_received_date:20040106&limit=1'>https://api.fda.gov/cosmetic/event.json?search=initial_received_date:20040106&limit=1</a>), the <code>results</code> section includes matching adverse event reports returned by the API.</p>
+        <p>Each adverse event report consists of these major sections:</p>
         <ul>
           <li><strong>General:</strong> General information about the adverse event.</li>
           <li><strong>Patient:</strong> Details on the patient that experienced the event, such as age, gender, etc.</li>

@@ -17,7 +17,7 @@ class IndexRoute extends React.Component {
 
         <h3>Making a simple API Call</h3>
         <p>You can call the API from a web browser. Simply type a valid API query in your browser’s address bar and press the Enter key.</p>
-        <p>In the example below, we are searching the records in the Device Unique Device Identifier endpoint for matches with <code>true</code> in the <code>is_combination_product</code> field. We are requesting to see the first 5 records that match."</p>
+        <p>In the example below, we are searching the records in the Device Unique Device Identifier endpoint for matches with <code>true</code> in the <code>is_combination_product</code> field. We are requesting to see the first 5 records that match.</p>
         <APIQueryBreakdown endpoint_path='/device/udi.json' query='is_combination_product:true'/>
 
         <h3>Some key pointers</h3>

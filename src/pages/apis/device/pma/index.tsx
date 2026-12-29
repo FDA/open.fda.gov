@@ -18,7 +18,7 @@ class IndexRoute extends React.Component {
         <h2>Device Pre-market Approval Overview</h2>
         <p><code>PMA</code> is any premarket approval application for a class III medical device, including all information submitted with or incorporated by reference. “PMA” includes a new drug application for a device under section 520(l) of the FD&C Act.</p>
         <p>The PMA dataset contains details about specific products and the sponsors of premarket approval applications and supplements. It also contains administrative and tracking information about the applications and receipt and decision dates. Premarket approval (PMA) is the FDA process of scientific and regulatory review to evaluate the safety and effectiveness of Class III medical devices. An approved PMA Application is, in effect, a private license granted to the applicant for marketing a particular medical device.</p>
-        <p>Class III devices are those that support or sustain human life, are of substantial importance in preventing impairment of human health, or that present a potential, unreasonable risk of illness or injury. Due to the level of risk associated with Class III devices, FDA has determined that general and special controls alone are insufficient to assure the safety and effectiveness of class III devices.</p>
+        <p>Class III devices are those that support or sustain human life, are of substantial importance in preventing impairment of human health, or present a potential, unreasonable risk of illness or injury. Due to the level of risk associated with Class III devices, FDA has determined that general and special controls alone are insufficient to assure the safety and effectiveness of class III devices.</p>
         <p>For additional information, please visit the <a href='https://www.fda.gov/MedicalDevices/DeviceRegulationandGuidance/HowtoMarketYourDevice/PremarketSubmissions/PremarketApprovalPMA/default.htm'>FDA's Premarket Approval (PMA) page</a>.</p>
 
         <InteractiveInfographic
@@ -35,7 +35,7 @@ class IndexRoute extends React.Component {
 
         <h3>Fields Harmonization</h3>
         <p>Different datasets use different unique identifiers, which can make it difficult to find the same device in each dataset.</p>
-        <p>openFDA features harmonization on specific identifiers to make it easier to both search for and understand the drug products returned by API queries. These additional fields are attached to records in all categories, if applicable.</p>
+        <p>openFDA features harmonization on specific identifiers to make it easier to both search for and understand the devices returned by API queries. These additional fields are attached to records in all categories, if applicable.</p>
         <p>Review the chart below to better understand which fields are harmonized.</p>
         <FieldsHarmonization
           master_harmonization={master_harmonization}

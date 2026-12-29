@@ -13,7 +13,7 @@ genericName:
     - This query searches for records matching a certain search term, and asks for a single one.
     - See [searchable fields](/apis/device/event/searchable-fields/) for more fields you can use to narrow searches for device adverse event reports.
   params:
-    - search for all records with `device.generic_name` (generic device name) contains x-ray
+    - search for all records where `device.generic_name` (generic device name) contains x-ray
   query: 'device/event.json?search=device.generic_name:x-ray&limit=1'
 topEvents:
   title: Count of top event types associated with x-ray devices
@@ -22,6 +22,6 @@ topEvents:
     - The suffix .exact is required by openFDA to count the unique full phrases in the field `event_type`. Without it, the API will count each word in that field individually—*No answer provided* would be counted as separate values, No and answer and provided.
     - See [searchable fields](/apis/device/event/searchable-fields/) for more fields you can use to count and understand the nature of device adverse event reports.
   params:
-    - search for all records with `device.generic_name` (generic device name) contains x-ray
+    - search for all records where `device.generic_name` (generic device name) contains x-ray
     - count the field `event_type` (outcomes associated with an adverse event report)
   query: 'device/event.json?search=device.generic_name:x-ray&count=event_type.exact'

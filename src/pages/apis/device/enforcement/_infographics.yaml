@@ -25,7 +25,7 @@
 - title: "Most device product recalls are Class II"
   short: "Seriousness"
   description:
-    - "Recalls are classified into three categories: Class I, a dangerous or defective product that predictably could cause serious health problems or death, Class II, meaning that the product might cause a temporary health problem, or pose only a slight threat of a serious nature, and Class III, a product that is unlikely to cause any adverse health reaction, but that violates FDA labeling or manufacturing laws."
+    - "Recalls are classified into three categories: Class I, a dangerous or defective product that predictably could cause serious health problems or death; Class II, meaning that the product might cause a temporary health problem, or pose only a slight threat of a serious nature; and Class III, a product that is unlikely to cause any adverse health reaction, but that violates FDA labeling or manufacturing laws."
   countParam: "classification.exact"
   filters:
     - title: "All device product enforcement reports"

@@ -59,7 +59,7 @@ properties:
           "LIFE THREATENING": "The adverse event was life threatening"
           "REQ. INTERVENTION TO PRVNT PERM. IMPRMNT.": "The adverse event caused an illness or injury serious enough to require intervention to prevent permanent impairment or disability"
           "SERIOUS INJURIES/ ILLNESS": "The adverse event caused serious injuries or illness"
-          "DISABILITY": "The adverse event caused the permanent disability"
+          "DISABILITY": "The adverse event caused a permanent disability"
           "DEATH": "The adverse event was the death of the consumer"
           "NONE": "The outcome was not reported"
           "OTHER": "The outcome was not one of the specified types"
@@ -221,7 +221,7 @@ properties:
         is_exact: false
         type: string
         pattern:
-        description: "Important details notes about openFDA data and limitations of the dataset."
+        description: "Important details and notes about openFDA data and limitations of the dataset."
         possible_values:
       license:
         format:
