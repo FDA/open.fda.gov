@@ -105,6 +105,7 @@ class DataDictionary extends React.Component<{}, DataDictionaryState> {
       'orangebook': 'Orange Book',
       'drugsfda': 'Drugs@FDA',
       'drugshortages': 'Drug Shortages',
+      'rems': 'REMS',
       'covid19serology': 'COVID-19 Serology',
       'pma': 'Pre-Market Approval',
       'recall': 'Recall',

@@ -198,6 +198,22 @@
           link: /apis/drug/drugshortages/download/
         - title: Searchable fields
           link: /apis/drug/drugshortages/searchable-fields/
+    - title: REMS
+      id: drug-drug-rems
+      collapse: true
+      items:
+        - title: Overview
+          link: /apis/drug/rems/
+        - title: How to use the API
+          link: /apis/drug/rems/how-to-use-the-endpoint/
+        - title: Example API queries
+          link: /apis/drug/rems/example-api-queries/
+        - title: Understanding the API Results
+          link: /apis/drug/rems/understanding-the-api-results/
+        - title: Download the dataset
+          link: /apis/drug/rems/download/
+        - title: Searchable fields
+          link: /apis/drug/rems/searchable-fields/
 
 - title: Device API Endpoints
   id: device-api-endpoints

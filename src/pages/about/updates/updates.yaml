@@ -171,3 +171,7 @@ updates:
     path: /apis/research/covidmirnaandproteomics/
     date: 2026-08-22
     desc: "The dataset Covid miRNA and Proteomics Research is now available."
+  - title: "New openFDA Dataset - Drug Risk Evaluation and Mitigation Strategies (REMS)"
+    path: /apis/drug/rems/
+    date: 2026-12-24
+    desc: "The dataset Drug Risk Evaluation and Mitigation Strategies (REMS) is now available."
