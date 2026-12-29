@@ -150,7 +150,7 @@ function render_object(props: fieldExplorerRenderObjectProps) {
     <div className='row marg-t-2' key={i}>
       <ul className='field-list flex-box dir-column flex-wrap marg-l-2 marg-r-2'>
         {
-          Object?.keys(fields).map((v: string, k) => (
+          Object.keys(fields || {}).map((v: string, k) => (
             <li
               className="field-list-item"
               key={k}>
@@ -161,7 +161,7 @@ function render_object(props: fieldExplorerRenderObjectProps) {
                 {v}
               </button>
               {
-                fields[v]['type'] &&
+                typeof fields[v]?.type === 'string' &&
                 <span className='pad-1 hljs-string inline-block'>{fields[v]['type']}</span>
               }
             </li>
@@ -172,16 +172,20 @@ function render_object(props: fieldExplorerRenderObjectProps) {
   )
 }
 
-function get_fields(fields: { [x: string]: any }, prefix?: string): FieldOption[] {
+// isFieldList: whether the keys of `fields` are field names. If not, `fields` is the
+// definition of a single field, where `properties` and `items` hold its nested fields.
+// This matters because a field can itself be named `properties` (see other/substance).
+function get_fields(fields: { [x: string]: any }, prefix?: string, isFieldList: boolean = false): FieldOption[] {
   return Object.keys(fields).reduce<FieldOption[]>(function(acc, key){
     let value = fields[key];
     if (typeof value === 'object' && value !== null && key !== 'possible_values') {
-      if (['properties', 'items'].indexOf(key) === -1) {
-        acc.push((typeof prefix === 'undefined') ? {label: key, value: key}: {label: prefix + '.' + key, value: prefix + '.' + key})
-        acc.push.apply(acc, get_fields(value, (typeof prefix === 'undefined') ? key : prefix + '.' + key))
+      if (isFieldList || ['properties', 'items'].indexOf(key) === -1) {
+        const name = (typeof prefix === 'undefined') ? key : prefix + '.' + key
+        acc.push({label: name, value: name})
+        acc.push.apply(acc, get_fields(value, name))
       }
       else {
-        acc.push.apply(acc, get_fields(value, prefix))
+        acc.push.apply(acc, get_fields(value, prefix, key === 'properties'))
       }
     }
     return acc;
@@ -208,7 +212,7 @@ const FieldExplorer = (props: fieldExplorerProps) => {
     updateSelected
   } = props
 
-  let fieldNames = get_fields(fields.properties)
+  let fieldNames = get_fields(fields.properties, undefined, true)
   // Find the selected option object based on selectedField string
   const selectedOption = fieldNames.find(opt => opt.value === selectedField) || null;
 

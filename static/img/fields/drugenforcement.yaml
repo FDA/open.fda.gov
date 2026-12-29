@@ -80,6 +80,7 @@ properties:
         "Drugs": "The recalled product is a drug product."
         "Devices": "The recalled product is a device product."
         "Food": "The recalled product is a food product."
+    type: string
   product_code:
     description:
     format:

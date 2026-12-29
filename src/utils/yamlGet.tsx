@@ -17,6 +17,16 @@ interface FieldsYAML {
   properties: Record<string, any>;
 }
 
+// Some definitions have no type. Work it out from their contents, so
+// that the fields nested inside them can still be found.
+const getType = function (definition: any): string {
+  if (!definition) return ''
+  if (typeof definition.type === 'string') return definition.type.toLowerCase()
+  if (definition.properties) return 'object'
+  if (definition.items) return 'array'
+  return ''
+}
+
 const yamlGet = function (field: any, fieldsYAML: FieldsYAML): any {
   // Strip out 'exact', split into array
   const pathParts: Array<string> = field
@@ -33,9 +43,7 @@ const yamlGet = function (field: any, fieldsYAML: FieldsYAML): any {
     // currentPath must be the absolute path to get field
     let currentResult: any = get(fieldsYAML.properties, currentPath)
     console.log("current path: ", currentPath)
-    if (!currentResult || !currentResult.type) return
-
-    const type: string = currentResult.type.toLowerCase()
+    const type: string = getType(currentResult)
 
     // If the current path takes us to an…
     // Object: push 'properties' to the path
