@@ -25,6 +25,10 @@ pipeline {
             }
         }
         stage('Run Cypress tests') {
+            environment {
+                // Cypress drops the CYPRESS_ prefix: tests read this as Cypress.env('OPENFDA_API_KEY')
+                CYPRESS_OPENFDA_API_KEY = credentials('openfda-api-key')
+            }
             steps {
                   sh 'npm run test:e2e:ci'
             }

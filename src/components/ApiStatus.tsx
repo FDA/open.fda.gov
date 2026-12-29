@@ -72,10 +72,11 @@ const catMap: Record<EndpointKey, string> = Object.freeze({
   'othersubstance': 'Other › Substance',
   'otherunii': 'Other › UNII',
   'tobaccoproblem': 'Tobacco › Problem Reports',
+  'researchcovidmirnaandproteomics': 'Research › Covid miRNA and Proteomics',
   'researchtobaccopreventionads': 'Research › Tobacco Prevention Ads',
   'researchtobaccodigitalads': 'Research › Tobacco Digital Ads',
   'researchtobaccosmokefree': 'Research › Tobacco Smokefree',
-  'researchtobaccoharmmenthol': 'Research › Tobacco Smokefree',
+  'researchtobaccoharmmenthol': 'Research › Tobacco Harm Menthol',
   'transparencycrl': 'Transparency › Complete Response Letters'
 })
 
@@ -105,7 +106,7 @@ const endpointLinkMap: Record<EndpointKey, string> = Object.freeze({
   'othernsde': 'other/nsde',
   'othersubstance': 'other/substance',
   'otherunii': 'other/unii',
-  'tobaccoproblem': 'research/problem',
+  'tobaccoproblem': 'tobacco/problem',
   'researchcovidmirnaandproteomics': 'research/covidmirnaandproteomics',
   'researchtobaccopreventionads': 'research/tobaccopreventionads',
   'researchtobaccodigitalads': 'research/tobaccodigitalads',

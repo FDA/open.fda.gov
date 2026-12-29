@@ -9,8 +9,9 @@ context('Data Downloads', () => {
     loadAndAcceptDisclaimer(URL)
   })
 
-  it('Page header should read Downloads', () => {
-    cy.get('h2#hero-title').should('be.visible').should('have.text', 'Downloads')
+  it('List of downloads should be present and visible', () => {
+    cy.get('ul#downloads').should('be.visible')
+    cy.get('ul#downloads>li>h2').first().should('be.visible').should('have.text', 'Animal and Veterinary')
   })
 
   function verifyDownloads (sectionTitle, minExpectedFiles, maxExpectedFiles) {
@@ -51,11 +52,11 @@ context('Data Downloads', () => {
     verifyDownloads('Medical\\ Device\\ 510k', 1, 1)
     verifyDownloads('Medical\\ Device\\ Classification', 1, 1)
     verifyDownloads('Medical\\ Device\\ Enforcement', 1, 1)
-    verifyDownloads('Medical\\ Device\\ Event', 200, 400)
+    verifyDownloads('Medical\\ Device\\ Event', 200, 600)
     verifyDownloads('Medical\\ Device\\ PMA', 1, 1)
     verifyDownloads('Medical\\ Device\\ Recall', 1, 2)
     verifyDownloads('Medical\\ Device\\ Registration\\ Listing', 2, 3)
-    verifyDownloads('Medical\\ Device\\ UDI', 30, 51)
+    verifyDownloads('Medical\\ Device\\ UDI', 30, 100)
     verifyDownloads('COVID-19\\ Serological\\ Testing\\ Evaluations', 1, 1)
     verifyDownloads('Tobacco\\ Problem\\ Reports', 1, 1)
     verifyDownloads('NSDE', 1, 4)

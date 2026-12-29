@@ -8,7 +8,7 @@ class IndexRoute extends React.Component {
 
     const oneProduct = explorers.oneProduct
     const singleSource = explorers.singleSource
-    const expiring2020 = explorers.expiring2020
+    const expiring2030 = explorers.expiring2030
     const countByType = explorers.countByType
 
 
@@ -31,11 +31,11 @@ class IndexRoute extends React.Component {
           name={'singleSource'}
         />
         <QueryTour
-          desc={expiring2020.description}
-          query={expiring2020.query}
-          params={expiring2020.params}
-          title={expiring2020.title}
-          name={'expiring2020'}
+          desc={expiring2030.description}
+          query={expiring2030.query}
+          params={expiring2030.params}
+          title={expiring2030.title}
+          name={'expiring2030'}
         />
         <QueryTour
           desc={countByType.description}
