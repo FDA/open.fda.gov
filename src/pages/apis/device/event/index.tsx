@@ -39,7 +39,7 @@ class IndexRoute extends React.Component {
         <p>See the <Link to='/data/maude/'>MAUDE dataset page</Link> for more details.</p>
 
         <h3>How adverse events are collected</h3>
-        <p>Adverse events are collected through a series of <strong>safety reports</strong>. Each is identified by a report number. For manufacturer reports, the number consists of the manufacturer’s FDA registration number, the 4-digit calendar year, and a consecutive 5-digit number (for instance, <code>1234567-2013-00001</code>). Rather than updating individual records in MAUDE, subsequent updates are submitted in separate reports.</p>
+        <p>Adverse events are collected through a series of <strong>safety reports</strong>. Each is identified by a report number. For manufacturer reports, the number consists of the manufacturer’s FDA registration number, the 4-digit calendar year, and a consecutive 5-digit number (for instance, <code>1234567-2013-00001</code>). Follow-up information may be incorporated into an existing report, so a report’s contents can change over time and not every update appears as a separate result.</p>
 
         <h3>How records are organized</h3>
         <p>Device adverse event reports vary significantly, depending on who initially reported the event, what kind of event was reported, and whether there were follow-up reports. Some reports come directly from user facilities (like hospitals) or device importers (distributors), while others come directly from manufacturers. Some involve adverse reactions in patients, while others are reports of defects that did not result in such adverse reactions.</p>
