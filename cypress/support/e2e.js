@@ -25,6 +25,18 @@ Cypress.on('uncaught:exception', (err, runnable) => {
     return false
 })
 
+// Send the openFDA API key, if there is one, with every API request the site makes.
+// Set it with the CYPRESS_OPENFDA_API_KEY environment variable. It goes in a header
+// rather than the URL to keep it out of error messages and screenshots.
+beforeEach(() => {
+  const apiKey = Cypress.env('OPENFDA_API_KEY')
+  if (apiKey) {
+    cy.intercept({ url: 'https://api.fda.gov/**', middleware: true }, (req) => {
+      req.headers['authorization'] = `Basic ${btoa(`${apiKey}:`)}`
+    })
+  }
+})
+
 const loadAndAcceptDisclaimer = function (url) {
   cy.visit(url, {
     onBeforeLoad: (win) => {
