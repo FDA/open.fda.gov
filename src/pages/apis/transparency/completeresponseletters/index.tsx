@@ -48,6 +48,7 @@ class IndexRoute extends React.Component {
           endpoint_name={meta.api_path.split("/")[2]}
           harmonized={false}
           status={meta.status}
+          path={meta.path}
         />
       </section>
     )

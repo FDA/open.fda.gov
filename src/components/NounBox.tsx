@@ -53,7 +53,7 @@ const NounBox = (props: tPROPS) => {
     medical_devices: '/apis/device/',
     drugs: '/apis/drug/',
     other: '/apis/other/',
-    animal_and_veterinary: '/apis/animal_and_veterinary/'
+    animal_and_veterinary: '/apis/animalandveterinary/'
   }
 
   return (

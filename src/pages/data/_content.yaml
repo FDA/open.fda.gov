@@ -29,7 +29,7 @@
     - Comprehensive NDC SPL Data Elements.
     - See the [NDC web page](https://www.fda.gov/forindustry/datastandards/structuredproductlabeling/ucm240580.htm) for download information.
 -
-  url: /data/tobaccoproductproblem/
+  url: /apis/tobacco/problem/
   title: Tobacco Product Problem
   description:
     - Tobacco Product Problem Reports.

@@ -64,7 +64,7 @@ updates:
     date: 2016-12-06
     desc: "Transparency in the actions we take as an agency, and our reasons for taking them, is an important value for FDA in its..."
   - title: openFDA central download page
-    path: /downloads
+    path: /data/downloads/
     date: 2016-12-23
     desc: "Downloading full datasets has never been easier! Visit our central download page to download any and all openFDA datasets."
   - title: openFDA query result increased
@@ -152,15 +152,15 @@ updates:
     date: 2025-09-13
     desc: "The dataset Cosmetic Adverse Events is now available."
   - title: "New openFDA Dataset - Tobacco Prevention Ads Research"
-    path: /apis/tobacco/researchpreventionads/
+    path: /apis/research/tobaccopreventionads/
     date: 2026-02-17
     desc: "The dataset Tobacco Prevention Ads Research is now available."
   - title: "New openFDA Dataset - Tobacco Digital Ads Research"
-    path: /apis/tobacco/researchdigitalads/
+    path: /apis/research/tobaccodigitalads/
     date: 2026-02-17
     desc: "The dataset Tobacco Digital Ads Research is now available."
   - title: "New openFDA Dataset - Tobacco Smokefree Research"
-    path: /apis/tobacco/researchsmokefree/
+    path: /apis/research/tobaccosmokefree/
     date: 2026-03-11
     desc: "The dataset Tobacco Smokefree Research is now available."
   - title: "New openFDA Dataset - Orange Book"

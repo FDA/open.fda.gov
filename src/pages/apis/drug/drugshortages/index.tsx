@@ -26,6 +26,7 @@ class IndexRoute extends React.Component {
           endpoint_name={meta.api_path.split("/")[2]}
           harmonized
           status='drugshortages'
+          path={meta.path}
         />
 
         <h3>Fields Harmonization</h3>

@@ -86,7 +86,7 @@ const sourceLink: any = {
     'unii': '/data/unii/'
   },
   'tobacco': {
-    'problem': '/data/tobaccoproblem/'
+    'problem': 'https://www.fda.gov/tobacco-products/tobacco-science-research/tobacco-product-problem-reports'
   },
   'transparency': {
   },
@@ -186,6 +186,8 @@ interface KeyFactsProps {
   noun_name: string;
   endpoint_name: string;
   harmonized: boolean;
+  // The endpoint's page, if it differs from its API path (e.g. /drug/shortages)
+  path?: string;
 }
 
 class KeyFacts extends React.Component<KeyFactsProps> {
@@ -213,6 +215,11 @@ class KeyFacts extends React.Component<KeyFactsProps> {
   }
 
   render () {
+    const { noun_name, endpoint_name } = this.props
+    const path: string = this.props.path || `/apis/${noun_name}/${endpoint_name}`
+    const link: string | undefined = sourceLink[noun_name]?.[endpoint_name]
+    const sourceName: string = source[noun_name][endpoint_name]
+
     return (
       <section className='key-facts'>
         <h3>Key Facts</h3>
@@ -221,15 +228,11 @@ class KeyFacts extends React.Component<KeyFactsProps> {
             <i className='fa fa-database'/>
             <div className='label'>Source of the data:</div>
             <div className='value'>
+              {!link && sourceName}
+              {link && link.startsWith('/') && <Link to={link}>{sourceName}</Link>}
               {
-                sourceLink[this.props.noun_name as keyof typeof sourceLink]?.hasOwnProperty(this.props.endpoint_name) &&
-                <Link to={sourceLink[this.props.noun_name][this.props.endpoint_name]}>
-                  {source[this.props.noun_name][this.props.endpoint_name]}
-                </Link>
-              }
-              {
-                !(sourceLink[this.props.noun_name].hasOwnProperty(this.props.endpoint_name)) &&
-                source[this.props.noun_name][this.props.endpoint_name]
+                link && !link.startsWith('/') &&
+                <a href={link} target='_blank' rel='noopener noreferrer'>{sourceName}</a>
               }
             </div>
           </li>
@@ -238,10 +241,10 @@ class KeyFacts extends React.Component<KeyFactsProps> {
             <div className='label'>Changes to the source data:</div>
             {this.props.harmonized ?
               <div className='value'>openFDA annotates the original records with <Link
-                to={`/apis/${this.props.noun_name}/${this.props.endpoint_name}/searchable-fields/`}>special fields </Link>
+                to={`${path}/searchable-fields/`}>special fields </Link>
                 and converts the data into JSON, which is a widely used machine readable format.</div> :
               <div className='value'>openFDA may change some <Link
-                to={`/apis/${this.props.noun_name}/${this.props.endpoint_name}/searchable-fields/`}>field names </Link>
+                to={`${path}/searchable-fields/`}>field names </Link>
                 and converts the data into JSON, which is a widely used machine readable format.</div>
             }
           </li>
