@@ -19,4 +19,4 @@ tobaccoProducts:
     - The suffix .exact is required by openFDA to count the unique full phrases in the field product. Without it, the API will count each word in that field individually.
   params:
     - count the number of records associated with each type of tobacco product
-  query: 'research/tobaccopreventionads.json?count=product.exact'
+  query: 'research/tobaccopreventionads.json?count=full_sample.product.exact'
