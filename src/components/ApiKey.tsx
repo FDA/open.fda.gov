@@ -53,7 +53,7 @@ class ApiKey extends React.Component<{}, ApiKeyState> {
         'first_name': 'openFDA',
         'last_name': 'User',
         ...(email && { 'email': email }),
-        'use_description': 'Sign up through open.fda.gov',
+        'use_description': 'Signup through open.fda.gov',
         'terms_and_conditions': true,
         'registration_source': 'open.fda.gov'
       },
