@@ -14,7 +14,7 @@ export default () => (
   <section className='relative row content-wrapper'>
 
     <ComposedSidebar
-      researchDatasets={['mSphere', 'Optically Accessible Dry Powder Inhaler Devices Database']}
+      researchDatasets={['mSphere', 'Optically Accessible Dry Powder Inhaler Devices Database', 'Linear and Star PLGAs in Pasireotide Pamoate Microsphere Formulations']}
     />
 
     <div className='float-r ref-content' style={{ paddingTop: '30px', maxWidth: '100%' }}>
@@ -51,6 +51,24 @@ export default () => (
                   inSitu: true
                 },
               ]}
+            />
+          </section>
+        </li>
+        <li id='high-speed-imaging'>
+          <section className='marg-b-3 clearfix'>
+            <ResearchDatasetDownloads
+              datasetTitle='Linear and Star PLGAs in Pasireotide Pamoate Microsphere Formulations'
+              datasetLink='https://download.open.fda.gov/scientific/lasplgaippmf_raw_data.zip'
+              dataFile='lasplgaippmf_raw_data.zip'
+              description='This database contains the raw and processed datasets required to reproduce the figures and tables.'
+              // articleInfo={[
+              //   {
+              //     pubArticle: 'Analysis of linear and star PLGAs in pasireotide pamoate microsphere formulations',
+              //     publisher: 'Royal Society of Chemistry',
+              //     pubDate: '2027',
+              //     pubLink: ''
+              //   }
+              // ]}
             />
           </section>
         </li>
