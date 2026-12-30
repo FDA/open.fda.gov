@@ -44,7 +44,8 @@ export const description: Record<NounName, Partial<Record<EndpointName, string>>
     'tobaccopreventionads': 'Impact Potential of FDA\'s Tobacco Prevention Ads on Youth Attitudes and Beliefs: Meta-Analytical Evidence from A Decade\'s Worth of Copy Testing',
     'tobaccodigitalads': 'Exploring Attention to Digital Ads',
     'tobaccosmokefree': 'Amplifying Impact: The Real Cost Campaign',
-    'tobaccoharmmenthol': 'Resistant, Willing, or Stuck? A Latent Class Analysis Examining Tobacco Harm Perceptions, Barriers to Smoking Cessation, and Openness to Cessation/Harm Reduction Strategies among U.S. Adults Who Smoke Menthol Cigarettes'
+    'tobaccoharmmenthol': 'Resistant, Willing, or Stuck? A Latent Class Analysis Examining Tobacco Harm Perceptions, Barriers to Smoking Cessation, and Openness to Cessation/Harm Reduction Strategies among U.S. Adults Who Smoke Menthol Cigarettes',
+    'scr009opioidandpsychotropicdruginteractions': 'SCR009 Opioid and Psychotropic Drug Interactions Research',
   },
   'tobacco': {
     'problem': 'Reports about tobacco products that are damaged, defective, contaminated, smell or taste wrong, or cause undesirable health effects.'
@@ -96,7 +97,8 @@ export const ep_title: Record<NounName, Partial<Record<EndpointName, string>>> =
     'tobaccopreventionads': 'Tobacco Prevention Ads Research',
     'tobaccodigitalads': 'Tobacco Digital Ads Research',
     'tobaccosmokefree': 'Tobacco Smokefree Research',
-    'tobaccoharmmenthol': 'Tobacco Harm Menthol Research'
+    'tobaccoharmmenthol': 'Tobacco Harm Menthol Research',
+    'scr009opioidandpsychotropicdruginteractions': 'SCR009 Opioid and Psychotropic Drug Interactions Research',
   },
   'tobacco': {
     'problem': 'Tobacco Problem Reports'
@@ -159,7 +161,8 @@ export const ep_path: Record<NounName, Partial<Record<EndpointName, string>>> = 
     'tobaccopreventionads': '/apis/research/tobaccopreventionads/',
     'tobaccodigitalads': '/apis/research/tobaccodigitalads/',
     'tobaccosmokefree': '/apis/research/tobaccosmokefree/',
-    'tobaccoharmmenthol': '/apis/research/tobaccoharmmenthol/'
+    'tobaccoharmmenthol': '/apis/research/tobaccoharmmenthol/',
+    'scr009opioidandpsychotropicdruginteractions': '/apis/research/scr009opioidandpsychotropicdruginteractions/'
   },
   'tobacco': {
     'problem': '/apis/tobacco/problem/'

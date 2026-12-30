@@ -65,7 +65,8 @@ const EndpointBox = (props: endpointBoxProps) => {
       'tobaccopreventionads': <div className='ep-icon' style={bg_color.research}><i className='fa fa-3x fa-book' style={{ color: "white" }} /></div>,
       'tobaccodigitalads': <div className='ep-icon' style={bg_color.research}><i className='fa fa-3x fa-book' style={{ color: "white" }} /></div>,
       'tobaccosmokefree': <div className='ep-icon' style={bg_color.research}><i className='fa fa-3x fa-book' style={{ color: "white" }} /></div>,
-      'tobaccoharmmenthol': <div className='ep-icon' style={bg_color.research}><i className='fa fa-3x fa-book' style={{ color: "white" }} /></div>
+      'tobaccoharmmenthol': <div className='ep-icon' style={bg_color.research}><i className='fa fa-3x fa-book' style={{ color: "white" }} /></div>,
+      'scr009opioidandpsychotropicdruginteractions': <div className='ep-icon' style={bg_color.research}><i className='fa fa-3x fa-book' style={{ color: "white" }} /></div>
     },
     'tobacco': {
       'problem': <div className='ep-icon' style={bg_color.tobacco}><i className='fa fa-3x fa-leaf' style={{ color: "white" }} /></div>

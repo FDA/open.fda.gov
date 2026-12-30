@@ -40,6 +40,7 @@ let endpointKeys = [
   'researchtobaccodigitalads',
   'researchtobaccosmokefree',
   'researchtobaccoharmmenthol',
+  'researchscr009opioidandpsychotropicdruginteractions',
   'tobaccoproblem',
   'transparencycrl'
 ]
@@ -77,6 +78,7 @@ const catMap: Record<EndpointKey, string> = Object.freeze({
   'researchtobaccodigitalads': 'Research › Tobacco Digital Ads',
   'researchtobaccosmokefree': 'Research › Tobacco Smokefree',
   'researchtobaccoharmmenthol': 'Research › Tobacco Harm Menthol',
+  'researchscr009opioidandpsychotropicdruginteractions': 'Research › SCR009 Opioid and Psychotropic Drug Interactions Research',
   'transparencycrl': 'Transparency › Complete Response Letters'
 })
 
@@ -112,6 +114,7 @@ const endpointLinkMap: Record<EndpointKey, string> = Object.freeze({
   'researchtobaccodigitalads': 'research/tobaccodigitalads',
   'researchtobaccosmokefree': 'research/tobaccosmokefree',
   'researchtobaccoharmmenthol': 'research/tobaccoharmmenthol',
+  'researchscr009opioidandpsychotropicdruginteractions': 'research/scr009opioidandpsychotropicdruginteractions',
   'transparencycrl': 'transparency/crl'
 })
 

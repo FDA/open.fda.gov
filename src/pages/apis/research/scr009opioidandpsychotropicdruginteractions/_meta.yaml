@@ -1,0 +1,13 @@
+documentTitle: openFDA › Research › SCR009 Opioid and Psychotropic Drug Interactions
+name: SCR009 Opioid and Psychotropic Drug Interactions Research
+description: 'This dataset is associated with the research papers "Effect of midazolam co-administered with oxycodone on ventilation: a randomised clinical trial in healthy volunteers" and "Effect of Paroxetine or Quetiapine Combined With Oxycodone vs Oxycodone Alone on Ventilation During Hypercapnia".'
+datasets:
+  - researchscr009opioidandpsychotropicdruginteractions
+label: SCR009 Opioid and Psychotropic Drug Interactions Research
+title: SCR009 Opioid and Psychotropic Drug Interactions Research
+path: /apis/research/scr009opioidandpsychotropicdruginteractions
+api_path: /research/scr009opioidandpsychotropicdruginteractions
+start: 20260101
+status: researchscr009opioidandpsychotropicdruginteractions
+dateConstraintKey:
+type: endpoint

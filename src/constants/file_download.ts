@@ -28,6 +28,7 @@ export const pdfDownloadMap: Readonly<Record<string, string>> = Object.freeze({
   'researchtobaccodigitalads': '/fields/researchtobaccodigitalads_reference.pdf',
   'researchtobaccosmokefree': '/fields/researchtobaccosmokefree_reference.pdf',
   'researchtobaccoharmmenthol': '/fields/researchtobaccoharmmenthol_reference.pdf',
+  'researchscr009opioidandpsychotropicdruginteractions': '/fields/researchscr009opioidandpsychotropicdruginteractions_reference.pdf',
   'tobaccoproblem': '/fields/tobaccoproblem_reference.pdf',
   'transparencycrl': '/fields/transparencycrl_reference.pdf'
 })
@@ -61,6 +62,7 @@ export const xlsxDownloadMap: Readonly<Record<string, string>> = Object.freeze({
   'researchtobaccodigitalads': '/fields/researchtobaccodigitalads_reference.xlsx',
   'researchtobaccosmokefree': '/fields/researchtobaccosmokefree_reference.xlsx',
   'researchtobaccoharmmenthol': '/fields/researchtobaccoharmmenthol_reference.xlsx',
+  'researchscr009opioidandpsychotropicdruginteractions': '/fields/researchscr009opioidandpsychotropicdruginteractions_reference.xlsx',
   'tobaccoproblem': '/fields/tobaccoproblem_reference.xlsx',
   'transparencycrl': '/fields/transparencycrl_reference.xlsx'
 })
@@ -94,6 +96,7 @@ export const yamlDownloadMap: Readonly<Record<string, string>> = Object.freeze({
   'researchtobaccodigitalads': '/fields/researchtobaccodigitalads.yaml',
   'researchtobaccosmokefree': '/fields/researchtobaccosmokefree.yaml',
   'researchtobaccoharmmenthol': '/fields/researchtobaccoharmmenthol.yaml',
+  'researchscr009opioidandpsychotropicdruginteractions': '/fields/researchscr009opioidandpsychotropicdruginteractions.yaml',
   'tobaccoproblem': '/fields/tobaccoproblem.yaml',
   'transparencycrl': '/fields/transparencycrl.yaml'
 })
