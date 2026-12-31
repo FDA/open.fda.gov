@@ -36,7 +36,8 @@ const Layout = (props: LayoutProps) => {
     down: 'sticky-scroll-down',
     up: 'sticky-scroll-up'
   }
-  const hasSidebar = props.location.pathname.slice(0, 6) === `/apis/`
+  // const hasSidebar = props.location.pathname.slice(0, 6) === `/apis/`
+  const hasSidebar = props.location.pathname.slice(0, 6) === `/apis/` || props.location.pathname.slice(0, 13) === `/scr009/apis/`
   return (
     <DocumentTitle title='openFDA' key='openFDA'>
       <div>

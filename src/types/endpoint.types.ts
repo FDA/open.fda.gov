@@ -26,7 +26,8 @@ export type EndpointName =
     | 'tobaccoharmmenthol'
     | 'crl'
     | 'completeresponseletters'
-    | 'covidmirnaandproteomics';
+    | 'covidmirnaandproteomics'
+    | 'scr009opioidandpsychotropicdruginteractions';
 
 export type endpointBoxProps = {
     noun_name: NounName,

@@ -594,6 +594,22 @@
           link: /apis/research/tobaccoharmmenthol/download/
         - title: Searchable fields
           link: /apis/research/tobaccoharmmenthol/searchable-fields/
+    - title: SCR009 Opioid and Psychotropic Drug Interactions Research
+      id: research-researchscr009opioidandpsychotropicdruginteractions
+      collapse: true
+      items:
+        - title: Overview
+          link: /apis/research/researchscr009opioidandpsychotropicdruginteractions/
+        - title: How to use the API
+          link: /apis/research/researchscr009opioidandpsychotropicdruginteractions/how-to-use-the-endpoint/
+        - title: Example API queries
+          link: /apis/research/researchscr009opioidandpsychotropicdruginteractions/example-api-queries/
+        - title: Understanding the API Results
+          link: /apis/research/researchscr009opioidandpsychotropicdruginteractions/understanding-the-api-results/
+        - title: Download the dataset
+          link: /apis/research/researchscr009opioidandpsychotropicdruginteractions/download/
+        - title: Searchable fields
+          link: /apis/research/researchscr009opioidandpsychotropicdruginteractions/searchable-fields/
 
 - title: Tobacco API Endpoints
   id: tobacco-api-endpoints

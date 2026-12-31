@@ -117,7 +117,8 @@ class DataDictionary extends React.Component<{}, DataDictionaryState> {
       'tobaccodigitalads': 'Tobacco Digital Ads Research',
       'tobaccosmokefree': 'Tobacco Smokefree Research',
       'tobaccoharmmenthol': 'Tobacco Harm Menthol Research',
-      'covidmirnaandproteomics': 'Covid miRNA and Proteomics Research'
+      'covidmirnaandproteomics': 'Covid miRNA and Proteomics Research',
+      'scr009opioidandpsychotropicdruginteractions': 'SCR009 Opioid and Psychotropic Drug Interactions Research'
     }
 
 

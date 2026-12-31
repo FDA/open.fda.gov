@@ -38,6 +38,7 @@ import research_tobaccopreventionads_meta from '../../apis/research/tobaccopreve
 import research_tobaccodigitalads_meta from '../../apis/research/tobaccodigitalads/_meta.yaml'
 import research_tobaccosmokefree_meta from '../../apis/research/tobaccosmokefree/_meta.yaml'
 import research_tobaccoharmmenthol_meta from '../../apis/research/tobaccoharmmenthol/_meta.yaml'
+import research_scr009opioidandpsychotropicdruginteractions_meta from '../../apis/research/scr009opioidandpsychotropicdruginteractions/_meta.yaml'
 
 const ComposedSidebar: ReactClass = SideBarContainer(SideBar)
 
@@ -77,6 +78,7 @@ const endpoint_list = {
   'Tobacco Digital Ads Research': research_tobaccodigitalads_meta,
   'Tobacco Smokefree Research': research_tobaccosmokefree_meta,
   'Tobacco Harm Menthol Research': research_tobaccoharmmenthol_meta,
+  'SCR009 Opioid and Psychotropic Drug Interactions Research': research_scr009opioidandpsychotropicdruginteractions_meta,
   'Other': 'other_header',
   'Historical Documents': other_historicaldocument_meta,
   'NSDE': other_nsde_meta,

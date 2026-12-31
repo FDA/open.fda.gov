@@ -485,6 +485,7 @@ if (!bp.mob && hasWindow) {
                       <tr> <td>Tobacco Digital Ads</td><td>{this.docCount('researchtobaccodigitalads')}</td> </tr>
                       <tr> <td>Tobacco Smokefree</td><td>{this.docCount('researchtobaccosmokefree')}</td> </tr>
                       <tr> <td>Tobacco Harm Menthol</td><td>{this.docCount('researchtobaccoharmmenthol')}</td> </tr>
+                      <tr> <td>SCR009 Opioid and Psychotropic Drug Interactions</td><td>{this.docCount('researchscr009opioidandpsychotropicdruginteractions')}</td> </tr>
 
                       <tr className='bg-primary-darkest clr-white' id='dataset-downloads-scroll-anchor'> <td colSpan={2}><strong>Other</strong></td></tr>
                       <tr> <td>Historical Documents</td><td>{this.docCount('otherhistoricaldocument')}</td> </tr>
@@ -552,6 +553,7 @@ if (!bp.mob && hasWindow) {
                       <tr><td>Tobacco Digital Ads</td><td>{this.downloadCount('researchtobaccodigitalads')}</td></tr>
                       <tr><td>Tobacco Smokefree</td><td>{this.downloadCount('researchtobaccosmokefree')}</td></tr>
                       <tr><td>Tobacco Harm Menthol</td><td>{this.downloadCount('researchtobaccoharmmenthol')}</td></tr>
+                      <tr><td>SCR009 Opioid and Psychotropic Drug Interactions</td><td>{this.downloadCount('researchscr009opioidandpsychotropicdruginteractions')}</td></tr>
 
                       <tr className='bg-primary-darkest clr-white'> <td colSpan={2}><strong>Other</strong></td></tr>
                       <tr> <td>Historical Documents</td><td>{this.downloadCount('otherhistoricaldocument')}</td> </tr>

@@ -27,6 +27,10 @@ export default () => (
           noun_name='research'
           endpoint_name='tobaccoharmmenthol'
         />
+        <EndpointBox
+            noun_name='research'
+            endpoint_name='scr009opioidandpsychotropicdruginteractions'
+        />
       </div>
     </div>
   </section>

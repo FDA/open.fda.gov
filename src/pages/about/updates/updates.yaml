@@ -171,3 +171,7 @@ updates:
     path: /apis/research/covidmirnaandproteomics/
     date: 2026-08-22
     desc: "The dataset Covid miRNA and Proteomics Research is now available."
+  - title: "New openFDA Dataset - SCR009 Opioid and Psychotropic Drug Interactions Research"
+    path: /apis/research/scr009opioidandpsychotropicdruginteractions/
+    date: 2026-12-30
+    desc: "The dataset SCR009 Opioid and Psychotropic Drug Interactions Research is now available."

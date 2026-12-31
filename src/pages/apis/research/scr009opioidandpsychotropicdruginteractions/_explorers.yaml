@@ -1,0 +1,16 @@
+oneRecord:
+  title: SCR009 Opioid and Psychotropic Drug Interactions Research record
+  params:
+    - Search for all records and display one.
+    - limit to 1 record.
+  description:
+    - This query searches for all records and asks for a single one.
+  query: 'research/scr009opioidandpsychotropicdruginteractions.json?limit=1'
+partOne:
+  title:
+  description:
+    - This query searches for all records from study part one.
+  params:
+    - search for all records with study_part equal to "1".
+    - Limit to 6 records.
+  query: 'research/scr009opioidandpsychotropicdruginteractions.json?search=study_part:"1"&limit=6'

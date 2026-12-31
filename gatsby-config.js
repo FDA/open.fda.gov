@@ -1,4 +1,5 @@
 module.exports = {
+  pathPrefix: `/scr009`,
   siteMetadata: {
     title: `openFDA`,
     siteUrl: `https://www.open.fda.gov`,
