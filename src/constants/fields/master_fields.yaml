@@ -16666,9 +16666,9 @@ research:
             period:
               description: "Study period when data was collected."
               format:
-              is_exact: true
+              is_exact: false
               possible_values:
-              type: string
+              type: integer
             days:
               type: array
               items:
@@ -16715,7 +16715,7 @@ research:
                                 possible_values:
                                 type: number
                               units:
-                                description: "Describes the unites measured."
+                                description: "Describes the units measured."
                                 format:
                                 is_exact: true
                                 possible_values:
